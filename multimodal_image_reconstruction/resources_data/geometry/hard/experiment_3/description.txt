@@ -1,0 +1,17 @@
+<DESCRIPTION>
+1. Set up a 2D coordinate plane (axes not shown). Use the following style: thick dark-navy lines for main polygon edges, thin gray lines for auxiliary constructions, dashed teal lines for perpendiculars, and magenta arc marks for angles. Use small filled black points for vertices and labeled points in upright sans-serif font.
+2. Construct a regular hexagon \(ABCDEF\) (counterclockwise) centered at the origin with circumradius \(4\):  
+\(A(4,0)\), \(B(2,2\sqrt3)\), \(C(-2,2\sqrt3)\), \(D(-4,0)\), \(E(-2,-2\sqrt3)\), \(F(2,-2\sqrt3)\). Draw sides \(AB,BC,CD,DE,EF,FA\) in thick dark-navy.
+3. Draw the long diagonals \(AD\), \(BE\), and \(CF\) as thin gray segments. Let \(O\) be their common intersection (the origin). Mark \(O\) with a filled point and label it.
+4. Draw the chord \(AC\) and chord \(CE\) as thin gray segments (inside the hexagon).
+5. Construct the perpendicular from \(O\) to side \(AB\): draw a dashed teal line through \(O\) perpendicular to line \(AB\), meeting \(AB\) at \(H\). Mark and label \(H\). Add a right-angle square at \(\angle OHA\).
+6. Construct the perpendicular from \(O\) to side \(CD\): draw a dashed teal line through \(O\) perpendicular to line \(CD\), meeting \(CD\) at \(K\). Mark and label \(K\). Add a right-angle square at \(\angle OKD\).
+7. Highlight quadrilateral \(HBC K\) by drawing segments \(HB\) and \(KC\) (already parts of sides) and draw segment \(HK\) in medium-weight orange to emphasize the cross-connection; also draw segment \(BK\) in medium-weight orange to form the simple internal quadrilateral \(BHKC\) visually anchored to the hexagon.
+8. On diagonal \(BE\), choose point \(P\) on segment \(BO\) such that \(P\) is the midpoint of \(BO\). (So \(P=(1,\sqrt3)\).) Mark and label \(P\). Draw segment \(PC\) in thin gray.
+9. Draw a circle \(\omega\) with center \(P\) and radius \(PH\). Render \(\omega\) as a thin purple circle. Let \(\omega\) intersect segment \(PC\) at a second point \(Q\neq P\) (choose the intersection closer to \(C\)); mark and label \(Q\).
+10. Mark angle \(\angle HPC\) at vertex \(P\) with a magenta arc and label it \(\alpha\). Also mark angle \(\angle COF\) at \(O\) with a smaller magenta arc and label it \(\beta\).
+11. Ensure all points \(A,B,C,D,E,F,O,H,K,P,Q\) are labeled; keep auxiliary lines lighter than polygon edges; keep the diagram within a comfortable margin.
+</DESCRIPTION>
+<SUMMARY>
+A regular hexagon \(ABCDEF\) is shown with main diagonals meeting at center \(O\), and perpendiculars from \(O\) to sides \(AB\) and \(CD\) meeting at \(H\) and \(K\).
+A midpoint \(P\) on \(BO\) defines a circle \(\omega\) intersecting segment \(PC\) at \(Q\), with angles \(\alpha=\angle HPC\) and \(\beta=\angle COF\) marked.</SUMMARY>

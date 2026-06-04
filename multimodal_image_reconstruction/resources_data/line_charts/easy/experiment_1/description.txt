@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Create a single-series line chart titled "Global Average CO₂ Concentration (Mauna Loa), 2018–2023".  
+X-axis: Year (2018, 2019, 2020, 2021, 2022, 2023). Y-axis: CO₂ concentration (ppm), range 405–425 with ticks every 5 ppm.  
+Plot these annual mean values (ppm): 2018=408.52, 2019=411.44, 2020=414.24, 2021=416.45, 2022=418.56, 2023=421.08.  
+Style: white background, light grey gridlines (#E6E6E6). Use a teal line (#1B9E9E) with circle markers (size 5) filled teal; line width 2. Add a small note below the chart: "Source: NOAA GML Mauna Loa annual mean."
+</DESCRIPTION>
+<SUMMARY>
+The line climbs steadily year by year with no declines from 2018 to 2023.  
+The increase is gradual, forming an almost straight upward trend with similar gains each year.
+</SUMMARY>

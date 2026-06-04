@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a pie chart titled "Global Electricity Generation by Source (2023 estimate)". Use these deterministic shares (sum = 100): Coal 35%, Natural gas 23%, Hydropower 14%, Wind 8%, Nuclear 9%, Solar 6%, Oil 2%, Bioenergy 2%, Geothermal & other 1%. Plot as a standard pie (not donut) with 1.5 pt white slice borders; startangle 110° and draw clockwise. Color palette: Coal #3B3B3B, Natural gas #FF8C42, Hydropower #2E86AB, Wind #6BCB77, Nuclear #8E44AD, Solar #F4D35E, Oil #C0392B, Bioenergy #A3B18A, Geothermal & other #7F8C8D. Show percent labels only for slices ≥6% (inside, white text, bold); use a right-side legend for all categories; set background to off-white #FAFAF7.
+</DESCRIPTION>
+<SUMMARY>
+Coal (35%) and natural gas (23%) occupy over half the pie, with hydropower (14%) and nuclear (9%) forming a clear second tier.  
+Wind (8%) and solar (6%) are moderate slices, while oil, bioenergy, and geothermal/other (≤2% each) appear as thin slivers.  
+</SUMMARY>

@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a pie chart titled "Average U.S. household annual vehicle miles (2 vehicles)". Use four slices summing to 100%: Commuting to work 36%, Errands/shopping 24%, Social/recreation trips 28%, School/other travel 12%. Label each slice with its percentage and use distinct, muted colors.
+</DESCRIPTION>
+<SUMMARY>
+Four-slice pie with Commuting as the largest wedge and Social/recreation slightly smaller.  
+Errands/shopping is mid-sized, and School/other is the smallest segment.
+</SUMMARY>

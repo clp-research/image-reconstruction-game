@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a pie chart titled "Average U.S. Household Annual Spending by Category (2022, %)" using these deterministic shares (sum=100): Housing 33, Transportation 16, Food 12, Personal insurance & pensions 12, Healthcare 9, Entertainment 5, Cash contributions 3, Apparel & services 3, Education 2, Other 5. Use a clean sans-serif font; place percentage labels inside slices (0 decimals) and show a legend on the right. Color palette (clockwise from 12 o’clock): #2E86AB (Housing), #F6AE2D (Transportation), #F26419 (Food), #86BBD8 (Insurance/Pensions), #3B1F2B (Healthcare), #7FB800 (Entertainment), #8D99AE (Cash contributions), #D4A5A5 (Apparel), #6D597A (Education), #B8DE6F (Other). Start angle at 90°; explode only "Education" by 0.06; add a thin white border (1 px) between wedges.
+</DESCRIPTION>
+<SUMMARY>
+Housing forms about one-third of the pie, with Transportation the next largest at roughly one-sixth and three categories clustered around 12% each.  
+Several small slices (2–5%) create a noticeable tail, with the slightly separated Education wedge standing out near the bottom.  
+</SUMMARY>

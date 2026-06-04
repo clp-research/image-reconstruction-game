@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Bar chart of Canada annual CPI inflation rate (%), 2019–2023. Data: 2019=1.9, 2020=0.7, 2021=3.4, 2022=6.8, 2023=3.9. Plot: vertical bars with width 0.65, fill color #D97706 (ochre) with black edgecolor #111111 linewidth 1.0; figure background #111827 (near-black), axes background #0B1220; y-axis 0 to 8 with ticks every 1; show solid horizontal gridlines at y-ticks in color #374151 linewidth 0.8, no vertical gridlines. Title "Canada CPI Inflation Rate (2019–2023)"; x-label "Year", y-label "Inflation rate (%)" in #E5E7EB. Add value labels on top of bars (one decimal) in #93C5FD, positioned +0.15 above each bar; hide top and right spines, set left/bottom spines to #6B7280.
+</DESCRIPTION>
+<SUMMARY>
+Five ochre bars on a near-black background dip sharply in 2020, surge to a peak in 2022, then fall in 2023.  
+Solid gray horizontal gridlines and light-blue numeric labels above bars emphasize the mid-series spike.
+</SUMMARY>

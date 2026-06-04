@@ -1,0 +1,6 @@
+<DESCRIPTION>
+Set a light ivory background. Draw a circle with center O using a thin dark-teal stroke; radius about 4 cm. Mark center O with a small filled dot and label “O” in dark gray slightly below-right of the dot. Draw a chord AB: choose two points A and B on the circle on the left and right-upper arc so that chord AB is slanted upward from left to right; draw segment AB in medium-gray (slightly thicker than the circle). Label A near the left endpoint and B near the right endpoint. Construct the perpendicular from O to chord AB: draw segment OP from O to chord AB meeting it at P such that OP is perpendicular to AB; draw OP in muted purple. At P, draw a right-angle marker (small square) between OP and AB in muted purple. Indicate that P is the midpoint of AB by placing one identical tick mark on segment AP and one identical tick mark on segment PB (ticks in medium-gray). Mark P with a small open circle and label “P” just above the chord. Keep all lines solid; no arrows; maintain ample spacing so labels do not overlap.
+</DESCRIPTION>
+<SUMMARY>
+A slanted chord AB in a circle is shown with center O.  
+A perpendicular from O meets the chord at P, with right angle and midpoint ticks indicating P bisects AB.</SUMMARY>

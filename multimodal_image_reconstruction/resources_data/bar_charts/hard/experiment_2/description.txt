@@ -1,0 +1,16 @@
+<DESCRIPTION>
+Create a grouped bar chart of monthly rainfall for London, UK (30-year climatology, approx. 1991–2020), in millimetres.
+Data (mm): Jan 55, Feb 40, Mar 42, Apr 45, May 49, Jun 46, Jul 45, Aug 49, Sep 51, Oct 68, Nov 59, Dec 55.
+Compute and annotate in a top-right text box: mean = 50.3 mm, standard deviation = 7.9 mm (population SD).
+Plot settings: figure size 10×4 in; background #111827; axes face #0B1220.
+Bars: for each month, draw two adjacent bars—“Climatology” (solid) and “±1 SD band” (outline only) where the outline height equals SD (7.9) stacked from 0; set bar width 0.38, offset ±0.20.
+Colors: climatology bars #60A5FA; SD-outline bars no fill, edge #F59E0B, linewidth 2.
+Axes: x labels are month abbreviations in #E5E7EB, rotated 0°; y-axis 0–80 with ticks every 10, tick color #E5E7EB; axis labels “Month” and “Rainfall (mm)” in #E5E7EB.
+Grid: horizontal dashed gridlines in #334155 at 0.6 alpha.
+Add a thin horizontal reference line at the mean (50.3) in #A78BFA, linewidth 1.5, with label “Mean 50.3 mm”.
+Legend at upper left with frame off; add value labels atop climatology bars in #E5E7EB, fontsize 9.
+Title: “London Average Monthly Rainfall (1991–2020 normal)” in #E5E7EB.
+</DESCRIPTION>
+<SUMMARY>
+Dark-themed grouped bars show London’s monthly rainfall normals in blue with an orange outline bar indicating the standard deviation magnitude.
+Rainfall peaks in October and is lowest in February, with a purple mean line cutting across mid-range months.</SUMMARY>

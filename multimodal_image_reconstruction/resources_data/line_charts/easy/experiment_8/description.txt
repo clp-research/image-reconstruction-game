@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Line chart of UK total annual electricity generation by source (2019–2024, TWh), showing Wind output (real-world topic: UK National Grid/ONS-style reporting).  
+Data (Wind, TWh): 2019=64, 2020=76, 2021=78, 2022=84, 2023=79, 2024=92.  
+X-axis: Year (2019–2024). Y-axis: Electricity generated (TWh), range 50–100 with ticks every 10.  
+Style: single solid line in deep teal (#00796B), circular markers size 5; light grey gridlines; white background; title “UK Wind Electricity Generation (2019–2024)”; value labels on markers.
+</DESCRIPTION>
+<SUMMARY>
+The line trends upward overall, with a small dip in 2023 before reaching the highest point in 2024.
+Growth is moderate from 2019–2022, flat-to-lower in 2023, then jumps sharply in 2024.
+</SUMMARY>

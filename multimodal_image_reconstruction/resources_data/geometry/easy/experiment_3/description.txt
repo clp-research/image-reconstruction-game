@@ -1,0 +1,14 @@
+<DESCRIPTION>
+Canvas: white background; line color dark teal (#0F4C5C); auxiliary lines dashed light gray (#B0B0B0); angle markings orange (#F18F01); point markers filled black; label font sans-serif 12 pt.
+1) Place point A near left-middle of the canvas and point C near right-middle; draw segment AC in dark teal.
+2) Construct a ray from A forming an acute angle above AC: pick point B above AC so that triangle ABC is scalene; draw segments AB and BC in dark teal.
+3) Mark the angle at C: draw a small orange arc at vertex C between segments CA and CB; label it ∠ACB.
+4) Construct the angle bisector of ∠ACB: from C draw a dashed light-gray ray CE into the interior of the angle, positioned so it visually splits the angle; label a point E on the ray.
+5) From point A drop a perpendicular to the bisector CE: construct point D on ray CE such that AD ⟂ CE; draw segment AD in dark teal and add a small right-angle square at D (orange).
+6) Mark congruent distances along the sides from C: place point F on segment CA and point G on segment CB such that CF = CG (choose similar visual lengths); add single tick marks on segments CF and CG.
+7) Draw segments DF and DG in dark teal to form two interior segments meeting at D.
+8) Add labels: A, B, C at the vertices; D on the bisector at the foot of the perpendicular; E on the bisector ray; F on CA; G on CB. Keep labels slightly offset from points for readability.
+</DESCRIPTION>
+<SUMMARY>
+A scalene triangle ABC is shown with the angle at C highlighted and its bisector CE drawn dashed.  
+From A a perpendicular meets the bisector at D, with equal-length marks CF = CG and interior segments DF and DG drawn to F and G.</SUMMARY>

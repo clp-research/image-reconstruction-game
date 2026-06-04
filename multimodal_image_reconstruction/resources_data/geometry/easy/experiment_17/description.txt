@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Set a white background with a faint light-gray square grid; use 1.6 pt charcoal (#2B2B2B) strokes for main edges, 1.2 pt dashed lines for auxiliaries, and deep-magenta (#B0005A) for highlighted angle arcs. Place points A(1,1), B(9,1), C(7,6), D(3,6) to form trapezoid ABCD with AB ∥ CD (AB longer). Draw segments AB, BC, CD, DA in charcoal; label vertices A,B,C,D in small black text slightly offset outward. Add tick marks on legs AD and BC (single tick on each) to indicate AD = BC (isosceles trapezoid). Draw diagonals AC and BD with thin dashed slate-blue (#4A6FA5) lines; let them intersect at E and label E. At E, draw two small crossing angle arcs (magenta) to mark a pair of vertical angles as equal (no numerical measure). Drop perpendiculars from C and D to line AB: draw dashed verticals to meet AB at H and K respectively; mark right angles at H and K with small square markers; label H and K. Optionally add a small arrow mark on AB and CD to indicate parallelism (one arrow on each).
+</DESCRIPTION>
+<SUMMARY>
+An isosceles trapezoid ABCD with AB parallel to CD is drawn, with equal legs marked and diagonals intersecting at E.  
+Dashed diagonals and dashed perpendicular drops from C and D to AB (right angles at H and K) complete the textbook-style figure.
+</SUMMARY>

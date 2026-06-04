@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Line chart of Tokyo average monthly temperature (°C) for 2023 (realistic climatology). 
+X-axis: Month (Jan–Dec). Y-axis: Temperature (°C), range 0–30 with gridlines every 5°C.
+Data (°C): Jan 6.1, Feb 7.2, Mar 10.8, Apr 15.8, May 20.1, Jun 23.1, Jul 26.6, Aug 27.9, Sep 24.6, Oct 18.9, Nov 13.5, Dec 8.4.
+Style: single smooth line (no markers), colour deep teal (#00796B), line width 2.5; light grey background (#FAFAFA); title “Tokyo: Average Monthly Temperature (2023)”.
+</DESCRIPTION>
+<SUMMARY>
+The line rises steadily from winter to a late-summer peak in August.
+It then declines smoothly through autumn back to cooler winter temperatures by December.
+</SUMMARY>

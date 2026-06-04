@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Create a grouped bar chart titled "Global Smartphone Shipments by Vendor (2023 vs 2024)". Categories on x-axis: Samsung, Apple, Xiaomi, OPPO, Transsion. Values in million units (industry estimates, IDC-style):
+2023 = [227, 235, 146, 104, 95]
+2024 = [223, 231, 156, 101, 107]
+Compute and annotate per-year mean±SD across vendors: 2023 mean=161.4, SD=59.9; 2024 mean=163.6, SD=56.2. Plot bars side-by-side with width=0.36; 2023 color #4C78A8, 2024 color #F58518; black edgecolor with linewidth=0.6. Add horizontal dashed mean lines for each year (matching bar colors, alpha=0.8) and thin errorbar whiskers at each mean showing ±SD (cap=4). Y-axis label "Shipments (million units)", range 0–260 with ticks every 50; add light horizontal gridlines (#D9D9D9, linestyle='--', linewidth=0.6). Place value labels above each bar (fontsize=9). Legend upper right, frameon=False; rotate x tick labels 15°.
+</DESCRIPTION>
+<SUMMARY>
+Two-color grouped bars compare 2023 vs 2024 global smartphone shipments across five vendors, with Apple and Samsung as the tallest clusters.  
+Dashed mean lines with ±SD whiskers summarize dispersion, while light dashed gridlines and value labels aid reading near the 0–260M scale.
+</SUMMARY>

@@ -1,0 +1,19 @@
+<DESCRIPTION>
+Set up a 2D coordinate plane. Use a light cream background; draw primary polygons in dark navy (#1d2b44), auxiliary lines dashed in medium gray (#8a8f99), and the circle in deep magenta (#b0126b). Use filled point markers (radius 2.5) in black and label in small serif font.
+Construct a right trapezoid ABCD as follows: A(0,0), B(7,0), C(5,4), D(0,4). Draw segments AB, BC, CD, DA (AB horizontal, AD vertical).
+Mark E as the midpoint of BC; compute E((7+5)/2,(0+4)/2)=(6,2). Mark F as the midpoint of AD; F((0+0)/2,(0+4)/2)=(0,2). Draw segment EF as a solid navy segment.
+Draw diagonal AC (solid navy). Let X be the intersection of AC with EF; since AC is from (0,0) to (5,4), intersect with y=2 gives X(2.5,2). Mark X.
+From point X, draw a perpendicular to base AB (i.e., a vertical line x=2.5) meeting AB at H(2.5,0). Draw segment XH dashed gray and add a right-angle marker at H between AB and XH.
+From point X, draw a perpendicular to the top base CD (also horizontal) meeting CD at K(2.5,4). Draw segment XK dashed gray and add a right-angle marker at K between CD and XK.
+Construct the circle ω with diameter FK (use F(0,2) and K(2.5,4)). Compute center O as midpoint of FK: O(1.25,3). Radius r = OF = sqrt((1.25-0)^2+(3-2)^2)=sqrt(2.5625)=1.6008. Draw circle ω in magenta.
+Let ω intersect segment EF (the line y=2) at points: F (already on ω) and another point M. Solve (x-1.25)^2+(2-3)^2=r^2 ⇒ (x-1.25)^2+1=2.5625 ⇒ (x-1.25)^2=1.5625 ⇒ x=1.25+1.25=2.5, so M(2.5,2)=X. Label M at X but keep label “X” as primary; optionally note “(M=X)” in tiny gray text near it.
+Let ω intersect segment XK (the line x=2.5, y from 2 to 4) at points K and another point N. Solve (2.5-1.25)^2+(y-3)^2=r^2 ⇒ 1.5625+(y-3)^2=2.5625 ⇒ (y-3)^2=1 ⇒ y=2 or 4, hence N is again X(2.5,2). Do not add a second marker; just ensure the viewer sees that ω passes through X and K.
+Draw chords FX (solid magenta, slightly thinner than polygon edges) and XK (solid magenta) to emphasize that FX and XK are along the circle.
+Add segment BX (solid navy) and segment DX (solid navy) to create two interior triangles.
+At point X, mark angle ∠BXD with a small green arc (#1f8a5b) and label it θ just outside the arc.
+Optional styling: lightly shade quadrilateral ABXF with very pale cyan (#d7f0f2) at 20% opacity, keeping edges visible.
+</DESCRIPTION>
+<SUMMARY>
+A right trapezoid ABCD contains midpoint segment EF, diagonal AC, and perpendiculars from X=AC∩EF to the two bases meeting them at H and K.  
+A circle with diameter FK passes through X, while segments BX and DX are drawn and angle ∠BXD is marked θ at X.  
+</SUMMARY>

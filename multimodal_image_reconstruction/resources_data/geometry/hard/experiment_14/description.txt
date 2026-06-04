@@ -1,0 +1,18 @@
+<DESCRIPTION>
+1) Set a 2D coordinate system with equal scale; use a light gray grid (optional) and a clean white background.  
+2) Construct a regular octagon \(ABCDEFGH\) centered at \(O=(0,0)\) with circumradius \(4\): place vertices at angles \(0^\circ,45^\circ,\dots,315^\circ\) so that  
+\(A=(4,0), B=(2\sqrt2,2\sqrt2), C=(0,4), D=(-2\sqrt2,2\sqrt2), E=(-4,0), F=(-2\sqrt2,-2\sqrt2), G=(0,-4), H=(2\sqrt2,-2\sqrt2)\).  
+3) Draw the octagon boundary with a dark navy stroke; label vertices \(A\) through \(H\) in order, and label the center \(O\) (small solid dot).  
+4) Draw the two diagonals \(AC\) and \(EG\) with thin charcoal dashed lines; they intersect at \(O\).  
+5) Draw the chord \(BH\) with a medium magenta solid line. Through \(O\), draw the line \(\ell\) perpendicular to \(BH\) (thin magenta dashed). Mark the right angle at their intersection point \(O\) with a small square marker.  
+6) Let \(M\) be the midpoint of segment \(BH\). Mark \(M\) with a filled teal dot and label it \(M\).  
+7) With center \(M\), draw the circle \(\omega\) of radius \(MB\) (so \(BH\) is a diameter of \(\omega\)) using a teal stroke.  
+8) Intersect circle \(\omega\) with diagonal \(AC\); label the two intersection points \(P\) and \(Q\) (take \(P\) nearer to \(A\), \(Q\) nearer to \(C\)).  
+9) Draw segments \(BP\) and \(HQ\) in medium orange solid lines. Also draw chords \(PQ\) (thin teal) and \(BQ\) (thin gray) inside the circle for structure.  
+10) Mark angle \(\theta=\angle PBH\) at vertex \(B\) using a small arc in orange and label it \(\theta\).  
+11) Styling: keep auxiliary construction lines (diagonals and \(\ell\)) dashed and lighter; keep the octagon outline boldest; keep labels legible and offset slightly from points to avoid overlaps.
+</DESCRIPTION>
+<SUMMARY>
+A regular octagon \(ABCDEFGH\) is drawn with center \(O\), diagonals \(AC\) and \(EG\), and chord \(BH\) with its perpendicular through \(O\).  
+Circle \(\omega\) with diameter \(BH\) meets \(AC\) at \(P,Q\); segments \(BP\), \(HQ\), and chord \(PQ\) are shown and \(\angle PBH=\theta\) is marked.
+</SUMMARY>

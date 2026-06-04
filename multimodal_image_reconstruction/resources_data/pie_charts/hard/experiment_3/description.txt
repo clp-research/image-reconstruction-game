@@ -1,0 +1,6 @@
+<DESCRIPTION>
+Create a pie chart titled "Household Food Spending Share (USDA Food Plan-style basket, 2024)". Use 7 slices that sum to 100%: Meat/Seafood 23%, Dairy 14%, Grains 16%, Fruits 12%, Vegetables 15%, Snacks/Sweets 13%, Beverages 7%. Color palette and styling: Meat deep red (#B22222), Dairy light blue (#8ECAE6), Grains wheat/gold (#E9C46A), Fruits orange (#F4A261), Vegetables green (#2A9D8F), Snacks purple (#6D597A), Beverages gray (#6C757D). Start angle 90° (top), draw clockwise, show percent labels inside slices (0 decimals) and add a legend on the right with category names. Optional stat note in a subtitle: mean slice = 14.3%, SD ≈ 4.5% (based on the seven shares).
+</DESCRIPTION>
+<SUMMARY>
+A largest meat/seafood wedge (23%) anchors the chart, with grains, vegetables, and dairy forming a substantial mid-tier around it.  
+Fruits and snacks are smaller but comparable, while beverages is the smallest slice at 7%, creating a clear low-end tail.</SUMMARY>

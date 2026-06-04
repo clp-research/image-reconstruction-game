@@ -1,0 +1,17 @@
+<DESCRIPTION>
+Data (Euro area HICP inflation, annual average %, Eurostat; years 2019–2023):
+2019: 1.2
+2020: 0.3
+2021: 2.6
+2022: 8.4
+2023: 5.4
+
+Plot: vertical bar chart with x = Year [2019,2020,2021,2022,2023], y = Inflation (%) from 0 to 9.5 with ticks every 1.0.
+Style: figure background #101417 (near-black), plot area #151b22; bars colored #ff7f50 (coral) with thin edge #ffd6c2; bar width 0.62.
+Grid: show vertical gridlines only (x-axis), color #2b3440, solid, alpha 0.6; no horizontal gridlines.
+Text: title "Euro Area Inflation (HICP), Annual Average"; axis labels in #e6edf3; tick labels #c9d1d9.
+Value labels: place above each bar, 1 decimal, color #f3f4f6, fontsize 9, offset +0.15 on y.
+</DESCRIPTION>
+<SUMMARY>
+Five coral bars on a dark background show inflation low in 2020, surging to a peak in 2022, then easing in 2023.  
+Only faint vertical gridlines are drawn, and white one-decimal value labels sit just above each bar.</SUMMARY>

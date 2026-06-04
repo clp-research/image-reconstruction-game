@@ -1,0 +1,18 @@
+<DESCRIPTION>
+Set up a 2D coordinate plane with equal scaling; hide axes. Use a light cream background. Draw all main polygon edges in dark teal (#0F6D6E) with thickness 2.0; auxiliary lines in light gray (#B8B8B8) with thickness 1.2 (dashed); circles/arcs in purple (#6A3FB8) with thickness 1.8. Label points in black, 12 pt, slightly offset from vertices.
+1) Construct an irregular convex heptagon \(A B C D E F G\) by plotting points: \(A(-4,0)\), \(B(-2,3)\), \(C(1,4)\), \(D(4,2)\), \(E(3,-1)\), \(F(0,-3)\), \(G(-3,-2)\). Connect consecutive vertices and close the polygon.
+2) Draw diagonals \(AD\) and \(BE\) (auxiliary dashed gray). Let \(X = AD \cap BE\). Mark \(X\) with a small filled dot.
+3) From \(X\), drop a perpendicular to side \(CD\): draw line through \(X\) perpendicular to the line \(CD\) meeting segment \(CD\) at \(H\). Add a right-angle marker at \(H\) between \(XH\) and \(CD\).
+4) From \(X\), drop a perpendicular to side \(FG\): draw line through \(X\) perpendicular to the line \(FG\) meeting segment \(FG\) at \(K\). Add a right-angle marker at \(K\) between \(XK\) and \(FG\).
+5) Mark midpoints: \(M\) is midpoint of segment \(BC\), and \(N\) is midpoint of segment \(EF\). Indicate each midpoint with a small open circle marker.
+6) Draw the circle \(\omega\) with diameter \(MN\) (purple). (Center is midpoint of \(MN\); radius is \(\tfrac12 MN\).)
+7) Draw segment \(HX\) and segment \(KX\) as auxiliary dashed gray (if not already visible from steps 3–4).
+8) Let \(\omega\) intersect segment \(XH\) at point \(P\) (choose the intersection closer to \(H\) if there are two) and intersect segment \(XK\) at point \(Q\) (choose the intersection closer to \(K\)). Mark \(P,Q\) with small filled dots.
+9) Draw chord \(PQ\) in purple (solid). Also draw segments \(MP\) and \(NQ\) in light gray (dashed) to show connections to the diameter endpoints.
+10) Mark angle \(\angle PXQ\) at vertex \(X\) with a magenta arc (#C218A8) of radius about 0.6 units, and label it \(\theta\) near the arc.
+11) Add labels: place \(A,B,C,D,E,F,G\) outside the polygon near each vertex; place \(X,H,K,M,N,P,Q\) near their points. Ensure no label overlaps lines; adjust offsets slightly (e.g., 0.15–0.25 units).
+</DESCRIPTION>
+<SUMMARY>
+An irregular convex heptagon \(ABCDEFG\) has diagonals \(AD\) and \(BE\) intersecting at \(X\), with perpendiculars from \(X\) to sides \(CD\) and \(FG\) meeting at \(H\) and \(K\).
+Midpoints \(M\) of \(BC\) and \(N\) of \(EF\) define circle \(\omega\) (diameter \(MN\)), intersecting \(XH\) and \(XK\) at \(P\) and \(Q\), and angle \(\angle PXQ=\theta\) is marked.
+</SUMMARY>

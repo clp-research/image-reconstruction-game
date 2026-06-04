@@ -1,0 +1,9 @@
+<DESCRIPTION>
+Line chart of Global Average Atmospheric CO₂ (Mauna Loa annual mean), in parts per million (ppm). 
+X-axis: Year (2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024). Y-axis: CO₂ (ppm), range 395–425 with gridlines every 5 ppm. 
+Plot a single line in dark teal (#0F766E) with circular markers in light amber (#FBBF24), marker size 5; line width 2.5; white background; title “Mauna Loa CO₂ Annual Mean (2016–2024)”.
+Data (Year: ppm): 2016: 404.2, 2017: 406.5, 2018: 408.5, 2019: 411.4, 2020: 414.2, 2021: 416.5, 2022: 418.6, 2023: 421.1, 2024: 423.6.
+</DESCRIPTION>
+<SUMMARY>
+The line increases every year from 2016 to 2024 with no declines.  
+The upward slope is fairly consistent, reaching its highest level in 2024.</SUMMARY>

@@ -1,0 +1,15 @@
+<DESCRIPTION>
+Plot \(f(x)\) on \([-4,4]\) where
+\[
+\begin{aligned}
+f(x)=&\;0.22x^3-0.55x+\ln\!\bigl(1+x^2\bigr)-0.9\tanh(0.7x)\\
+&+e^{-0.35(x+1.8)^2}\,\sin\!\Bigl(12x^2+4\sin(3x)-2\ln(1+x^2)\Bigr)\\
+&+e^{-0.8(x-0.9)^2}\,\cos\!\Bigl(\tfrac{18}{0.2+(x-0.9)^2}+5x\Bigr)\\
+&+\frac{0.35}{1+2x^2}\,\sin\!\Bigl(9x+6\arctan(3x)+2\sin(5x^3)\Bigr)
++\;0.25\,|x-0.15|^{2/3}\sin(22x).
+\end{aligned}
+\]
+</DESCRIPTION>
+<SUMMARY>
+Skewed cubic/log/tanh backbone with multiple curvature changes, plus a visible cusp-like kink near \(x\approx0.15\).
+Two Gaussian-windowed oscillation packets (one chirped at \(-1.8\), one sharp spiking near \(0.9\)) overlaid with globally phase-warped ripples.</SUMMARY>

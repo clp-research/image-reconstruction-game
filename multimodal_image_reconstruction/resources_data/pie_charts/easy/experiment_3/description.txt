@@ -1,0 +1,6 @@
+<DESCRIPTION>
+Create a pie chart titled "Global Land Use by Area (FAO/Our World in Data-style summary)". Use these slices (percent of Earth’s ice‑free land area), totaling 100%: Agriculture 50, Forest 37, Shrub/grassland 11, Urban & built-up 1, Freshwater 1. Label each wedge with its category name and percentage; order slices clockwise from largest to smallest starting at 12 o’clock. Use distinct, muted colors and include a small legend matching slice colors.
+</DESCRIPTION>
+<SUMMARY>
+Five slices: Agriculture (50%) occupies half the circle and Forest (37%) is the next largest wedge.  
+Three small wedges—Shrub/grassland (11%), Urban & built-up (1%), and Freshwater (1%)—complete the pie with percent labels.</SUMMARY>

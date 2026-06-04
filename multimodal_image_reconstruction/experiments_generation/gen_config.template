@@ -1,0 +1,24 @@
+llama:
+  m_name: "meta-llama-3.1-8b-instruct"
+  b_url:
+  a_key:
+
+gpt_oss:
+  m_name: gpt-oss-120b
+  b_url:
+  a_key:
+
+gpt-5.2:
+  m_name: "gpt-5.2"
+  b_url:
+  a_key:
+
+gpt-5.1:
+  m_name: "gpt-5-mini"
+  b_url:
+  a_key:
+
+gptgpt:
+  m_name: "anthropic/claude-haiku-4.5"
+  b_url:
+  a_key:

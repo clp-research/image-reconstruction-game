@@ -1,0 +1,17 @@
+<DESCRIPTION>
+Plot \(f(x)\) on \([-3.5,3.5]\) where
+\[
+\begin{aligned}
+f(x)=&\;\Big(0.18x^3-0.9x+0.55\ln(1+x^2)+0.65\tanh(0.7x)\Big) \\
+&+\;e^{-0.6(x+1.1)^2}\,\sin\!\Big(22x^2+9\sin(3x)\Big)
+\;+\;0.28\,e^{-4(x-1.7)^2}\,\sin\!\Big(\tfrac{32}{(x-1.7)^2+0.04}\Big)\\
+&+\;\frac{0.22}{1+|x-0.2|}\,\cos\!\Big(18x+7\ln(1+(x-0.2)^2)\Big)
+\;+\;0.16\,|x+0.45|^{2/3}\,\sin\!\Big(14(x+0.45)\Big)\,\mathrm{sgn}(x+0.45).
+\end{aligned}
+\]
+All terms are elementary; \(\mathrm{sgn}\) is the sign function.
+</DESCRIPTION>
+<SUMMARY>
+Skewed cubic/log/tanh baseline with a noticeable fractional-power kink near \(x\approx-0.45\) and slow curvature changes across the interval.
+Layered nonuniform ripples: a left-localized chirp, a sharp rational-frequency micro-burst near \(x\approx1.7\), and a globally warped oscillation amplified near \(x\approx0.2\).
+</SUMMARY>

@@ -1,0 +1,9 @@
+<DESCRIPTION>
+Line chart of U.S. Federal Funds Rate (effective), end-of-year (%), 2018–2024.
+Data (year, %): 2018 2.40; 2019 1.55; 2020 0.09; 2021 0.08; 2022 4.33; 2023 5.33; 2024 5.33.
+X-axis: Year (2018–2024). Y-axis: Percent (0 to 6). Single line in deep teal (#0F766E) with circular markers; light gray gridlines; title “U.S. Effective Fed Funds Rate (End of Year)”.
+</DESCRIPTION>
+<SUMMARY>
+The line falls steeply from 2018 to near zero by 2020–2021, staying flat at the bottom through 2021.  
+It then jumps sharply in 2022, rises to a peak in 2023, and remains flat at that level in 2024.
+</SUMMARY>

@@ -1,0 +1,16 @@
+<DESCRIPTION>
+Define a continuous piecewise function
+\[
+f(x)=
+\begin{cases}
+0.3(x+3)^3-1.2(x+3)+0.4\,e^{x+3}\sin(3x), & x\le -1,\\[4pt]
+0.6\ln(x+2)+0.5(x+1)-0.7\,|x|+0.25\sin(5x), & -1<x\le 2,\\[4pt]
+\sqrt{x-2}+0.3\ln(x-1)+\dfrac{0.8}{x+1}-0.2\cos(2x), & x>2,
+\end{cases}
+\]
+with the constants chosen so the three pieces meet at \(x=-1\) and \(x=2\) without jumps (continuous joins).
+</DESCRIPTION>
+<SUMMARY>
+Left: a cubic trend with an exponentially-weighted sinusoidal wobble, meeting smoothly at \(x=-1\).
+Middle: a line+log tilt with a sharp \(|x|\) kink at 0 and small ripples, then right: slow \(\sqrt{\cdot}+\ln\) rise with a decaying \(1/(x+1)\) lift and cosine waviness.
+</SUMMARY>

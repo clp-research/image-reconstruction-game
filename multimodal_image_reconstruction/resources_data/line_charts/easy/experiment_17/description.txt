@@ -1,0 +1,9 @@
+<DESCRIPTION>
+Line chart of monthly average Arctic sea ice extent (million km²), realistic seasonal cycle.  
+X-axis: Months (Jan–Dec). Y-axis: Sea ice extent (million km²), range 3 to 15 with 1-unit ticks.  
+Data (deterministic example year): Jan 13.8, Feb 14.5, Mar 14.8, Apr 14.2, May 12.7, Jun 10.4, Jul 7.5, Aug 5.6, Sep 4.2, Oct 6.6, Nov 9.8, Dec 12.6.  
+Style: single smooth line, thickness 3 px, color teal (#1B9E77) with small circular markers (size 4) in dark gray (#444). Light gridlines (#E6E6E6), white background, title “Arctic Sea Ice Extent (Monthly Average)”.
+</DESCRIPTION>
+<SUMMARY>
+The line stays high from January to March, then declines steadily to a clear minimum in September.  
+It rebounds sharply from October to December, returning to near-winter levels.</SUMMARY>

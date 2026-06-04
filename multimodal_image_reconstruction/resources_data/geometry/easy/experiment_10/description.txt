@@ -1,0 +1,11 @@
+<DESCRIPTION>
+Set a white background with a faint light-gray grid (5% opacity). Use line weight 2 px for main edges, 1 px for auxiliary marks. Choose colors: polygon edges in dark maroon (#6B1F2B), diagonals in steel blue (#3E6B8A), right-angle marker in orange (#F2A23A), text in near-black (#222222), equal-mark ticks in the same maroon.
+Construct a rectangle ABCD: place A at (0,0), B at (8,0), C at (8,4), D at (0,4). Draw segments AB, BC, CD, DA in dark maroon. Mark a right angle at vertex B with a small orange square aligned to BA and BC.
+Draw diagonals AC and BD in steel blue. Let E be their intersection (midpoint of both diagonals), at (4,2). Place a small filled dot at E (steel blue) and label it “E”.
+Add congruence tick marks: put one tick across segment AE and one tick across segment CE (maroon), indicating AE = CE; put two ticks across segment BE and two ticks across segment DE (maroon), indicating BE = DE. Do not add any angle arcs besides the right-angle marker at B.
+Label vertices A, B, C, D just outside the rectangle (A lower-left, B lower-right, C upper-right, D upper-left). Keep labels horizontal and offset by ~0.25 units from the points.
+</DESCRIPTION>
+<SUMMARY>
+A rectangle ABCD is drawn with diagonals AC and BD intersecting at point E, with a right angle marked at B.  
+Tick marks show AE = CE and BE = DE, emphasizing that the diagonals bisect each other at E.
+</SUMMARY>

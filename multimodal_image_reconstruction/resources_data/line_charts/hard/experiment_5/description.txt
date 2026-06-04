@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Create a medium-complexity line chart of **monthly U.S. retail gasoline price** (EIA, regular grade, USD per gallon) from **Jan 2020 to Dec 2024**.
+Data (USD/gal): 2020: Jan 2.63, Feb 2.56, Mar 2.34, Apr 1.77, May 1.96, Jun 2.18, Jul 2.19, Aug 2.25, Sep 2.18, Oct 2.15, Nov 2.11, Dec 2.19; 2021: Jan 2.33, Feb 2.44, Mar 2.83, Apr 2.88, May 3.02, Jun 3.14, Jul 3.26, Aug 3.17, Sep 3.18, Oct 3.35, Nov 3.44, Dec 3.35; 2022: Jan 3.32, Feb 3.55, Mar 4.24, Apr 4.11, May 4.60, Jun 4.92, Jul 4.67, Aug 4.01, Sep 3.83, Oct 3.80, Nov 3.68, Dec 3.26; 2023: Jan 3.41, Feb 3.39, Mar 3.51, Apr 3.67, May 3.57, Jun 3.58, Jul 3.74, Aug 3.93, Sep 3.86, Oct 3.69, Nov 3.42, Dec 3.11; 2024: Jan 3.08, Feb 3.12, Mar 3.43, Apr 3.67, May 3.58, Jun 3.62, Jul 3.66, Aug 3.71, Sep 3.52, Oct 3.38, Nov 3.24, Dec 3.13.
+Styling: 900×450px, white background; plot line **teal (#1B9E77)** with 2.5px width and small circular markers (3px) in **navy (#08306B)**; x-axis monthly ticks labeled by quarter (e.g., “2020 Q1”), y-axis from 1.5 to 5.2 with $ formatting; add dashed horizontal mean line (all points) in **gray (#7F7F7F)** labeled “Mean”, and a light **lavender band (#E6E6FA, 40% opacity)** for ±1 standard deviation.
+Compute and annotate: Mean = **$3.33/gal**, Standard deviation = **$0.74/gal** (place annotation top-left inside plot).
+</DESCRIPTION>
+<SUMMARY>
+Prices collapse in spring 2020, then climb steadily through 2021 to a sharp peak in mid-2022 near $5/gal.  
+After mid-2022 they retreat and oscillate around the mean, with a smaller rise in mid-2024 followed by easing toward year-end.
+</SUMMARY>

@@ -1,0 +1,16 @@
+<DESCRIPTION>
+Define \(f:\mathbb{R}\to\mathbb{R}\) by
+\[
+f(x)=
+\begin{cases}
+x^2+0.6\sin(3x), & x\le -1,\\[4pt]
+0.8|x|+0.4\cos(4x)-0.5, & -1<x<1,\\[4pt]
+\ln(x+1)+e^{-(x-1)}+0.3(x-1), & x\ge 1.
+\end{cases}
+\]
+Plot \(y=f(x)\) over a wide window (e.g., \(x\in[-6,6]\)), noting the visible kinks at \(x=\pm1\) from the piecewise joins and the absolute value in the middle segment.
+</DESCRIPTION>
+<SUMMARY>
+Left: upward-opening parabola with small sinusoidal ripples, transitioning to a sharp V-shaped middle with cosine oscillations.  
+Right: slowly increasing logarithmic curve with a decaying exponential bump just after \(x=1\), then roughly linear-log growth.  
+</SUMMARY>

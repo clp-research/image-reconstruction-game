@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Plot the real-valued function
+\[
+f(x)=\tanh(0.6x)-0.25\ln(1+x^2)+0.9e^{-(x+0.8)^2}\sin(18x+5x^2)+0.45e^{-0.15(x-2)^2}\cos(9x^3)+0.2\bigl|x-1.2\bigr|\sin\!\bigl(7x+\ln(1+x^2)\bigr)+0.12\sin\!\Bigl(30\sin(0.7x)+4\cos(2x)\Bigr).
+\]
+</DESCRIPTION>
+<SUMMARY>
+Asymmetric saturating trend with slight logarithmic sag, plus a cusp-weighted oscillatory term near \(x\approx1.2\).
+Multiple localized and nested-phase oscillations (quadratic and cubic phase, plus sinusoid-of-sinusoid) create dense, irregular waviness across the plot.
+</SUMMARY>

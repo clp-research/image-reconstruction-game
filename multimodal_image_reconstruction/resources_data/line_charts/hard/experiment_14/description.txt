@@ -1,0 +1,13 @@
+<DESCRIPTION>
+Line chart of US Federal Funds Effective Rate (monthly average, percent) from 2021-01 to 2024-12.
+Data (percent): 2021-01 0.08, 2021-02 0.08, 2021-03 0.08, 2021-04 0.08, 2021-05 0.08, 2021-06 0.08, 2021-07 0.08, 2021-08 0.08, 2021-09 0.08, 2021-10 0.08, 2021-11 0.08, 2021-12 0.08,
+2022-01 0.08, 2022-02 0.08, 2022-03 0.20, 2022-04 0.33, 2022-05 0.83, 2022-06 1.58, 2022-07 2.33, 2022-08 2.33, 2022-09 3.08, 2022-10 3.83, 2022-11 3.83, 2022-12 4.33,
+2023-01 4.33, 2023-02 4.58, 2023-03 4.83, 2023-04 5.08, 2023-05 5.08, 2023-06 5.08, 2023-07 5.33, 2023-08 5.33, 2023-09 5.33, 2023-10 5.33, 2023-11 5.33, 2023-12 5.33,
+2024-01 5.33, 2024-02 5.33, 2024-03 5.33, 2024-04 5.33, 2024-05 5.33, 2024-06 5.33, 2024-07 5.33, 2024-08 5.33, 2024-09 5.33, 2024-10 5.33, 2024-11 5.33, 2024-12 5.33.
+Compute mean=3.35% and SD=2.29% across all plotted months; add a dashed horizontal mean line in dark grey and a light-slate shaded band for ±1 SD (1.06% to 5.64%).
+Styling: white background; gridlines only on y-axis (light grey); x-axis ticks quarterly; y-axis 0–6 with 1-point steps. Plot the series as a 2.5px line in deep teal (#0F7C8C) with small circular markers (3px) filled in pale gold (#D9B44A). Title: "US Effective Federal Funds Rate (Monthly Avg), 2021–2024"; y-label "Percent"; annotate peak plateau "5.33%" near 2023-08.
+</DESCRIPTION>
+<SUMMARY>
+Rates stay near zero through 2021–early 2022, then climb rapidly in stepped increases to above 4% by late 2022.  
+From mid-2023 through 2024 the line forms a flat high plateau around 5.33%, well above the mean and near the upper SD band.
+</SUMMARY>

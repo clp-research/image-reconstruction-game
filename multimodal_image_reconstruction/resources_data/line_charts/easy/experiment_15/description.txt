@@ -1,0 +1,11 @@
+<DESCRIPTION>
+Title: Monthly ridership on London Underground (TfL) in 2023 (millions of journeys)
+Chart type: Single-series line chart
+X-axis: Month (Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec)
+Y-axis: Journeys (millions), range 75 to 115, tick every 5
+Data (millions): Jan 83, Feb 88, Mar 96, Apr 100, May 102, Jun 104, Jul 101, Aug 92, Sep 103, Oct 106, Nov 104, Dec 90
+Style: White background; line color deep teal (#0B7285), 2.5px; circular markers 4px in light teal (#66D9E8); light gray gridlines (#E9ECEF); highlight Aug and Dec points with slightly larger markers (6px) to emphasize summer and holiday dips.
+</DESCRIPTION>
+<SUMMARY>
+Ridership rises from January to a mid-year high in June, then dips in July and falls notably in August.  
+It rebounds through autumn to an October peak before dropping sharply again in December.</SUMMARY>

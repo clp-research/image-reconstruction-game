@@ -1,0 +1,9 @@
+<DESCRIPTION>
+Pie chart title: "Typical Weekly Household Grocery Spending (Share)". Use 4 slices that sum to 100%.
+Data: Fresh produce 32%, Meat & seafood 26%, Packaged pantry items 24%, Dairy & eggs 18%.
+Instructions: Place category name + percent labels inside each wedge; use distinct, muted colors (green, red, tan, blue). No legend. Start the first slice at 12 o’clock and go clockwise.
+</DESCRIPTION>
+<SUMMARY>
+A four-slice pie where Fresh produce is the largest segment (32%), followed by Meat & seafood (26%), Packaged pantry items (24%), and Dairy & eggs (18%).
+Each wedge contains an inside label with category and percentage, with no legend and muted contrasting colors.
+</SUMMARY>

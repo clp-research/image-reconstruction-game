@@ -1,0 +1,8 @@
+<DESCRIPTION>
+Set canvas to landscape with a light warm-gray background (#F3F1ED). Use dark charcoal strokes (#2B2B2B) of medium thickness; auxiliary constructions dashed in muted maroon (#8B3A3A). Place four labeled points A, B, C, D to form a general quadrilateral with AB horizontal: A at left, B at right, C above-right of B, D above-left of A (so ABCD is a convex trapezoid-like shape but not symmetric). Draw segments AB, BC, CD, DA to outline quadrilateral ABCD. Draw diagonals AC and BD in solid charcoal.
+At the intersection of AC and BD, mark point E with a small filled dot and label “E”. On diagonal AC, place equal tick marks on AE and EC (one tick on each) to indicate AE = EC. On diagonal BD, place equal double tick marks on BE and ED (two ticks on each) to indicate BE = ED. Add a small angle marker at E between rays EA and EB (one arc) and a matching angle marker between rays EC and ED (one arc) to indicate vertical angles ∠AEB and ∠CED. Add another pair of matching angle markers at E between EB and EC (double arc) and between ED and EA (double arc) to indicate ∠BEC = ∠DEA.
+Optionally, lightly label the diagonals near their midpoints with small text “AC” and “BD” in dark gray (#444444). No grid, no circle; keep all labels in a clean serif font.
+</DESCRIPTION>
+<SUMMARY>
+A convex quadrilateral ABCD is shown with both diagonals AC and BD intersecting at E.  
+Tick marks indicate E bisects both diagonals, and paired arcs at E mark equal vertical angles.</SUMMARY>

@@ -1,0 +1,5 @@
+Facciamo un gioco. Ti mostrerò un'immagine e tu dovrai fornirmi
+la descrizione più accurata possibile. La descrizione dovrà
+catturare ogni dettaglio ed essere estremamente precisa. Il risultato dovrà consistere in un tag iniziale <PROCESSO DI RIFLESSIONE>
+in cui descriverai il processo mentale utilizzato durante l'elaborazione dell'immagine, seguito da una seconda parte con un tag iniziale <DESCRIZIONE>
+contenente la descrizione. Rispondi solo con i due tag e il contenuto relativo.

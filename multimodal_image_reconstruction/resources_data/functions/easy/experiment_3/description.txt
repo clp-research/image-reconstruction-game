@@ -1,0 +1,15 @@
+<DESCRIPTION>
+Define \(f:\mathbb{R}\to\mathbb{R}\) by
+\[
+f(x)=
+\begin{cases}
+e^{x/2}\cos(2x)+\dfrac{x^2}{4}, & x\le 0,\\[6pt]
+\sqrt{x+1}+\ln(x+1)-\dfrac{x}{3}+\sin(3x), & 0<x<2,\\[8pt]
+\ln(x+1)+\dfrac{1}{x-1}-\dfrac{(x-2)^2}{10}\cos x, & x\ge 2.
+\end{cases}
+\]
+</DESCRIPTION>
+<SUMMARY>
+Left: a damped oscillatory curve (from \(e^{x/2}\cos 2x\)) riding on a gentle upward parabola.  
+Middle to right: a slow \(\sqrt{\cdot}+\ln\) rise with sine wiggles, then a log growth with a mild ripple term and a small rational spike just right of \(x=1\).
+</SUMMARY>

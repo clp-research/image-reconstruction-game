@@ -1,0 +1,14 @@
+<DESCRIPTION>
+Set a white canvas with a faint light-gray grid (10% opacity). Use stroke width 2 px for main edges and 1.5 px for auxiliary marks; label font sans-serif 14 pt in black.
+Construct segment AB horizontally: A(1,2), B(9,2) in dark charcoal (#2B2B2B). Place point C at (3,7) and point D at (7,7) in the same color.
+Draw segments AC and BC to form triangle ABC; draw segments AD and BD to form triangle ABD (a kite-like figure sharing base AB). Keep AC, BC, AD, BD solid.
+Mark AB as the common base with a small label “AB” centered below it; label points A, B, C, D slightly offset from each point.
+Add congruency tick marks (single tick) on segments AC and AD to indicate AC = AD; add congruency tick marks (double tick) on segments BC and BD to indicate BC = BD. Use tick color deep magenta (#B0127B).
+Draw diagonal CD as a dashed line (dash pattern 6 px on, 4 px off) in medium blue (#2E6BE6).
+Construct the intersection point E of CD with AB; mark E with a small filled circle in blue and label it “E”.
+At E, draw a small right-angle box between CD and AB (indicating CD ⟂ AB) using the same blue.
+Optionally place a small label “⊥” near the right-angle box; do not add any other angles or measurements.
+</DESCRIPTION>
+<SUMMARY>
+A symmetric kite-like quadrilateral is formed by two triangles sharing base AB, with tick marks showing AC = AD and BC = BD.  
+The dashed diagonal CD intersects AB at E, where a right-angle marker shows CD is perpendicular to AB.</SUMMARY>

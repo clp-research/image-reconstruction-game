@@ -1,0 +1,15 @@
+<DESCRIPTION>
+Define \(f:\mathbb{R}\to\mathbb{R}\) by
+\[
+f(x)=
+\begin{cases}
+-1+\dfrac{(x+2)^2}{4}+\dfrac{1}{2}\sin(3x), & x\le -1,\\[6pt]
+x\,e^{-x^2}+\left|x+\dfrac12\right|-\dfrac34, & -1<x<1,\\[8pt]
+\ln(x+1)+\dfrac{1}{x+2}+\dfrac12\cos\!\big(2(x-1)\big), & x\ge 1.
+\end{cases}
+\]
+</DESCRIPTION>
+<SUMMARY>
+Left: rising quadratic baseline with medium-amplitude sine ripples up to \(x=-1\).  
+Center: small bump \(x e^{-x^2}\) plus a V-kink; right: slow log rise with a decaying \(1/(x+2)\) term and steady cosine waves.
+</SUMMARY>

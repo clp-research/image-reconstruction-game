@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a pie chart titled "Global electricity generation by source (approx. 2023)". Use 4 slices that sum to 100%: Fossil fuels 60%, Renewables 30%, Nuclear 9%, Other 1%. Label each wedge with category name and percentage, and include a small legend on the right in the same order.
+</DESCRIPTION>
+<SUMMARY>
+A four-slice pie with Fossil fuels taking about three-fifths of the circle and Renewables about three-tenths.
+Nuclear is a small wedge under one-tenth, and Other is a thin sliver; all slices show percent labels with a right-side legend.
+</SUMMARY>

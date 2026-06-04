@@ -1,0 +1,15 @@
+<DESCRIPTION>
+Set a 2D coordinate plane with axes hidden. Use a medium-thickness dark-slate stroke (#2F3B44) for main edges, thinner gray (#8A8F95) for auxiliary lines, and teal (#1AA6A6) for a circle. Angle markers in magenta (#C03A8B); right-angle markers in navy (#223A70). Font: simple serif, black.
+Construct an oblique parallelogram \(ABCD\) with \(A(0,0)\), \(B(6,0)\), \(D(1.5,3.5)\), hence \(C(7.5,3.5)\). Draw sides \(AB,BC,CD,DA\) with main-edge styling.
+Mark midpoints \(M\) of \(AB\) and \(N\) of \(CD\) with small filled dots; compute \(M(3,0)\), \(N(4.5,3.5)\). Draw segment \(MN\) (auxiliary gray, dashed).
+Construct the circle \(\omega\) with diameter \(MN\): center \(O\) is midpoint of \(MN\), \(O(3.75,1.75)\), radius \(r=|MN|/2\). Draw \(\omega\) in teal, medium thickness.
+Draw diagonal \(AC\) with main-edge styling; label intersection points with the circle: let \(\omega\cap AC=\{P,Q\}\) with \(P\) closer to \(A\) and \(Q\) closer to \(C\). Mark \(P,Q\) with small filled dots.
+From point \(B\), drop a perpendicular to diagonal \(AC\): draw line through \(B\) perpendicular to \(AC\) meeting \(AC\) at \(H\). Draw segment \(BH\) in auxiliary gray; add a right-angle marker at \(H\) between \(BH\) and \(AC\).
+From point \(D\), drop a perpendicular to diagonal \(AC\): draw line through \(D\) perpendicular to \(AC\) meeting \(AC\) at \(K\). Draw segment \(DK\) in auxiliary gray; add a right-angle marker at \(K\) between \(DK\) and \(AC\).
+Connect \(B\) to \(P\) and \(D\) to \(Q\) with main-edge styling to create two transversals \(BP\) and \(DQ\).
+At center \(O\), draw radii \(OP\) and \(OQ\) in thin teal; mark the central angle \(\angle POQ\) with a magenta arc and label it \(\theta\).
+Label all points \(A,B,C,D,M,N,O,P,Q,H,K\) with slight offsets to avoid overlap; keep the diagram uncluttered by not showing numerical coordinates.
+</DESCRIPTION>
+<SUMMARY>
+An oblique parallelogram \(ABCD\) contains circle \(\omega\) with diameter joining midpoints \(M\) of \(AB\) and \(N\) of \(CD\), intersecting diagonal \(AC\) at \(P\) and \(Q\).  
+Perpendiculars from \(B\) and \(D\) meet \(AC\) at \(H\) and \(K\), and radii \(OP, OQ\) mark the central angle \(\angle POQ=\theta\).</SUMMARY>

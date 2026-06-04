@@ -1,0 +1,19 @@
+<DESCRIPTION>
+Define \(f(x)=B(x)+O_1(x)+O_2(x)+O_3(x)\) for all real \(x\), where  
+\[
+B(x)=0.15x^3-0.9x+\ln\!\bigl(1+(x-0.4)^4\bigr)-0.75\arctan(2x)-0.6\ln\!\bigl(1+e^{-(x+1.2)}\bigr),
+\]
+\[
+O_1(x)=\frac{0.9}{1+(x-0.7)^2}\,\sin\!\Bigl(6x+3x^2+2\ln(1+x^2)+1.8\sin(3x)\Bigr),
+\]
+\[
+O_2(x)=e^{-0.35(x+2)^2}\,\cos\!\Bigl(18(x+2)^3+\tfrac{6}{x+2.25}+\ln(1+(x+2)^2)\Bigr),
+\]
+\[
+O_3(x)=e^{-0.12(x-1.6)^2}\,\sin\!\Bigl(32x^2+7\cos(4x)\Bigr)\;+\;0.18|x-0.1|^{1/3}\sin\!\Bigl(\tfrac{14}{0.2+|x-0.1|}\Bigr).
+\]
+</DESCRIPTION>
+<SUMMARY>
+An asymmetric cubic/log/arctan baseline with soft-saturation on the far left and subtle kinks from rational and cusp-weighted terms.  
+Layered phase-warped oscillations include a rationally intensified packet near \(x\approx-2.25\), a damped burst near \(x\approx1.6\), and a sharp cusp-anchored micro-ripple around \(x\approx0.1\).
+</SUMMARY>

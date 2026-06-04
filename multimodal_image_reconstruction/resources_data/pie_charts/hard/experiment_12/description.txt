@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Pie chart topic: Global energy-related CO₂ emissions by sector (percent share; sums to 100), using a donut style (inner radius ≈ 55%).
+Data (deterministic): Electricity & heat production 36%, Transport 23%, Manufacturing & construction 19%, Buildings (direct fuel use) 10%, Other energy industries 6%, Other sectors 6%.
+Plot settings: start angle 110° (clockwise); thin white borders (1.2 px) between slices; place percent labels inside slices (hide labels for slices <6%); add a right-side legend with category names and percentages; title “Global energy-related CO₂ emissions by sector”.
+Colors (distinct palette): Electricity & heat #2E5AAC (deep cobalt), Transport #F28E2B (tangerine), Manufacturing #59A14F (green), Buildings #B07AA1 (mauve), Other energy industries #76B7B2 (teal), Other sectors #EDC948 (mustard). No explosion.
+</DESCRIPTION>
+<SUMMARY>
+A large deep-cobalt wedge (Electricity & heat, 36%) leads, followed by a substantial tangerine Transport slice (23%) and a strong green Manufacturing slice (19%).
+Three smaller wedges—mauve Buildings (10%), teal Other energy industries (6%), and mustard Other sectors (6%)—complete the donut with crisp white separators.
+</SUMMARY>

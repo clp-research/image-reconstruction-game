@@ -1,0 +1,12 @@
+<DESCRIPTION>
+Data (UK CPI inflation rate, annual average %, ONS): 2019=1.8, 2020=0.9, 2021=2.6, 2022=9.1, 2023=7.4.
+Create a vertical bar chart with categories on x-axis ["2019","2020","2021","2022","2023"] and y-axis label "Inflation rate (%)" scaled 0 to 10 with tick step 2.
+Set figure size 7x4 inches; chart background color "#F3F7E9" and plotting area color "#FFFFFF"; draw subtle horizontal gridlines (y only) with color "#D6D6D6", linewidth 0.7, alpha 0.7.
+Bar fill color "#3B82F6" with edge color "#1E3A8A" linewidth 1.0; bar width 0.6.
+Add title "UK CPI Inflation (Annual Average), 2019–2023" in dark gray "#2F2F2F".
+Place value labels above each bar formatted to one decimal, font size 9, color "#7C3AED", offset 0.15.
+</DESCRIPTION>
+<SUMMARY>
+Five blue bars show low inflation in 2019–2021, a sharp spike in 2022, and a decline in 2023.
+The plot uses a pale green figure background, light gray horizontal gridlines, and purple numeric labels above bars.
+</SUMMARY>

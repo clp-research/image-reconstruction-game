@@ -1,0 +1,9 @@
+<DESCRIPTION>
+Create a single-series line chart titled "Global mean sea level rise vs 1993 baseline (satellite altimetry)". 
+X-axis: Year (2015, 2017, 2019, 2021, 2023, 2024). Y-axis: Sea level change (mm, relative to 1993 baseline), range 60 to 115 with tick every 10.
+Plot values (year, mm): (2015, 66), (2017, 74), (2019, 85), (2021, 94), (2023, 102), (2024, 108).
+Style: white background; line color deep teal (#007C7A), 2.5 px width; circular markers 5 px in pale yellow (#FFD66B) with teal edge; light gray dashed gridlines (#D9D9D9); no legend (single line). Add small annotation at 2024: "≈108 mm".
+</DESCRIPTION>
+<SUMMARY>
+The line rises steadily across all years with no dips, indicating continuous sea level increase.  
+The slope is moderate early on and slightly steeper from 2019 to 2024.</SUMMARY>

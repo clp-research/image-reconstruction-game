@@ -1,0 +1,9 @@
+<DESCRIPTION>
+Bar chart data (real-world): United States retail gasoline average price, all grades, annual average (USD per gallon) from U.S. EIA.
+Values: 2019=2.60, 2020=2.17, 2021=3.01, 2022=3.95, 2023=3.52.
+Plotting instructions: Create a vertical bar chart (single series). X-axis categories: 2019, 2020, 2021, 2022, 2023 (in chronological order). Y-axis label: "USD per gallon" with range 0 to 4.5 and major ticks every 0.5. Bar fill color: teal (#1F9E9E); bar edge color: charcoal (#2B2B2B) with 0.8 pt line; bar width 0.65. Add light gray horizontal gridlines (#D9D9D9) at major ticks; white plot background. Title: "U.S. Average Retail Gasoline Price (Annual Avg)". Use sans-serif font; title 12 pt, axis labels 10 pt. No legend. Place value labels above each bar with 2 decimals.
+</DESCRIPTION>
+<SUMMARY>
+Five teal bars rise from 2019–2022, with the tallest in 2022, then drop in 2023.  
+A white background with light gray horizontal gridlines and numeric labels above each bar.  
+</SUMMARY>

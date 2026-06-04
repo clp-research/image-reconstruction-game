@@ -1,0 +1,8 @@
+<DESCRIPTION>
+Title: "Average U.S. Household Annual Energy Use by Source (Approx., 2022)"; pie chart with 8 slices totaling 100%.
+Data (percent of household energy): Electricity 44, Natural gas 36, Gasoline (vehicles) 11, Propane 3, Fuel oil/kerosene 2, Wood 2, Solar (rooftop) 1, Other 1.
+Plotting instructions: Start angle 110° (clockwise). Colors: Electricity #2E86AB (blue), Natural gas #F29F05 (amber), Gasoline #D1495B (red), Propane #7FB069 (green), Fuel oil #5D576B (slate), Wood #8D5A44 (brown), Solar #F6D743 (yellow), Other #BFC0C0 (light gray). Use white wedge borders (1.5 pt). Explode only Solar by 0.06. Label wedges with percent values; include legend on right. Optional note under chart: mean share = 12.5%, standard deviation ≈ 16.0%.
+</DESCRIPTION>
+<SUMMARY>
+Electricity and natural gas dominate the pie, together occupying about four-fifths of the circle, with gasoline a clear third-largest segment.  
+The remaining five sources form a thin tail of small wedges, including two 1% slivers and a slightly separated solar slice.</SUMMARY>

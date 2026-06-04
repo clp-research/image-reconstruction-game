@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a vertical bar chart of annual global smartphone shipments (IDC, billions of units), 2019–2023. Data: 2019=1.37, 2020=1.29, 2021=1.35, 2022=1.21, 2023=1.17. Use a pure-white figure and axes background (#FFFFFF). Bar fill: muted orange (#E28A3B) with thin dark-brown edges (#4A2C12, linewidth 1). No gridlines. X-axis label: "Year"; Y-axis label: "Shipments (billion units)"; y-limits 1.10 to 1.45 with ticks every 0.05. Add value labels above bars with 2 decimals in dark-brown (#4A2C12), fontsize 9. Title: "Global Smartphone Shipments (IDC), 2019–2023" in black, fontsize 12.
+</DESCRIPTION>
+<SUMMARY>
+Five muted-orange bars on a white background show shipments falling from 2019 to 2020, recovering slightly in 2021, then declining through 2023.  
+No gridlines are shown, and small dark labels above each bar display values around 1.17–1.37 billion units.
+</SUMMARY>

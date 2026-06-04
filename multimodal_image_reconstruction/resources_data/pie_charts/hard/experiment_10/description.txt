@@ -1,0 +1,6 @@
+<DESCRIPTION>
+Create a pie chart titled "Global passenger car sales by powertrain (2023)". Use these deterministic shares (sum = 100): Petrol 38%, Hybrid (HEV) 25%, Battery electric (BEV) 18%, Diesel 10%, Plug-in hybrid (PHEV) 6%, Other (LPG/CNG/fuel cell) 3%. Plot as a donut (inner radius ~55%) with 2 px white slice borders. Colors: Petrol #E45756 (red), Hybrid #4C78A8 (blue), BEV #59A14F (green), Diesel #9D7660 (brown), PHEV #B279A2 (purple), Other #F28E2B (orange). Start angle 110°, order slices clockwise as listed. Add percentage labels only for slices ≥6%, and place a legend on the right with the same order.
+</DESCRIPTION>
+<SUMMARY>
+Two largest wedges are Petrol (38%) and Hybrid (25%), together spanning roughly two-thirds of the donut.  
+BEV (18%) is a strong third, while Diesel (10%), PHEV (6%), and Other (3%) appear as progressively smaller segments.</SUMMARY>

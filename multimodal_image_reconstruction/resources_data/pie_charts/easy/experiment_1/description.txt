@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a pie chart titled "Household electricity use by appliance (typical U.S. home)". Use 5 slices that sum to 100%: Space heating 15%, Water heating 19%, Air conditioning 12%, Refrigeration 8%, Lighting + electronics + other 46%. Label each slice with the category name and percentage; sort slices from largest to smallest and use distinct, muted colors with a legend on the right.
+</DESCRIPTION>
+<SUMMARY>
+A five-slice pie chart with one dominant segment for “Lighting + electronics + other” taking just under half the circle.  
+Four smaller slices for heating, water heating, air conditioning, and refrigeration fill the remainder, each labeled with percentages.  
+</SUMMARY>

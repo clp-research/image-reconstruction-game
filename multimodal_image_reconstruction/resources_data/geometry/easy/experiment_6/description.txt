@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Set a white background with light gray grid removed; use line thickness 2 px. Draw a circle with center O using medium navy stroke (#1F3A93) and no fill. Draw a diameter AB as a horizontal line through O from the left intersection A to the right intersection B; label A and B in black and label O slightly above the center in black. Choose a point P on the upper-right arc of the circle (not at A or B) and label it P in black; draw chords PA and PB in dark green (#0B6E4F). Mark the angle at P between PA and PB with a small orange arc (#F39C12) and place the label “90°” near the arc. Add a right-angle square marker at P (orange stroke) aligned with the two chords. Optionally place a small caption outside the circle near the bottom: “Angle in a semicircle” in gray (#666666) using a simple sans-serif font.
+</DESCRIPTION>
+<SUMMARY>
+A navy circle has a horizontal diameter AB through center O, with a point P on the upper arc connected to A and B by green chords.  
+The angle ∠APB is highlighted in orange and marked as 90°, showing the semicircle right-angle property.
+</SUMMARY>

@@ -1,0 +1,170 @@
+[
+    {
+        "model_name": "Qwen3-VL-30B-A3B-Instruct",
+        "model_id": "Qwen/Qwen3-VL-30B-A3B-Instruct-FP8",
+        "backend": "openai_compatible",
+        "release_date": "2024-04-18",
+        "open_weight": true,
+        "parameters": "30B",
+        "languages": [
+            "en",
+            "zh"
+        ],
+        "context_size": "32k",
+        "license": {
+            "name": "Meta",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        },
+        "model_config": {
+            "multimodality": {
+                "single_image": true,
+                "multiple_images": true,
+                "audio": false,
+                "video": false
+            }
+        }
+    },
+    {
+        "model_name": "flux.2-klein-4b",
+        "model_id": "black-forest-labs/flux.2-klein-4b",
+        "backend": "openrouter",
+        "parameters": "4B",
+        "description": "Black Forest Labs Flux 2 Klein 4B",
+        "model_config": {
+            "multimodality": {
+                "single_image": true,
+                "multiple_images": false,
+                "audio": false,
+                "video": false
+            }
+        }
+    },
+    {
+        "model_name": "gemini-3.1-nanobanana",
+        "model_id": "google/gemini-3.1-flash-image-preview",
+        "backend": "openrouter",
+        "description": "Google: Nano Banana Pro (Gemini 3.1 flash image preview)",
+        "model_config": {
+            "multimodality": {
+                "single_image": true,
+                "multiple_images": true,
+                "audio": false,
+                "video": false
+            }
+        }
+    },
+    {
+        "model_name": "gemini-3-pro-preview",
+        "model_id": "google/gemini-3-pro-preview",
+        "backend": "openrouter",
+        "description": "Google Gemini 3 Pro Preview",
+        "model_config": {
+            "multimodality": {
+                "single_image": true,
+                "multiple_images": true,
+                "audio": false,
+                "video": false
+            }
+        }
+    },
+    {
+        "model_name": "flux.2-pro",
+        "model_id": "black-forest-labs/flux.2-pro",
+        "backend": "openrouter",
+        "description": "Black Forest Labs Flux 2 Pro",
+        "model_config": {
+            "multimodality": {
+                "single_image": true,
+                "multiple_images": false,
+                "audio": false,
+                "video": false
+            }
+        }
+    },
+    {
+        "model_name": "claude-haiku-4.5",
+        "model_id": "anthropic/claude-haiku-4.5",
+        "backend": "openrouter",
+        "description": "Anthropic Claude Haiku 4.5",
+        "model_config": {
+            "multimodality": {
+                "single_image": true,
+                "multiple_images": true,
+                "audio": false,
+                "video": false
+            }
+        }
+    },
+    {
+        "model_name": "claude-3-haiku",
+        "model_id": "anthropic/claude-3-haiku",
+        "backend": "openrouter",
+        "description": "Anthropic Claude 3 Haiku",
+        "model_config": {
+            "multimodality": {
+                "single_image": true,
+                "multiple_images": true,
+                "audio": false,
+                "video": false
+            }
+        }
+    },
+    {
+        "model_name": "gpt-5-mini",
+        "model_id": "openai/gpt-5-mini",
+        "backend": "openrouter",
+        "description": "OpenAI GPT-5 Mini",
+        "model_config": {
+            "reasoning_model": true,
+            "multimodality": {
+                "single_image": true,
+                "multiple_images": true,
+                "audio": false,
+                "video": false
+            }
+        }
+    },
+    {
+        "model_name": "gpt-image-1",
+        "model_id": "gpt-image-1",
+        "backend": "azure",
+        "description": "OpenAI GPT-1 Image",
+        "model_config": {
+            "multimodality": {
+                "single_image": true,
+                "multiple_images": true,
+                "audio": false,
+                "video": false
+            }
+        }
+    },
+    {
+        "model_name": "gpt-image-1.5",
+        "model_id": "gpt-image-1.5",
+        "backend": "azure",
+        "description": "OpenAI GPT-1.5 Image",
+        "model_config": {
+            "multimodality": {
+                "single_image": true,
+                "multiple_images": true,
+                "audio": false,
+                "video": false
+            }
+        }
+    },
+    {
+        "model_name": "gpt-5.2",
+        "model_id": "gpt-5.2",
+        "backend": "azure",
+        "description": "OpenAI gpt5",
+        "model_config": {
+            "multimodality": {
+                "single_image": true,
+                "multiple_images": true,
+                "audio": false,
+                "video": false
+            },
+            "reasoning_model": true
+        }
+    }
+]

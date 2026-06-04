@@ -1,0 +1,12 @@
+<DESCRIPTION>
+Set a clean white background with a faint light-gray grid (10% opacity). Use line weight 2.2 px for main edges, 1.2 px for auxiliary lines. Use colors: main polygon in dark maroon #6E1E2A, diagonals in steel blue #2F5D8A, right-angle marker in black, equal-length tick marks in black, point markers as solid black dots, labels in dark gray #333.
+Place points A(120,120), B(420,120), C(460,300), D(80,300) and draw quadrilateral ABCD with solid maroon segments AB, BC, CD, DA (a non-rectangular parallelogram with AB ∥ CD and AD ∥ BC by construction).
+Draw diagonals AC and BD as solid steel-blue segments; let E be their intersection (compute intersection and mark with a black dot).
+Add tick marks on AC: place one tick on segment AE and a matching one tick on segment EC to indicate AE = EC. Add double tick marks on BD: two ticks on segment BE and matching two ticks on segment ED to indicate BE = ED.
+At vertex B, draw a small angle arc (radius ~18 px) between BA and BD, and a matching arc (same style) between BD and BC to indicate ∠ABD = ∠DBC (diagonal BD bisects angle ABC). Use thin black arcs.
+Label points A, B, C, D, E near their positions with small offsets to avoid overlap; label diagonals “AC” and “BD” lightly near their midpoints in steel-blue text.
+</DESCRIPTION>
+<SUMMARY>
+A maroon parallelogram ABCD is shown with both steel-blue diagonals AC and BD intersecting at E, where each diagonal is marked as bisected.  
+At vertex B, matching angle arcs indicate that diagonal BD bisects ∠ABC, and all points are clearly labeled.
+</SUMMARY>

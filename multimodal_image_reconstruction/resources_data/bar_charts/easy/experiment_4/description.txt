@@ -1,0 +1,8 @@
+<DESCRIPTION>
+Bar chart data (real-world): Global CO2 emissions from fossil fuels and cement (GtCO2) by year (Global Carbon Budget estimates). Values: 2019=36.7, 2020=34.8, 2021=36.4, 2022=37.2, 2023=37.4.
+Plot: 5 vertical bars on x-axis [2019,2020,2021,2022,2023], y-axis label "GtCO2". Figure size 7x4 inches, background #F7F1E8. Bars color #7A5CFA with 15% transparency, thin black edgecolor (#222222) linewidth 0.8. Add y-axis range 0–40 with ticks every 5; show vertical gridlines only (x-grid) in #D8D2C7 solid linewidth 0.6; no horizontal gridlines. Place value labels above bars in #1E1E1E, font size 9, rotated 0°. Title: "Global CO2 emissions (fossil fuels & cement), 2019–2023" in #2B2B2B.
+</DESCRIPTION>
+<SUMMARY>
+Five semi-transparent violet bars dip in 2020 and then rise through 2023, with 2023 marginally highest.  
+Beige background with light vertical gridlines only, and small dark value labels above each bar.
+</SUMMARY>

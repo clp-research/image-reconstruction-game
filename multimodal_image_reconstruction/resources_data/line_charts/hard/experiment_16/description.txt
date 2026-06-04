@@ -1,0 +1,14 @@
+<DESCRIPTION>
+Create a medium-complexity line chart of monthly US Retail Gasoline (All Grades) Price, dollars per gallon, Jan 2023–Dec 2024 (real-world series; use deterministic values below).
+X-axis: Month (2023-01 to 2024-12, tick every 2 months, labels rotated 45°). Y-axis: $/gal from 3.00 to 4.40 with gridlines (light grey #E6E6E6).
+Plot line with circular markers: line color teal (#0F8B8D), marker fill white, marker edge teal; line width 2.
+Add a shaded horizontal band for mean ±1 SD across the full plot: mean = 3.58, SD = 0.25, band from 3.33 to 3.83 with semi-transparent lavender (#B39DDB, 20% opacity). Add dashed horizontal mean line in dark slate (#2F3E46).
+Add an annotation arrow at 2023-09 pointing to the local high “Late-summer peak”.
+Data ($/gal):
+2023-01 3.49, 2023-02 3.55, 2023-03 3.49, 2023-04 3.67, 2023-05 3.72, 2023-06 3.60, 2023-07 3.76, 2023-08 3.85, 2023-09 3.88, 2023-10 3.66, 2023-11 3.34, 2023-12 3.14,
+2024-01 3.16, 2024-02 3.30, 2024-03 3.53, 2024-04 3.69, 2024-05 3.74, 2024-06 3.60, 2024-07 3.58, 2024-08 3.76, 2024-09 3.70, 2024-10 3.45, 2024-11 3.31, 2024-12 3.22.
+</DESCRIPTION>
+<SUMMARY>
+Prices rise into a clear late-summer peak in 2023, then drop to a winter low before recovering through spring 2024.  
+Most 2024 months sit inside the mean±SD band, with brief moves above it in late spring and late summer, and below it in winter.  
+</SUMMARY>

@@ -1,0 +1,17 @@
+<DESCRIPTION>
+1) Set a 2D coordinate plane (no axes shown). Use background white, thin grey construction lines (#B0B0B0), main edges dark navy (#1D2B53), highlighted lines teal (#1BA6A6), and right-angle markers in orange (#E07A2D). Use a clean serif font for labels.
+2) Construct a regular pentagon PQRST (counterclockwise) with circumradius 5 cm centered at O. Place O at (0,0) and vertices:
+   P at angle 90°, Q at 18°, R at -54°, S at -126°, T at 162° (all degrees), i.e., coordinates (5cosθ, 5sinθ). Draw all five sides in dark navy, label vertices.
+3) Draw diagonals PR and QS in dark navy; they intersect at point X (compute intersection). Mark X with a small solid dot (black) and label it.
+4) From X drop a perpendicular to side ST: construct the line through X perpendicular to ST, let it meet ST at U. Draw segment XU in teal, and add a right-angle marker at U (between XU and ST) in orange. Mark U with a small open circle and label it.
+5) Construct the midpoint V of side QR (use perpendicular bisector of QR or coordinate midpoint). Mark V with a small solid dot and label it. Draw segment XV in teal.
+6) Draw the circle ω with diameter XV (center at midpoint of XV, radius = XV/2). Use a medium-thick purple stroke (#6A4C93). Keep it unfilled.
+7) Let ω intersect side QR at two points; choose the intersection closer to Q and name it A (if only tangent, still label the tangency point A). Mark A with a small solid dot and label it. Draw chord XA (teal) if A ≠ X.
+8) Extend line PR beyond R by 2–3 cm as a thin grey construction extension. Let ω intersect this extended ray at point B (choose the intersection outside segment PR). Mark B with a small solid dot and label it. Draw segment XB in teal.
+9) Add a single angle highlight: at point X, indicate ∠AXB with a small arc in red (#C62828) between rays XA and XB; place label “φ” near the arc.
+10) Final styling: keep construction extensions and perpendicular construction lines in thin grey; main pentagon and diagonals in dark navy; special segments XU, XV, XA, XB in teal; circle ω in purple; right-angle marker in orange; remove any coordinate grid display.
+</DESCRIPTION>
+<SUMMARY>
+A regular pentagon PQRST is drawn with diagonals PR and QS intersecting at X, and a perpendicular from X meets ST at U.  
+Midpoint V of QR defines circle ω with diameter XV, intersecting QR at A and the extension of PR at B, with angle ∠AXB marked φ at X.
+</SUMMARY>

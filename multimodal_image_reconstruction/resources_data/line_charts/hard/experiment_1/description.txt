@@ -1,0 +1,13 @@
+<DESCRIPTION>
+Create a medium-complexity line chart titled "UK Household Energy Price Cap (Typical Dual Fuel, Ofgem)". 
+X-axis: Quarter (Apr 2019, Oct 2019, Apr 2020, Oct 2020, Apr 2021, Oct 2021, Apr 2022, Oct 2022, Apr 2023, Jul 2023). 
+Y-axis: Price cap (£ per year, typical usage).
+Plot a single line with circular markers: [1179, 1042, 1126, 1042, 1138, 1277, 1971, 2500, 3280, 2074].
+Add a horizontal dashed reference line for the mean (mean=1663) in slate gray (#6B7280), labeled "Mean £1663". 
+Shade ±1 standard deviation band (sd=812) around the mean using a semi-transparent light gray fill (#D1D5DB, 25% opacity).
+Style: main line color deep teal (#0F766E), marker fill white, marker edge deep teal; line width 2.5; gridlines on y-axis only, light gray (#E5E7EB). 
+Annotate the peak point at Oct 2022 ("Peak £2500") and Apr 2023 ("High £3280") with small black text; keep legend in top-left.
+</DESCRIPTION>
+<SUMMARY>
+Values stay near £1.0–1.3k from 2019 through 2021, then rise sharply in 2022–early 2023.
+After peaking in Apr 2023, the series drops noticeably by Jul 2023, remaining above the long-run mean.</SUMMARY>

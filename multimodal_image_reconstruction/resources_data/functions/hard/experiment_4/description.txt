@@ -1,0 +1,14 @@
+<DESCRIPTION>
+Define \(f:\mathbb{R}\to\mathbb{R}\) by
+\[
+f(x)=0.22x-\ln\!\big(1+e^{0.8(x+1)}\big)+0.6e^{-0.35(x-1.5)^2}\cos\!\big(5x+0.9x^3\big)+0.18\sin\!\big(9\ln(1+x^2)\big)
+\]
+\[
+\quad+0.12\,\arctan\!\big(3\sin(2x)\big)\,\sin\!\big(30x^2+4\sin(3x)\big)+0.25\,\frac{|x-0.4|}{1+(x-0.4)^2}\,\sin\!\big(20(x-0.4)\big)
++\frac{0.08}{1+e^{10(x-2)}}\sin(55x).
+\]
+</DESCRIPTION>
+<SUMMARY>
+Left-to-right trend rises then soft-saturates via the affine minus softplus baseline, with a localized bump-oscillation near \(x\approx1.5\) and a sharp cusp-like feature near \(x\approx0.4\).  
+Superimposed are irregular multi-scale ripples from log-warped sine, nested arctan–sin phase modulation, and a high-frequency packet that fades out past \(x\approx2\).
+</SUMMARY>

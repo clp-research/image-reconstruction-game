@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a grouped bar chart titled "Coffee consumption per capita in Nordic countries (2023)" using categories on x-axis: Finland, Norway, Sweden, Denmark, Iceland. Plot two series (kg of coffee per person per year): "Roasted coffee" values = [12.0, 9.9, 8.2, 8.7, 8.9] and "Instant coffee" values = [0.8, 0.6, 0.5, 0.4, 0.7]. Use bar width 0.36 with side-by-side grouping; set y-axis label "kg/person/year" and range 0–13.5 with ticks every 1.5; add light y-gridlines (solid, #e6e6e6). Color roasted bars deep burgundy (#7a1f3d) with 20% opacity hatch "//" in white; color instant bars cool slate (#4c6a92) with no hatch; add black edgecolor (#1a1a1a) linewidth 0.6. Add numeric value labels above each bar (one decimal). Compute and draw horizontal mean lines across full plot: roasted mean = 9.54 (dash-dot, #7a1f3d, linewidth 1.4) and instant mean = 0.60 (dotted, #4c6a92, linewidth 1.4). Add faint ±1 SD bands for each series using translucent fills: roasted SD = 1.50 band (fill #7a1f3d at alpha 0.08) and instant SD = 0.14 band (fill #4c6a92 at alpha 0.10). Place legend upper right with frame on and fontsize 9.
+</DESCRIPTION>
+<SUMMARY>
+Two bars per Nordic country compare 2023 per-capita roasted (burgundy) versus instant (slate) coffee consumption, with Finland tallest and all instant bars below 1 kg.  
+Dash-dot and dotted mean lines plus faint ±SD bands show roasted coffee varies much more (~9.54±1.50) than instant (~0.60±0.14) on a 0–13.5 kg scale.
+</SUMMARY>

@@ -1,0 +1,15 @@
+<DESCRIPTION>
+Set up a 2D coordinate plane with light grey grid disabled; use a white background. Use thick navy strokes for the main polygon, thinner dark-teal strokes for construction lines, and crimson for right-angle markers and highlighted segments. Use filled points as small black dots with labels in italic serif font.
+1) Plot points A(-2,0), B(3,0), C(4,2), D(1,4), E(-2,2). Connect in order A–B–C–D–E–A to form a convex pentagon ABCDE (thick navy).
+2) Draw diagonals AC and BD (thin dark-teal). Let their intersection be labeled X. (Ensure they intersect by construction; compute X as intersection of lines through A,C and B,D.)
+3) Draw the line through X perpendicular to side AB (the x-axis). Let it meet AB at H. Mark the right angle at H between XH and AB with a crimson square. Draw segment XH in dark-teal.
+4) Construct the midpoint M of segment CD and midpoint N of segment AE; mark them and label M, N. Draw segment MN (crimson, medium thickness).
+5) Draw circle ω with diameter MN (thin dark-teal). (Center is the midpoint of MN; radius is half of MN.) Let ω intersect diagonal AC at two points; label the intersection closer to A as P and the other as Q. Keep arc of ω fully drawn.
+6) Draw segments HP and HQ (thin dark-teal). Highlight chord PQ (crimson, medium thickness).
+7) Mark angle ∠PHQ at vertex H using a small arc (crimson) and label it φ near H.
+8) Optional clarity: lightly dash diagonals AC and BD outside the polygon boundaries if they extend beyond, but keep all polygon edges solid.
+</DESCRIPTION>
+<SUMMARY>
+A convex pentagon ABCDE is shown with diagonals AC and BD intersecting at X, and a perpendicular from X meeting AB at H with a right-angle marker.  
+Midpoints M of CD and N of AE define circle ω (diameter MN) cutting AC at P and Q, with chords PQ and rays HP,HQ forming angle φ at H.  
+</SUMMARY>

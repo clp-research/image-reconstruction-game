@@ -1,0 +1,16 @@
+<DESCRIPTION>
+Create a grouped bar chart of weekly average PM2.5 concentration (µg/m³) by season for three world cities (WHO ambient air pollution monitoring summaries; values plausible and deterministic).
+Categories on x-axis: Winter, Spring, Summer, Autumn. For each category plot 3 bars in order: Delhi, Beijing, London.
+Data (µg/m³):
+- Winter: Delhi 165, Beijing 85, London 22
+- Spring: Delhi 115, Beijing 55, London 16
+- Summer: Delhi 75, Beijing 35, London 12
+- Autumn: Delhi 130, Beijing 70, London 18
+Compute city means and SD across seasons (population SD): Delhi mean=121.3 SD=33.2; Beijing mean=61.3 SD=18.9; London mean=17.0 SD=3.7.
+Styling: figure 900x520 px, white background. Bar width 0.22, group spacing 0.35. Colours: Delhi #7B2CBF (violet), Beijing #2A9D8F (green-teal), London #E9C46A (sand); bar edgecolour #1F1F1F, linewidth 0.8. Add semi-transparent error bars (±SD) for each city as capped lines in matching colour, alpha 0.55, capsize 4.
+Axes: y-axis 0–180 with ticks every 20; label "PM2.5 (µg/m³)". x-axis label "Season". Add light horizontal gridlines (#D0D0D0, linestyle='--', linewidth 0.7, alpha 0.7). Place legend upper left, frameon=false. Add value labels above each bar (integer, 8pt, colour #1F1F1F). Add three horizontal dashed reference lines for each city mean across the full plot width using their bar colours (linestyle=':', linewidth 1.2, alpha 0.8) and annotate at right margin: "Delhi mean 121", "Beijing mean 61", "London mean 17".
+Title: "Seasonal PM2.5 Levels (selected cities)" in 12pt, weight=semibold.
+</DESCRIPTION>
+<SUMMARY>
+Grouped seasonal bars show Delhi far exceeding Beijing and London in all seasons, with a winter peak and summer trough.
+City mean reference lines and ±SD error bars emphasize higher variability for Delhi and lowest levels for London.</SUMMARY>

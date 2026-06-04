@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a donut pie chart titled "Global Wine Consumption Share by Country (OIV, 2022)". Use these deterministic shares that sum to 100%: United States 15%, France 11%, Italy 10%, Germany 8%, United Kingdom 6%, Spain 5%, China 4%, Argentina 3%, Russia 3%, Australia 2%, Other countries 33%. Plot settings: start angle 120°, draw clockwise, donut hole = 55% radius, white slice borders (1.5 px). Colors (in order): US #4C78A8, France #F58518, Italy #54A24B, Germany #E45756, UK #72B7B2, Spain #EECA3B, China #B279A2, Argentina #FF9DA6, Russia #9D755D, Australia #BAB0AC, Other #2F2F2F. Show percentage labels only for slices ≥5% (1 decimal place) and include a legend on the right with full country names.
+</DESCRIPTION>
+<SUMMARY>
+Other countries (33%) is the largest wedge, followed by the United States (15%) and two similar-sized slices for France (11%) and Italy (10%).  
+A middle tier (Germany 8%, UK 6%, Spain 5%) is complemented by several small 2–4% slices forming a fine-grained remainder around the ring.
+</SUMMARY>

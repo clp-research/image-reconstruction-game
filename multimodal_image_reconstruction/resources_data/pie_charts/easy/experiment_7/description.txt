@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a 3-slice pie chart titled "Global smartphone operating system market share (2024)". Use these values (sum to 100%): Android 71%, iOS 28%, Other 1%. Color Android green, iOS gray-blue, Other light gray. Place percentage labels inside each slice and include a small legend below the pie.
+</DESCRIPTION>
+<SUMMARY>
+A three-slice pie where Android dominates roughly three-quarters, iOS takes just over a quarter, and Other is a thin sliver.  
+Inside percent labels are shown on slices, with a compact legend centered beneath the chart.
+</SUMMARY>

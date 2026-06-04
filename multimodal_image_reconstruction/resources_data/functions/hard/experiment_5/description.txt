@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Plot \(f(x)=0.18x^3-0.9x+0.6\ln\!\big(1+e^{-2x}\big)-0.45\ln(1+x^2)+0.22\,|x-0.8|^{3/2}+\dfrac{0.35\sin\!\big(5x^2+2\sin(3x)\big)}{1+0.6x^2}+0.28e^{-0.35(x+1.3)^2}\sin\!\big(38x+7\sin(2x^2)\big)+0.12\sin\!\Big(9\arctan(2x)+3\ln(1+x^2)\Big)\cos\!\big(6x+2\sin(4x)\big).\)
+</DESCRIPTION>
+<SUMMARY>
+Cubic-driven drift with logarithmic damping and a fractional-power cusp at \(x\approx0.8\), creating asymmetric curvature and a kink.  
+Layered oscillations: globally warped ripples, plus a strong localized high-frequency packet near \(x\approx-1.3\), yielding dense phase-scrambled waviness.
+</SUMMARY>

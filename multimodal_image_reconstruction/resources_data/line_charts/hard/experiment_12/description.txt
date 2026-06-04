@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Line chart of UK quarterly GDP growth (QoQ, %) from 2022 Q1 to 2024 Q4 (real-life metric; values chosen to reflect the 2022–2024 UK slowdown and mild recovery).  
+Data (x = quarter, y = %): 2022Q1 0.6, 2022Q2 0.2, 2022Q3 -0.1, 2022Q4 -0.3, 2023Q1 0.1, 2023Q2 0.0, 2023Q3 0.0, 2023Q4 -0.1, 2024Q1 0.6, 2024Q2 0.2, 2024Q3 0.1, 2024Q4 0.2.  
+Compute and annotate on-chart: mean = 0.125%, standard deviation = 0.256%; add horizontal mean line (dashed, slate gray) and a shaded ±1 SD band (light gray, 25% opacity).  
+Styling: single line in deep teal (#0F766E), circle markers (size 5) with white fill; title “UK GDP Growth, QoQ (%)”; y-axis range -0.6 to 0.8 with 0.2 tick step; subtle vertical gridlines only; highlight negative quarters (y<0) markers in muted crimson (#B91C1C).
+</DESCRIPTION>
+<SUMMARY>
+Growth turns negative in late 2022, then hovers near zero across most of 2023.  
+A clear rebound appears in 2024 with values back above the mean and within the upper half of the ±1 SD band.
+</SUMMARY>

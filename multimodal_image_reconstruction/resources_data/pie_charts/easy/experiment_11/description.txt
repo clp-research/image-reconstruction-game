@@ -1,0 +1,9 @@
+<DESCRIPTION>
+Pie chart title: "Average U.S. Household Annual Expenditures (BLS-style breakdown)".
+Use four slices summing to 100%: Housing 33%, Transportation 17%, Food 13%, Other expenses 37%.
+Label each wedge inside with category name and percent; use distinct solid colors (e.g., blue, orange, green, gray). No legend.
+</DESCRIPTION>
+<SUMMARY>
+A simple four-slice pie with "Other expenses" as the largest wedge (37%) and "Housing" next (33%).
+Two smaller wedges for "Transportation" (17%) and "Food" (13%) complete the circle, all labeled inside.
+</SUMMARY>

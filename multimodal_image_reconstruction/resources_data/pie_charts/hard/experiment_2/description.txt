@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a pie chart titled "Global Electricity Generation by Source (2019, %)" using these deterministic shares: Coal 36.7, Natural gas 23.5, Hydropower 15.8, Nuclear 10.3, Wind 5.3, Solar 2.7, Oil 2.8, Other renewables (biomass/geothermal) 2.9. Use a start angle of 120° and plot slices clockwise. Apply distinct colours: Coal #4D4D4D, Natural gas #1F77B4, Hydropower #2CA02C, Nuclear #9467BD, Wind #17BECF, Solar #F1C40F, Oil #8C564B, Other renewables #FF7F0E. Add labels with percentages rounded to 0.1%, include a legend on the right, and visually separate renewables (Hydro/Wind/Solar/Other) with a slightly thicker wedge edge line (white, 1.5 pt). No exploded slices; use a clean sans-serif font.
+</DESCRIPTION>
+<SUMMARY>
+Coal and natural gas together occupy about three-fifths of the pie, forming the two dominant segments.
+Hydropower and nuclear make mid-sized wedges, while wind, solar, oil, and other renewables appear as several smaller slices. 
+</SUMMARY>

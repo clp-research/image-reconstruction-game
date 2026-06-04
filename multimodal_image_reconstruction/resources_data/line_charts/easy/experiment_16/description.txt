@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a single-series line chart titled "Global smartphone shipments (annual, 2019–2024)". Use a white background, light-gray horizontal gridlines, and a teal line (#0AA6A6) with circular markers. X-axis: Year (2019, 2020, 2021, 2022, 2023, 2024). Y-axis: Shipments (billion units), range 0.9 to 1.5. Plot these data points (billions): 2019=1.37, 2020=1.29, 2021=1.35, 2022=1.21, 2023=1.17, 2024=1.20.
+</DESCRIPTION>
+<SUMMARY>
+Shipments dip in 2020, recover in 2021, then fall to a low in 2023.  
+A small rebound appears in 2024, still below the 2019 peak.
+</SUMMARY>

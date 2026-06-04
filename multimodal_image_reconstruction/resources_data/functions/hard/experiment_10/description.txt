@@ -1,0 +1,15 @@
+<DESCRIPTION>
+Plot \(f:\mathbb{R}\to\mathbb{R}\) defined by
+\[
+\begin{aligned}
+f(x)=&\;0.22x^3-0.9x+0.55\ln\!\big(1+e^{1.2x-0.7}\big)-0.35\ln\!\big(1+e^{-1.6x-0.4}\big)+0.3\arctan(2x)\\
+&\;+0.75\,e^{-0.35(x+1.1)^2}\,\sin\!\Big(\tfrac{7}{3}x^3+2\sin(3x)+\ln(1+x^2)\Big)\\
+&\;+0.38\,e^{-1.2(x-0.6)^2}\,\cos\!\Big(\tfrac{16}{1+(x-0.6)^2}+\tfrac{5}{2}x^2\Big)\\
+&\;+0.14\,\sin\!\Big(9x+\tanh(1.3x)\sin(6x)\Big)\;+\;0.09\,|x-0.15|^{0.7}\sin\!\Big(\tfrac{28}{1+40(x-0.15)^4}\Big).
+\end{aligned}
+\]
+</DESCRIPTION>
+<SUMMARY>
+A skewed polynomial/softplus trend with gentle saturation, crossed by several envelope-localized chirps that thicken near \(x\approx-1.1\) and \(x\approx0.6\).
+Global nested-phase ripples plus a small fractional-power cusp micro-burst near \(x\approx0.15\) create irregular, nonuniform waviness.
+</SUMMARY>

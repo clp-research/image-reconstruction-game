@@ -1,0 +1,17 @@
+<DESCRIPTION>
+Create a clustered bar chart of average weekday transit ridership in the United States by mode, comparing pre-pandemic (2019) vs post-pandemic (2023).  
+Categories (x-axis): Heavy rail (subway/metro), Light rail, Commuter rail, Bus.  
+Data (millions of unlinked passenger trips per average weekday):  
+2019 = [4.75, 0.44, 0.50, 4.90]  
+2023 = [3.05, 0.28, 0.33, 3.60]  
+Compute summary stats across the 4 modes for each year: mean_2019=2.65, sd_2019=2.25; mean_2023=1.82, sd_2023=1.52 (use population SD).  
+Plot settings: figure size 8.2x4.6 in, white background; bar width 0.36 with 0.04 gap between clustered bars; 2019 bars in #6A5ACD (slate purple) with 15% opacity hatch “//”; 2023 bars in #FF7F50 (coral) with solid fill; thin black edgecolor #222 and linewidth 0.6.  
+Add horizontal mean lines: 2019 mean as dashed #6A5ACD (linewidth 1.2), 2023 mean as dash-dot #FF7F50 (linewidth 1.2).  
+Y-axis: “Average weekday trips (millions)”, range 0 to 6.0, ticks every 1.0; light dotted gridlines #D9D9D9 on y only.  
+Add value labels atop each bar with 2 decimals, font size 9, color #222; title “US Public Transit Average Weekday Ridership by Mode: 2019 vs 2023”.  
+Legend bottom-center, 2 columns, no frame.
+</DESCRIPTION>
+<SUMMARY>
+Grouped purple (2019) and coral (2023) bars show all modes lower in 2023, with heavy rail and bus remaining the tallest categories.  
+Two horizontal mean lines highlight the overall drop from about 2.65M to 1.82M trips, with a light dotted y-grid aiding comparison.
+</SUMMARY>

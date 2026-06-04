@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Line chart of UK annual average unemployment rate (% of labour force), 2016–2024 (real-world: ONS, rounded).  
+X-axis: Year (2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024). Y-axis: Unemployment rate (%), range 3.0–5.5 with 0.5 tick spacing.  
+Plot a single line in teal (#0FA3B1), 2.5 px width, with small circular markers in dark slate (#2F4858). Light grey gridlines (#E6E6E6) and white background; title “UK Unemployment Rate (Annual Average), 2016–2024”.  
+Data values (%): 2016 4.9, 2017 4.4, 2018 4.1, 2019 3.8, 2020 4.5, 2021 4.6, 2022 3.7, 2023 4.2, 2024 4.4.
+</DESCRIPTION>
+<SUMMARY>
+Unemployment falls steadily from 2016 to 2019, then rises noticeably in 2020–2021.  
+It drops to a low in 2022 and then trends upward again through 2024.
+</SUMMARY>

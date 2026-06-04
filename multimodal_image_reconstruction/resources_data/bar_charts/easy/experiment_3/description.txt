@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Bar chart of total annual precipitation in London (Heathrow), mm, using fixed values: 2019=585, 2020=689, 2021=602, 2022=542, 2023=597. x-axis categories: ["2019","2020","2021","2022","2023"]; y-axis label "Precipitation (mm)"; y-limits 0–800 with ticks every 100. Plot vertical bars with color "#2E7D32" (forest green), edgecolor "#1B5E20", linewidth 1.0, bar width 0.65. Figure size 7×4 inches, background "#F5F5F5"; axes facecolor "#FFFFFF". Add light dotted horizontal gridlines (color "#BDBDBD", alpha 0.6, linestyle ":"). Place black value labels above bars (fontsize 9, offset +8). Title "London (Heathrow) annual precipitation" (fontsize 12).
+</DESCRIPTION>
+<SUMMARY>
+Five forest-green bars vary modestly, with 2020 the highest and 2022 the lowest.
+White plot area on a light gray figure background, dotted horizontal gridlines, and black labels above each bar.
+</SUMMARY>

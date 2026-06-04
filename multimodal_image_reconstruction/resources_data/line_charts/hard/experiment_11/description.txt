@@ -1,0 +1,11 @@
+<DESCRIPTION>
+Line chart of quarterly global smartphone shipments (millions of units), realistic pattern based on widely reported seasonality (Q4 holiday peaks).  
+Data (2022 Q1→2024 Q4): 2022: [310, 295, 305, 340]; 2023: [300, 285, 295, 335]; 2024: [315, 300, 310, 355].  
+Compute overall mean and SD across all 12 points; draw a thin dark-gray dashed horizontal mean line and a light-gray shaded band for ±1 SD.  
+Plot a single line in deep teal (#006D77) with circular markers (white fill, teal edge), linewidth 2; use a pale cream background (#FFF7E6) with subtle y-grid only.  
+Axes: x = quarter labels from “2022 Q1” to “2024 Q4”; y = “Shipments (million units)” from 260 to 380; title “Global smartphone shipments by quarter (2022–2024)”.
+</DESCRIPTION>
+<SUMMARY>
+All three years show recurring troughs in Q2 followed by strong climbs into Q4, producing a repeating seasonal wave.  
+2024 ends with the highest Q4 peak, lifting late-2024 values above the mean while mid-year points sit within the SD band.
+</SUMMARY>

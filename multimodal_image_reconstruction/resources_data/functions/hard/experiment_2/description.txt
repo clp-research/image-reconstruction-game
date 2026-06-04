@@ -1,0 +1,6 @@
+<DESCRIPTION>
+Plot \(f(x)=\big(x^2-1.6x+0.2\big)e^{-0.25x^2}+0.65\ln\!\big(1+x^2\big)-0.9\arctan(1.2x)+0.55\,\big|\sin(1.7x)\big|^{1/2}+\frac{0.28\,\sin\!\big(9x^2+2x\big)}{1+0.35x^2}+0.22\,e^{-6(x-1.1)^2}\sin\!\big(28(x-1.1)\big)+0.18\,\cos\!\big(3x+\ln(1+x^2)\big).\)
+</DESCRIPTION>
+<SUMMARY>
+A gently varying baseline with asymmetric growth/leveling, shaped by a Gaussian-weighted quadratic plus log–arctan terms and a persistent rectified ripple.  
+Dense nonuniform oscillations from a quadratic-phase term and a localized high-frequency burst near \(x\approx1.1\), with an additional phase-warped cosine modulation.</SUMMARY>

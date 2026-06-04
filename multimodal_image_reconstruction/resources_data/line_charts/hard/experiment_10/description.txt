@@ -1,0 +1,9 @@
+<DESCRIPTION>
+Plot a medium-complexity line chart of monthly Global mean atmospheric CO₂ at Mauna Loa (NOAA, ppm) from 2023-01 to 2024-12.
+Data (ppm): 2023-01 419.0, 2023-02 420.1, 2023-03 421.2, 2023-04 422.6, 2023-05 423.9, 2023-06 422.4, 2023-07 421.1, 2023-08 420.5, 2023-09 419.9, 2023-10 419.7, 2023-11 420.0, 2023-12 420.6, 2024-01 420.8, 2024-02 421.8, 2024-03 423.0, 2024-04 424.4, 2024-05 425.8, 2024-06 424.2, 2024-07 423.0, 2024-08 422.4, 2024-09 421.8, 2024-10 421.6, 2024-11 422.0, 2024-12 422.6.
+Graph settings: white background; x-axis tick labels every 2 months (rotate 45°); y-axis range 418–427 with gridlines (light gray, dashed). Draw the series as a smooth line (steel blue, #2B6CB0, width 2.5) with small circular markers (filled, pale gold #D6B656). Add a horizontal mean line at 421.9 ppm (dark gray, dotted) and a shaded ±1 SD band (SD=1.9 ppm; band 420.0–423.8; fill rgba(86,180,233,0.18)). Title: “Mauna Loa CO₂ (Monthly Mean), 2023–2024”; y-label “CO₂ (ppm)”.
+</DESCRIPTION>
+<SUMMARY>
+CO₂ climbs to a pronounced seasonal peak each May, then falls through early autumn before rising again into winter.  
+The entire 2024 curve is shifted upward relative to 2023, spending more months near or above the mean and upper SD band.  
+</SUMMARY>

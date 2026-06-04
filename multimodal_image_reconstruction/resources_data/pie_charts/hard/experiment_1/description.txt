@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a pie chart titled "UK Household Monthly Energy Use by End-Use (Typical Home)". Use these deterministic shares (sum = 100%): Space heating 55%, Water heating 18%, Appliances & cooking 12%, Lighting 5%, Cooling & ventilation 4%, Electronics/IT 3%, Other standby loads 3%. Display percentage labels on slices (no decimals) and include a legend on the right with category names. Use a donut style with inner radius ~45% and a thin white border between slices. Color palette: Space heating #D1495B, Water heating #EDAE49, Appliances & cooking #00798C, Lighting #30638E, Cooling & ventilation #003D5B, Electronics/IT #6A4C93, Other standby loads #9AA0A6. Set start angle to 110° and order slices clockwise by size (largest to smallest).
+</DESCRIPTION>
+<SUMMARY>
+A large red slice (Space heating, 55%) dominates, with a substantial amber slice (Water heating, 18%) and a mid-sized teal slice (Appliances & cooking, 12%).
+The remaining five slices are small (5% or less each), spread around the donut in progressively darker blue/purple/grey tones. 
+</SUMMARY>

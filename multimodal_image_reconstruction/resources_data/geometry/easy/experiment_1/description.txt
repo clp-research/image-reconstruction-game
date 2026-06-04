@@ -1,0 +1,14 @@
+<DESCRIPTION>
+Canvas: 900×600 px, background #FAF7F0 (warm off-white). Use smooth lines, no grid. Set default stroke 3 px, font "Times New Roman" 22 px, text color #2B2B2B.
+1) Draw a horizontal line segment AB centered on the canvas: A at (200,350), B at (700,350). Stroke color #1E3A8A (navy). Put small filled circles (radius 5 px) at A and B in the same navy. Label "A" 12 px left and 18 px below A; label "B" 12 px right and 18 px below B.
+2) Mark midpoint M of AB at (450,350). Draw a small filled circle at M (radius 4 px) in #1E3A8A. Label "M" 10 px right and 22 px below M.
+3) Construct the perpendicular bisector of AB: draw a vertical line through M from y=120 to y=580. Stroke color #6B7280 (cool gray), 2.5 px. At the intersection with AB, add a right-angle box marker of size 14 px to indicate perpendicularity (outline in #6B7280).
+4) Choose a point C on the perpendicular bisector above AB: C at (450,190). Place a filled point (radius 5 px) in #B91C1C (crimson) and label "C" 12 px right and 8 px above.
+5) Draw segments CA and CB with stroke color #B91C1C, 3 px. Keep AB in navy so the triangle stands out in red.
+6) Indicate that CA = CB by adding matching tick marks: one single tick across segment CA near its midpoint (around (325,270)) and one single tick across segment CB near its midpoint (around (575,270)), tick color #B91C1C, 3 px.
+7) Optional measurement note: place text "CA = CB" in #B91C1C, font 20 px, near the interior of triangle at around (450,265), centered.
+8) Ensure line overlaps are clean: perpendicular bisector should visually pass behind point M and through C; points drawn on top of lines.
+</DESCRIPTION>
+<SUMMARY>
+A horizontal segment AB is shown with its midpoint M and a vertical perpendicular bisector through M.  
+A point C on the bisector is connected to A and B, forming an isosceles triangle with CA = CB marked.</SUMMARY>

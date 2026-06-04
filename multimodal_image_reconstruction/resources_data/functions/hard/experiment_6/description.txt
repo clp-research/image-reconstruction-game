@@ -1,0 +1,14 @@
+<DESCRIPTION>
+Define \(f:\mathbb{R}\to\mathbb{R}\) by
+\[
+f(x)=0.12x^3-0.55x+\ln\!\bigl(1+e^{-(x+0.6)}\bigr)-\ln\!\bigl(1+e^{x-1.8}\bigr)+0.65e^{-(x-0.1)^2}\sin\!\bigl(14x+3x^2\bigr)
+\]
+\[
+\quad+0.28\,\arctan\!\bigl(6(x+0.2)\bigr)\,\sin\!\Bigl(9\sqrt{|x|+0.05}+2\sin(5x)\Bigr)
++0.18\cos\!\Bigl(8x+\tfrac{7}{1+x^2}\Bigr)\,\sin\!\Bigl(\tfrac{10}{0.2+|x-1.1|}\Bigr).
+\]
+</DESCRIPTION>
+<SUMMARY>
+Cubic-with-double-softplus baseline creates an asymmetric rise/fall with gentle leveling and curvature changes.  
+Overlaid are phase-warped oscillations, including a Gaussian-windowed chirp and a sharp high-frequency spike concentrated near \(x\approx1.1\).
+</SUMMARY>

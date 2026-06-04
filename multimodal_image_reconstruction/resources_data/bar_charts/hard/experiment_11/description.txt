@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a grouped bar chart titled "Japan Energy Mix Shares (FY2010 vs FY2022)". Categories on x-axis: Oil, Coal, Natural gas, Nuclear, Renewables. Data (share of total primary energy supply, %): FY2010=[42.0, 22.0, 18.0, 11.0, 7.0], FY2022=[37.0, 25.0, 22.0, 4.0, 12.0]. Plot FY2010 bars in deep maroon (#7A1E3A) and FY2022 bars in muted cyan (#2AA6B2), bar width 0.36 with 0.10 inter-group gap; add black edgecolor #1E1E1E linewidth 0.6. Y-axis label "Share (%)", range 0–50 with ticks every 10; use light vertical gridlines only (x-grid) in #E6E6E6 dashed (2,2) at alpha 0.8. Add value labels on each bar (one decimal) in #333333, font size 9, rotated 0. Add horizontal mean reference lines: FY2010 mean=20.0% (dotted, color #7A1E3A, linewidth 1.2) and FY2022 mean=20.0% (dotted, color #2AA6B2, linewidth 1.2). Add ±1 SD bands as translucent rectangles across full plot width: FY2010 SD=12.38% fill #7A1E3A alpha 0.08 from y=7.62 to 32.38; FY2022 SD=11.73% fill #2AA6B2 alpha 0.08 from y=8.27 to 31.73. Legend top-right with frame off; set background to #FBFBF7 and rotate x labels 15°.
+</DESCRIPTION>
+<SUMMARY>
+Grouped maroon (FY2010) and cyan (FY2022) bars show nuclear dropping sharply while renewables rise; oil remains the largest share in both years.  
+Dotted mean lines coincide at 20%, with faint SD bands and vertical dashed gridlines helping compare variability across the five fuel categories.
+</SUMMARY>

@@ -1,0 +1,23 @@
+<DESCRIPTION>
+Create a grouped bar chart of OECD alcohol consumption (litres of pure alcohol per adult, ages 15+, per year) for two years: 2010 vs 2020.
+Categories (x-axis): Latvia, France, Germany, United Kingdom, United States, Turkey (in this order).
+Data values (L/adult):
+- 2010: [14.9, 12.3, 11.8, 9.6, 8.8, 1.6]
+- 2020: [12.7, 10.4, 10.6, 9.8, 8.4, 1.4]
+Compute mean and sample SD across countries for each year:
+- 2010 mean=9.83, SD=5.19
+- 2020 mean=8.88, SD=4.41
+Plotting instructions:
+- Figure size 8x4.5 inches, background #F7F7FA; axes facecolor white.
+- Bar width 0.36 with 0.06 gap between year bars in each group.
+- 2010 bars: fill #4C78A8, edgecolor #2F4B7C; 2020 bars: fill #F58518, edgecolor #A14A00.
+- Add horizontal mean lines: 2010 mean line in #2F4B7C (dash-dot), 2020 mean line in #A14A00 (dashed).
+- Add semi-transparent ±1 SD bands spanning full plot width: 2010 band color #4C78A8 at alpha 0.10; 2020 band color #F58518 at alpha 0.10.
+- Y-axis label: "Litres of pure alcohol per adult (15+), per year"; y-limits 0 to 16; major ticks every 2.
+- Light horizontal gridlines only (color #DADDE6, linewidth 0.8); remove top/right spines; left/bottom spines color #B8BCC7.
+- Place value labels above each bar (1 decimal) in #222222, fontsize 9; legend at upper right with frame off; title "Alcohol consumption per adult (OECD), 2010 vs 2020" in fontsize 12.
+</DESCRIPTION>
+<SUMMARY>
+Two side-by-side bars per country compare 2010 (blue) and 2020 (orange) alcohol consumption, with Latvia highest and Turkey lowest in both years.  
+Dash-style mean lines and faint ±SD bands show the overall decline from 2010 to 2020 while gridlines support reading values up to 16 L/adult.
+</SUMMARY>

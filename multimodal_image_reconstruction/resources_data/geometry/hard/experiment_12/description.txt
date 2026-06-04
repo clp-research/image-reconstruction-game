@@ -1,0 +1,13 @@
+<DESCRIPTION>
+Set a 2D Cartesian plane; use equal scaling on axes (not shown). Use line weight 2.2 for main polygon, 1.4 for auxiliary segments, 1.2 for circles/arcs. Colour scheme: main outline deep teal (#0B7285); auxiliary segments medium gray (#495057); circles plum (#9C36B5); right-angle markers orange (#F08C00); angle arc red (#C92A2A); key points filled black with white labels.
+Construct a regular pentagram (five-pointed star) inside a circle: draw circle Γ with center O(0,0) and radius 5 in plum; mark five points A,B,C,D,E on Γ at angles 90°, 18°, 306°, 234°, 162° respectively (counterclockwise). Draw the star by connecting every second vertex: draw segments AC, CE, EB, BD, DA in deep teal to form a pentagram.
+Let the five star segments intersect to form a small inner pentagon; label two adjacent intersection points as P and Q, chosen as intersections of segments AC with BD (call that P) and of BD with CE (call that Q). Label the remaining inner pentagon vertices consecutively R,S,T (do not need additional constructions; just label the other three intersection points going around).
+Draw diagonals of the inner pentagon: draw PR, QS, and RT in medium gray (auxiliary). Let X be the intersection of diagonals PR and QS; mark X.
+From X drop perpendiculars to two non-parallel star edges: construct foot H on segment AC such that XH ⟂ AC, and foot K on segment BD such that XK ⟂ BD. Draw segments XH and XK in medium gray; add orange right-angle markers at H and K.
+Construct the circle ω with diameter HK: find midpoint M of segment HK; draw circle ω centered at M passing through H and K in plum (slightly thinner than Γ). Let ω intersect segment XH again at U (U ≠ H) and intersect segment XK again at V (V ≠ K); mark U and V and draw chords HU and KV in medium gray.
+Mark the angle at X between rays XU and XV: draw a small red arc centered at X from ray XU to ray XV and label it θ near the arc. Keep all labels outside crowded regions; ensure A–E labels placed just outside Γ, and inner points P,Q,R,S,T labeled inside the small pentagon.
+</DESCRIPTION>
+<SUMMARY>
+A regular pentagram inside a circle is drawn, with its inner pentagon diagonals intersecting at point X.  
+Perpendiculars from X to two star edges define a diameter circle through H and K, creating points U and V that form angle θ at X.
+</SUMMARY>

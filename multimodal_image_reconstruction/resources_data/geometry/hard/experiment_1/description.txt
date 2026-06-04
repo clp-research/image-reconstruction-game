@@ -1,0 +1,21 @@
+<DESCRIPTION>
+Canvas: 900×650 px, white background with faint light-gray grid (spacing 25 px, opacity 12%). Axes hidden.
+Style: polygon edges 3 px; auxiliary/dashed lines 2 px (dash pattern 8-6); labels in black 18 pt serif; angle marks 2 px arcs.
+1) Place points A(170,150), B(720,170), C(760,470), D(210,500). Draw quadrilateral ABCD filled with very light sand (#FFF3D6) and border dark teal (#0B5D5D).
+2) Draw diagonals AC and BD as dashed lines in medium gray (#7A7A7A). Mark their intersection as point E (small solid circle, radius 5 px, color maroon #7B1E2B). Label A,B,C,D,E slightly offset from points.
+3) Construct midpoints: M of AB, N of BC, P of CD, Q of DA. Mark each midpoint with a small solid circle (radius 4 px, color deep blue #1E3A8A). Label M,N,P,Q.
+4) Draw the midpoint quadrilateral MNPQ with solid border purple (#6D28D9), 3 px, no fill. This forms an inner parallelogram.
+5) Draw segment MN and segment PQ; add parallel markers: one arrow-tick on MN and PQ to indicate they are parallel. Draw segment NP and segment QM; add double arrow-ticks on NP and QM to indicate these are parallel.
+6) From point E, draw perpendiculars to sides AB and CD:
+   - Drop perpendicular from E to AB meeting at point F; draw EF as solid red (#C1121F), 3 px. Mark right angle at F with a small square (10 px) in red.
+   - Drop perpendicular from E to CD meeting at point G; draw EG as solid red (#C1121F), 3 px. Mark right angle at G with a small square (10 px) in red.
+   Label F and G.
+7) Draw a circle centered at E with radius EF in thin olive (#4D7C0F), 2 px. This circle passes through F; also mark its intersection with diagonal AC nearer to A as point H and nearer to C as point I (compute intersections of circle with segment AC extension; use the two intersection points that lie on AC). Mark H and I with small olive circles (radius 4 px) and label H, I.
+8) Highlight triangle EHI: draw segments EH and EI in olive 2.5 px and segment HI dashed olive (6-4). Add angle arc at E between EH and EI in olive and label it “θ”.
+9) Add length/segment labels in dark gray (#333333): place “d1” along diagonal AC, “d2” along diagonal BD, “r” near EF to indicate radius, and “h” near EG.
+10) Ensure visual hierarchy: outer quadrilateral ABCD dominant; diagonals dashed; midpoint quadrilateral purple; perpendiculars red; circle and EHI olive. Keep all labels non-overlapping with lines.
+</DESCRIPTION>
+<SUMMARY>
+A convex quadrilateral ABCD with diagonals intersecting at E is shown, with the midpoint quadrilateral MNPQ drawn inside.
+Perpendiculars from E to AB and CD define EF and EG, and a circle centered at E intersects diagonal AC at H and I forming triangle EHI with angle θ at E.
+</SUMMARY>

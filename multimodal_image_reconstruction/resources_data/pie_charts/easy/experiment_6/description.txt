@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a pie chart titled "Global Water Use by Sector (typical share)". Use 3 slices totaling 100%: Agriculture 70%, Industry 20%, Municipal/household 10%. Display percent labels on each wedge and include a legend with the same three sector names.
+</DESCRIPTION>
+<SUMMARY>
+Three-slice pie with Agriculture occupying about two-thirds of the circle, Industry about one-fifth, and Municipal/household a small tenth.
+Each wedge is labeled with its percentage and reinforced by a simple legend.
+</SUMMARY>

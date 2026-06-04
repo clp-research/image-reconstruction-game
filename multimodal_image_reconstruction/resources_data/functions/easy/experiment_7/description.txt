@@ -1,0 +1,15 @@
+<DESCRIPTION>
+Define \(f:\mathbb{R}\to\mathbb{R}\) by
+\[
+f(x)=
+\begin{cases}
+-0.3(x+3)^2+1+0.5\,e^{x+3}\sin(3x), & x\le -2,\\[4pt]
+0.8|x+2|+0.2x^3-0.4+\cos(4x), & -2<x\le 1,\\[4pt]
+\ln(x)+\dfrac{1}{x+1}+0.3\sin(\pi x)-0.2(x-1), & x>1.
+\end{cases}
+\]
+</DESCRIPTION>
+<SUMMARY>
+Left: a shallow downward-opening quadratic with an exponentially shrinking sine ripple as \(x\to-\infty\).
+Middle: a tilted absolute-value kink at \(-2\) plus cubic bending and cosine oscillations; right: logarithmic rise tempered by a small linear drift with a decaying rational lift and sinusoidal ripples.
+</SUMMARY>

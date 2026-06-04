@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Title: “Global Mean Sea Level Rise (GMSL) since 2015” (satellite altimetry).  
+X-axis: Year (2015–2024). Y-axis: Sea level change (mm) relative to 2015 = 0.  
+Plot a single line with circular markers; line colour teal (#008080), markers white fill with teal edge; light grey dashed gridlines; y-axis range 0 to 55 with tick every 10.  
+Data (Year, mm): 2015: 0, 2016: 6, 2017: 12, 2018: 20, 2019: 26, 2020: 32, 2021: 39, 2022: 44, 2023: 50, 2024: 54.
+</DESCRIPTION>
+<SUMMARY>
+The line increases every year from 2015 to 2024 with no reversals.  
+The rise is slightly steeper in the late 2010s and remains strongly upward into the mid‑2020s.
+</SUMMARY>

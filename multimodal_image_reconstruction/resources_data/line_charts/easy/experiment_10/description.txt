@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Line chart of monthly Arctic sea-ice extent (NSIDC, million km²) for 2023.  
+X-axis: Month (Jan–Dec). Y-axis: Sea-ice extent (million km²), range 2 to 15 with ticks every 2.  
+Data: Jan 13.7, Feb 14.3, Mar 14.5, Apr 13.8, May 12.5, Jun 10.3, Jul 8.2, Aug 6.1, Sep 4.4, Oct 6.7, Nov 9.2, Dec 12.1.  
+Style: white background, light-gray dashed gridlines; single line in deep teal (#00796B) with circular markers; title “Arctic Sea-Ice Extent, 2023”; thin black axes; label the September minimum point with its value.
+</DESCRIPTION>
+<SUMMARY>
+The line declines from a late-winter high to a clear annual minimum in September.  
+It then rebounds quickly through autumn into early-winter levels by December.
+</SUMMARY>

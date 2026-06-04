@@ -1,0 +1,15 @@
+<DESCRIPTION>
+Create a medium-complexity multi-series line chart of UK quarterly unemployment rate (%) by sex, seasonally adjusted, using realistic deterministic values (2019 Q1–2024 Q4).
+X-axis: Quarter (2019 Q1 … 2024 Q4). Y-axis: Unemployment rate (%), range 2.5 to 5.5 with 0.5 tick intervals. Add light grey horizontal gridlines.
+Plot two lines with markers: Men (deep teal #0B7285, circle markers), Women (plum #7B2CBF, square markers). Line width 2.2, marker size 4.
+Add a dashed dark-grey (#444444) horizontal line for overall mean (across both series combined), and a translucent band for mean ± 1 SD (fill #B0BEC5 at 25% opacity). Show legend top-left, title “UK Unemployment Rate by Sex (Quarterly, 2019–2024)”.
+Data:
+Quarters = [2019Q1,2019Q2,2019Q3,2019Q4,2020Q1,2020Q2,2020Q3,2020Q4,2021Q1,2021Q2,2021Q3,2021Q4,2022Q1,2022Q2,2022Q3,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4]
+Men%   = [3.8,3.7,3.8,3.7,4.0,4.8,5.1,5.2,5.1,4.9,4.6,4.4,4.1,3.8,3.7,3.7,3.8,4.0,4.1,4.1,4.2,4.3,4.2,4.1]
+Women% = [3.4,3.5,3.5,3.4,3.6,4.5,4.8,4.9,4.8,4.6,4.4,4.2,3.9,3.7,3.6,3.6,3.7,3.8,3.9,3.9,4.0,4.1,4.0,3.9]
+Derived stats for annotation (computed from all 48 points): mean = 4.12%, SD = 0.49% (band spans 3.63% to 4.61%). Place a small text label near the right edge: “Mean 4.12% (±0.49)”.
+</DESCRIPTION>
+<SUMMARY>
+Both lines jump sharply in 2020, peak around late-2020/early-2021, then decline through 2022 into a low plateau near ~3.6–3.8%.  
+From 2023 to 2024 they drift slightly upward, with men consistently ~0.2–0.4 percentage points above women and many points inside the mean±SD band after 2021.
+</SUMMARY>

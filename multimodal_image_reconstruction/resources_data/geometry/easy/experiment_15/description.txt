@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Set a white background with a faint light-gray grid (10% opacity). Use dark-slate strokes (2.5 pt) for main edges, and a contrasting coral (2.5 pt) for special segments; construction lines dashed in lavender (2 pt, dash 6–4).  
+Place points A(0,0) and B(10,0) and draw segment AB. Construct an equilateral triangle on AB above the segment: with radius AB, draw arcs centered at A and at B (lavender dashed), intersecting at C(5, 8.66); draw segments AC and BC in dark-slate and label triangle ABC.  
+Draw the altitude from C to AB: draw segment CD in coral from C to D(5,0), with a right-angle box at D showing CD ⟂ AB. Mark AD = DB with identical single tick marks on AD and DB (dark-slate ticks).  
+Mark the 60° angles at A and B with small orange angle arcs inside the triangle, and label “60°” near each. Label points A, B, C, D in black sans-serif font (12 pt), with D on AB directly below C. Keep arcs used for construction faint and dashed, not dominating the triangle.
+</DESCRIPTION>
+<SUMMARY>
+An equilateral triangle ABC is drawn on base AB with light dashed compass arcs showing its construction.  
+An altitude CD meets AB at midpoint D, with a right-angle marker at D and AD = DB tick marks plus 60° angle labels at A and B.
+</SUMMARY>

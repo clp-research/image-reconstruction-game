@@ -1,0 +1,13 @@
+<DESCRIPTION>
+Create a medium-complexity line chart of US monthly unemployment rate (%), seasonally adjusted (real-life BLS-style series), from Jan 2021 to Dec 2024.
+Data (%, by month):
+2021: Jan 6.3, Feb 6.2, Mar 6.0, Apr 6.0, May 5.8, Jun 5.9, Jul 5.4, Aug 5.2, Sep 4.7, Oct 4.6, Nov 4.2, Dec 3.9
+2022: Jan 4.0, Feb 3.8, Mar 3.6, Apr 3.6, May 3.6, Jun 3.6, Jul 3.5, Aug 3.7, Sep 3.5, Oct 3.7, Nov 3.6, Dec 3.5
+2023: Jan 3.4, Feb 3.6, Mar 3.5, Apr 3.4, May 3.7, Jun 3.6, Jul 3.5, Aug 3.8, Sep 3.8, Oct 3.9, Nov 3.7, Dec 3.7
+2024: Jan 3.7, Feb 3.9, Mar 3.8, Apr 3.9, May 4.0, Jun 4.1, Jul 4.2, Aug 4.1, Sep 4.2, Oct 4.1, Nov 4.0, Dec 4.0
+Plotting instructions: white background; thin light-gray gridlines; x-axis labeled months (tick each quarter); y-axis 3.0 to 6.5 with 0.5 steps; single line in deep teal (#006D77) with small circular markers in amber (#E09F3E). Add a dashed horizontal mean line (grey #6C757D) and shade ±1 standard deviation as a translucent teal band (alpha 0.12). Use title “US Unemployment Rate (Seasonally Adjusted), 2021–2024”; include legend for series, mean, and ±1 SD band. Compute mean and SD from the provided values (mean ≈ 4.16%, SD ≈ 0.80%).
+</DESCRIPTION>
+<SUMMARY>
+The line falls quickly through 2021 from above 6% to just under 4%, then stays low and relatively steady across 2022–2023.  
+In 2024 it drifts upward toward ~4.2% mid-year before easing slightly to end near 4.0%, mostly within the ±1 SD band.
+</SUMMARY>

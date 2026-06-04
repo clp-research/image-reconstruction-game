@@ -1,0 +1,17 @@
+<DESCRIPTION>
+Set up a 2D coordinate plane (units arbitrary) with light gray grid OFF. Use stroke width 2 for main edges, 1.2 for auxiliary lines; label font 12pt sans-serif.  
+Construct a parallelogram \(ABCD\) with \(A(0,0)\), \(B(7,1)\), \(D(2,5)\), and \(C=B+(D-A)=(9,6)\). Draw segments \(AB,BC,CD,DA\) in dark navy.  
+Draw diagonals \(AC\) and \(BD\) as thin dashed gray lines; mark their intersection \(O\).  
+From point \(B\), draw the perpendicular to diagonal \(AC\): let \(H\) be the foot of the perpendicular from \(B\) to line \(AC\); draw \(BH\) in thin dashed teal and place a right-angle box at \(H\).  
+From point \(D\), draw the perpendicular to diagonal \(AC\): let \(K\) be the foot of the perpendicular from \(D\) to line \(AC\); draw \(DK\) in thin dashed teal and place a right-angle box at \(K\).  
+Mark \(M\) as the midpoint of side \(AB\) and \(N\) as the midpoint of side \(CD\). Draw segment \(MN\) as a solid maroon line.  
+Create a circle \(\omega\) with diameter \(MN\) (center at midpoint of \(MN\)); draw \(\omega\) as a thin solid purple curve.  
+Compute intersection points of \(\omega\) with diagonal \(AC\); label the two intersection points \(P\) and \(Q\) (with \(P\) closer to \(A\)). Mark \(P,Q\) with small filled black dots.  
+Draw segments \(BP\) and \(DQ\) as solid olive-green lines.  
+At point \(O\), mark angle \(\angle BOD\) with a small orange arc and label it \(\theta\).  
+Indicate midpoints \(M,N\) with small tick marks on \(AB\) and \(CD\) respectively; keep all point labels slightly offset to avoid overlap.
+</DESCRIPTION>
+<SUMMARY>
+A parallelogram \(ABCD\) is drawn with diagonals intersecting at \(O\), and perpendiculars from \(B\) and \(D\) to diagonal \(AC\) meeting it at \(H\) and \(K\).  
+Midpoints \(M\) and \(N\) define a circle with diameter \(MN\) cutting \(AC\) at \(P,Q\), and segments \(BP\) and \(DQ\) are added with \(\angle BOD=\theta\) marked.
+</SUMMARY>

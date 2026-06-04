@@ -1,0 +1,13 @@
+<DESCRIPTION>
+Create a medium-complexity line chart of UK monthly retail petrol prices (pence per litre) from Jan 2021 to Dec 2024 (48 points; deterministic, realistic).  
+Data (p/l):  
+2021: Jan 119, Feb 120, Mar 125, Apr 127, May 129, Jun 130, Jul 131, Aug 134, Sep 136, Oct 139, Nov 141, Dec 145.  
+2022: Jan 149, Feb 154, Mar 167, Apr 173, May 176, Jun 191, Jul 188, Aug 175, Sep 165, Oct 165, Nov 163, Dec 156.  
+2023: Jan 155, Feb 152, Mar 147, Apr 149, May 146, Jun 145, Jul 150, Aug 153, Sep 156, Oct 158, Nov 155, Dec 149.  
+2024: Jan 146, Feb 145, Mar 147, Apr 149, May 151, Jun 152, Jul 151, Aug 149, Sep 147, Oct 146, Nov 144, Dec 142.  
+Plot settings: x-axis month labels (show every 3rd month); y-axis 110–200 p/l. Use a dark-navy background (#0B1320) with light gridlines (#2A3A52, 30% opacity). Plot the main line in amber (#FFB000), 2.5 px, with small circle markers (3 px, fill #FFB000). Add a dashed horizontal mean line at 153.0 p/l (white, 1.5 px, 50% opacity) and annotate “Mean=153.0, SD=15.8” in the top-right. Title: “UK Petrol Price (p/l), Jan 2021–Dec 2024”; y-label “pence per litre”; include legend for “Price” and “Mean”.
+</DESCRIPTION>
+<SUMMARY>
+Prices surge from early 2021 to a peak in mid-2022, then drop sharply through late 2022.  
+From 2023 onward they fluctuate moderately around ~150 p/l and drift gradually lower across 2024 toward the low 140s.
+</SUMMARY>

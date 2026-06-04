@@ -1,0 +1,9 @@
+<DESCRIPTION>
+Create a pie chart titled "Where U.S. Retail Gasoline Is Used by Light-Duty Vehicles (Typical Year)" with 4 slices totaling 100%.
+Data (percent of gasoline consumption): Personal commuting 35%, Family/social errands 25%, Leisure/recreation trips 20%, Shopping/other local trips 20%.
+Label each wedge with its category name and percent; use distinct, muted colors and place a small legend on the right.
+</DESCRIPTION>
+<SUMMARY>
+Four wedges represent gasoline use by trip purpose, with Personal commuting as the largest slice.
+The remaining three slices are mid-sized and sum to the other 65%, each labeled with percentages and supported by a right-side legend.
+</SUMMARY>

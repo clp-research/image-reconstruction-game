@@ -1,0 +1,9 @@
+<DESCRIPTION>
+Bar chart dataset (monthly average residential electricity price, US, 2023, cents per kWh; source category: U.S. EIA typical monthly series).
+Categories (x): ["Jan","Feb","Mar","Apr","May","Jun"]
+Values (y): [16.5, 16.7, 16.9, 17.1, 17.3, 17.7]
+Plotting instructions: use a single-series vertical bar chart; bar fill color = "crimson" (#C62828) with 15% opacity edge color "black" (#000000) and linewidth 0.6; background = very light beige (#FFF8E7); no gridlines; y-axis label "cents per kWh"; y-axis range 15.5–18.5 with ticks every 0.5; x-axis tick labels rotated 0 degrees; add value labels inside bar tops in white, font size 9; title "US Residential Electricity Price (Avg), 2023 H1".
+</DESCRIPTION>
+<SUMMARY>
+Six crimson bars increase steadily from January to June, with June highest.
+Beige canvas, no gridlines, and white numeric labels placed inside the tops of bars.</SUMMARY>

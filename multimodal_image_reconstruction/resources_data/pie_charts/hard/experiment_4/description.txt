@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a donut-style pie chart titled "Global Land Use Share (Approx., Our World in Data synthesis)" using these deterministic percentages (sum=100): Cropland 12%, Grazing land 26%, Forests 31%, Shrub/grasslands 14%, Built-up land 1%, Inland water 2%, Barren land 6%, Wetlands 8%. Plot clockwise starting at 110°; use thin white slice borders (1.5 px) and place percentage labels only for slices ≥6%. Color palette (in order): Cropland #F4B183, Grazing #C97C5D, Forests #2E7D32, Shrub/grasslands #9CCC65, Built-up #546E7A, Inland water #42A5F5, Barren #D4C1A0, Wetlands #26A69A. Put legend on the left in two columns; center hole radius 45% with a small annotation: "Mean share = 12.5%, SD ≈ 9.8% (across categories)".
+</DESCRIPTION>
+<SUMMARY>
+Forests (~31%) and grazing land (~26%) dominate most of the ring, with shrub/grasslands (14%) and cropland (12%) forming a clear secondary tier.  
+Wetlands (8%), barren land (6%), inland water (2%), and built-up land (1%) appear as smaller segments clustered along the remaining arc.  
+</SUMMARY>

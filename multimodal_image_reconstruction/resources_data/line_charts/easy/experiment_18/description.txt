@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Line chart of average UK residential electricity price (GBP per kWh) by year, 2019–2024 (annual average, including VAT).  
+Data (Year, £/kWh): (2019, 0.17), (2020, 0.18), (2021, 0.20), (2022, 0.28), (2023, 0.27), (2024, 0.25).  
+Chart settings: white background; gridlines off; x-axis ticks at each year; y-axis from 0.15 to 0.30 with 0.05 steps.  
+Style: single line in deep purple (#5B2C83), 2.5px width; circular markers in teal (#1AA6B7), size 5; title “UK Household Electricity Price, 2019–2024”; y-axis label “£ per kWh”.
+</DESCRIPTION>
+<SUMMARY>
+Prices rise gradually from 2019 to 2021, then jump sharply to a peak in 2022.  
+After 2022 the line slopes down modestly through 2024, staying well above 2019–2021 levels.
+</SUMMARY>

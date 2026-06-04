@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Set canvas white with a faint light-gray square grid; use a 2.2 px charcoal stroke for main edges and 1.2 px dashed strokes for auxiliary lines. Place points A(1.0,1.0), B(8.5,1.0), C(8.5,6.0), D(1.0,6.0) and draw quadrilateral ABCD as a rectangle; fill with no color. Draw diagonal AC in deep red and diagonal BD in deep blue; let they intersect at E. Through E, draw a dashed vertical line ℓ (purple) extending slightly beyond the rectangle (from y=0.3 to y=6.7). On side AB, choose point F at x=4.5 (so F(4.5,1.0)); draw segment EF (medium green) and mark a right angle at F between EF and AB with a small square. Add tick marks (single ticks) on segments AE and EC to indicate AE = EC, and double ticks on segments BE and ED to indicate BE = ED. Label points A,B,C,D,E,F in black (10 pt) placed just outside the rectangle; label line ℓ in purple near its top.
+</DESCRIPTION>
+<SUMMARY>
+A rectangle ABCD with diagonals AC (red) and BD (blue) intersecting at E, with midpoint tick marks on both diagonals.  
+A dashed purple line through E and a green perpendicular from E to AB meet at F with a right-angle marker.
+</SUMMARY>

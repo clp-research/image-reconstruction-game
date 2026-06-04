@@ -1,0 +1,12 @@
+<DESCRIPTION>
+Create a medium-complexity line chart of Japan monthly inbound tourism (international visitor arrivals), showing recovery after COVID-19.  
+Data (millions of visitors, deterministic):  
+Months (x-axis): 2022-01, 2022-04, 2022-07, 2022-10, 2023-01, 2023-04, 2023-07, 2023-10, 2024-01, 2024-04, 2024-07, 2024-10.  
+Arrivals (y-axis, millions): 0.02, 0.03, 0.05, 0.50, 1.50, 1.95, 2.32, 2.52, 2.69, 3.04, 3.10, 3.05.  
+Add mean line and SD band across all points: mean = 1.73, standard deviation = 1.34; shade ±1 SD (0.39 to 3.07) as a translucent band.  
+Styling: white background; light gray horizontal gridlines; line color deep teal (#00796B) with circular markers; mean line in dark orange (#F57C00) dashed; SD band in pale teal (#B2DFDB) at 35% opacity; title “Japan: Inbound Tourism Arrivals (Selected Months)”; y-axis label “Arrivals (million people)”; x-axis labels rotated 45°.
+</DESCRIPTION>
+<SUMMARY>
+Arrivals stay near zero through mid-2022, then jump sharply in late 2022 and climb strongly through 2023 into early 2024.  
+By mid-to-late 2024 the series flattens around ~3.0 million and sits near the upper edge of the +1 SD band.
+</SUMMARY>

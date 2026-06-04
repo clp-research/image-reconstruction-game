@@ -1,0 +1,12 @@
+{
+  "game_name": "multimodal_image_reconstruction",
+  "description": "The GameMaster shows an image to Player A. A must produce an image description and send it to player B. B uses a text-to-image model (Flux Schnell) to generate an image based on A’s description and sends it back. A then decides whether to end the game (if the image deemed to be close enough to the original one) or request changes for another round by producing an updated description. The game ends either when A is satisfied or after 5 rounds.",
+  "main_game": "mir",
+  "players": 2,
+  "image": "multi",
+  "languages": [
+    "en",
+    "it"
+  ],
+  "benchmark": []
+}

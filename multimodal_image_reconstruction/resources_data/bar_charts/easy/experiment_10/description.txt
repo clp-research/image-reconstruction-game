@@ -1,0 +1,8 @@
+<DESCRIPTION>
+Data (real-life; IMF World Economic Outlook, 2023 avg unemployment rate, %): Spain 11.9, Italy 7.6, France 7.3, Germany 3.0, Netherlands 3.6.
+Plot: bar chart with countries on x-axis and unemployment rate (%) on y-axis (0 to 13, ticks every 1). Use a light-cream plot background (#FFF8E8) with no gridlines. Bars: slate-gray (#4B5563) with thin gold edges (#C9A227), width 0.65. Add value labels above each bar in dark brown (#3B2F2F), 9pt. Title: "Unemployment rate in selected European countries (2023, %)"; axis labels: "Country" and "Unemployment rate (%)". Rotate x labels 20° right; use a compact aspect ratio (8×4 inches) and remove top/right spines.
+</DESCRIPTION>
+<SUMMARY>
+Five slate-gray bars compare 2023 unemployment rates; Spain is tallest and Germany is shortest.
+A cream background with gold-edged bars shows dark value labels above each bar and no gridlines.
+</SUMMARY>

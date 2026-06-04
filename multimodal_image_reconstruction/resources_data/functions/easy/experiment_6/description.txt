@@ -1,0 +1,16 @@
+<DESCRIPTION>
+Define \(f:\mathbb{R}\to\mathbb{R}\) by
+\[
+f(x)=
+\begin{cases}
+\dfrac{1}{4}(x+3)^2-1+\dfrac{\sin(3x)}{x^2+2}, & x\le -1,\\[6pt]
+|x+1|+\dfrac{1}{2}\cos(4x)-\dfrac{x}{3}, & -1<x<1,\\[6pt]
+\ln(x+1)+\dfrac{1}{x+1}+\dfrac{1}{5}\sin(2x), & x\ge 1.
+\end{cases}
+\]
+This is fully defined for all real \(x\), with corners from \(|x+1|\) at \(x=-1\) and a slope change at the piece boundaries; oscillations are bounded by the rational denominators and constant coefficients.
+</DESCRIPTION>
+<SUMMARY>
+Left: upward parabola shifted to \(-3\) with small sine ripples that fade as \(|x|\) grows, ending at \(x=-1\).
+Middle/right: a V-kink at \(-1\) with cosine waviness and mild tilt, then a log-rise starting at \(x=1\) with a small \(1/(x+1)\) lift and gentle sine ripples.
+</SUMMARY>

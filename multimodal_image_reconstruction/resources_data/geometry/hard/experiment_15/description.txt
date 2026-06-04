@@ -1,0 +1,18 @@
+<DESCRIPTION>
+1) Set up a 2D coordinate plane (do not draw axes). Use units in cm. Choose points A(0,0), B(8,0), C(8,5), D(0,5) to form rectangle ABCD; draw its boundary in dark slate (#2F4F4F) with medium line weight.
+2) Mark point E on AB at E(3,0). Mark point F on CD at F(5,5). Draw segment EF in teal (#0AA6A6).
+3) Construct a line through E perpendicular to EF; let it meet side AD at P. Add a right-angle marker at the intersection of (EP) with (EF) at E. (Compute by extending the perpendicular until it hits x=0.)
+4) Construct a line through F perpendicular to EF; let it meet side BC at Q. Add a right-angle marker at F between (FQ) and (FE).
+5) Draw segments EP and FQ as dashed purple (#6A5ACD), thin.
+6) Draw diagonal AC as a thin gray (#808080) segment. Let X be the intersection point X = EF ∩ AC; mark X with a small filled black dot and label.
+7) Form the kite-like quadrilateral P–E–F–Q by drawing segments PE (if not already), EF (already), FQ (already), and connect P to Q with a solid orange (#E67E22) segment PQ.
+8) Construct the circle ω with diameter PQ: find midpoint O of PQ, set radius OP, and draw circle ω in bright magenta (#D100D1) thin. Label center O with an open dot.
+9) Let circle ω intersect EF at two points; label the one closer to E as M and the one closer to F as N. Mark M and N with small ticks on EF.
+10) Draw chords PM and QN in blue (#1E5AA8), medium thickness. Also draw segment MN in the same blue but thinner.
+11) At point X, mark the angle θ = ∠PXQ using a small arc (arc color red #C00000) with label “θ” near X; use rays XP and XQ (draw them as thin black rays if needed, otherwise use the existing segments to define the angle).
+12) Add small square markers at rectangle corners A,B,C,D (optional subtle) and label all points A,B,C,D,E,F,P,Q,X,O,M,N clearly in black text. Keep all labels slightly offset to avoid overlap; no shading.
+</DESCRIPTION>
+<SUMMARY>
+A rectangle ABCD contains segment EF joining points on opposite sides, with perpendiculars from E and F meeting the vertical sides at P and Q, and diagonal AC crossing EF at X.  
+Circle ω with diameter PQ intersects EF at M and N, with chords PM and QN drawn and angle ∠PXQ marked as θ at X.
+</SUMMARY>

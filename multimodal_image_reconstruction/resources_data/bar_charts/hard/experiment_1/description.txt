@@ -1,0 +1,22 @@
+<DESCRIPTION>
+Create a grouped bar chart showing renewable electricity generation by source for Germany in 2022 and 2023 (TWh, approximate official totals).
+Data table (TWh):
+- Categories (x): Wind, Solar, Hydro, Biomass
+- 2022: [125, 60, 20, 44]
+- 2023: [139, 62, 19, 42]
+Compute per-year summary stats over the 4 sources:
+- 2022 mean=62.25 TWh, SD=39.25 TWh
+- 2023 mean=65.50 TWh, SD=46.48 TWh
+Plotting instructions:
+- Figure size 9×5 in, white background; title "Germany Renewable Electricity Generation by Source (2022 vs 2023)"
+- Bar width 0.36; grouped by source with 2022 bars left and 2023 bars right
+- Colors: 2022 = deep teal (#0F766E), 2023 = warm amber (#F59E0B); edgecolor #1F2937, linewidth 0.6
+- Y-axis label "Generation (TWh)"; y-limits 0–160; major ticks every 20; light dashed gridlines on y (color #D1D5DB, alpha 0.8)
+- Add data labels above bars (format: integer TWh) in #111827, fontsize 9
+- Legend top-right, frame off
+- Add a small annotation below the title: "Mean±SD: 2022 62.25±39.25; 2023 65.50±46.48" in gray #374151, fontsize 9
+</DESCRIPTION>
+<SUMMARY>
+Grouped bars compare 2022 (teal) and 2023 (amber) renewable generation across wind, solar, hydro, and biomass in Germany.  
+Wind is tallest and increases in 2023; hydro and biomass are smaller with slight declines, with y-gridlines and value labels aiding comparison.  
+</SUMMARY>

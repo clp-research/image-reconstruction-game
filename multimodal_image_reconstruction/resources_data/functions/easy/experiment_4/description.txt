@@ -1,0 +1,15 @@
+<DESCRIPTION>
+Define \(f:\mathbb{R}\to\mathbb{R}\) by
+\[
+f(x)=
+\begin{cases}
+-\dfrac{(x+2)^2}{3}+0.6\,\sin\!\big(3(x+2)\big)-1, & x\le -1,\\[6pt]
+\dfrac{1}{2}\,|x|+x-\dfrac{x^3}{6}, & -1<x<1,\\[6pt]
+\ln(x)+2-\dfrac{1}{x}+0.4\,\cos(4x)\,e^{-0.7(x-1)}, & x\ge 1.
+\end{cases}
+\]
+</DESCRIPTION>
+<SUMMARY>
+Left: a downward-opening parabola shifted left with steady sinusoidal waviness; middle: a kink at \(x=0\) followed by a mild cubic bend.  
+Right: starts at \(x=1\) with a log rise plus a \(-1/x\) dip and a quickly damped cosine ripple.
+</SUMMARY>

@@ -1,0 +1,16 @@
+<DESCRIPTION>
+Set up a 2D coordinate plane (no axes shown). Use line stroke #1f2937 (dark slate), thickness 2; auxiliary/dashed lines stroke #94a3b8 (cool gray), thickness 1.5, dashed; circles stroke #7c3aed (violet), thickness 2; angle/right-angle markers stroke #0ea5e9 (cyan). Point labels in black, 12–14 pt.
+Construct a regular octagon ABCDEFGH centered at O with O=(0,0) and vertices on a circle of radius 4: A(4,0), B(2.828,2.828), C(0,4), D(-2.828,2.828), E(-4,0), F(-2.828,-2.828), G(0,-4), H(2.828,-2.828). Draw polygon edges AB,BC,CD,DE,EF,FG,GH,HA.
+Draw diagonals AC, CE, EG, GA (these are the four “skip-one” diagonals) in dark slate; their intersection is O (already marked). Also draw BD and FH as auxiliary dashed lines to emphasize symmetry (optional but keep dashed).
+Form an inner square by joining every other vertex: draw segments A–C, C–E, E–G, G–A in dark slate (this uses the same lines as AC,CE,EG,GA; ensure they appear continuous and slightly emphasized).
+On side AB, construct its midpoint M and mark it with a small filled dot; similarly construct midpoint N of adjacent side BC and mark it. (Compute directly: M=(A+B)/2=(3.414,1.414), N=(B+C)/2=(1.414,3.414).)
+Construct the circle ω with diameter MN: center W is midpoint of MN, W=((M+N)/2)=(2.414,2.414), radius r=|MN|/2 (use computed length from coordinates). Draw ω in violet.
+Draw segment OM in dark slate and segment ON in dark slate. Add a right-angle marker at M between OM and AB by constructing a small square marker showing OM ⟂ AB (note: OM is not perpendicular to AB in general; instead, draw the perpendicular from O to AB and use that). Therefore: drop perpendicular from O to line AB meeting AB at P; draw OP in dark slate and put a right-angle marker at P indicating OP ⟂ AB.
+Compute P by projecting O onto line AB; draw OP and label P on AB.
+Let ω intersect segment OC at two points; take the intersection closer to C and label it X. Draw chord MX and chord NX in dark slate.
+Mark angle ∠MXN at X with a cyan arc and label it θ near the arc.
+Ensure all main points A,B,C,D,E,F,G,H,O,M,N,P,X are labeled clearly; keep ω and angle marking visually prominent, and keep dashed BD and FH lighter.
+</DESCRIPTION>
+<SUMMARY>
+A regular octagon ABCDEFGH with center O is drawn, with the inner square formed by diagonals AC, CE, EG, and GA emphasized.  
+Midpoints M of AB and N of BC define circle ω (diameter MN), which meets OC at X; chords MX and NX are drawn and angle ∠MXN is marked θ.</SUMMARY>

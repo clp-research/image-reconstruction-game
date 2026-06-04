@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a grouped bar chart titled "Global CO₂ emissions by fuel type (2022)". X-axis categories: Coal, Oil, Gas, Cement (process), Flaring. Two bar series: "GtCO₂" and "Share (%)" on a secondary right y-axis. Data (real-world aligned with Global Carbon Project 2022): GtCO₂ = [15.0, 12.6, 7.6, 1.6, 0.3]; Share (%) = [40.8, 34.3, 20.7, 4.1, 0.8]. Plot settings: figure size 9x4 inches; left y-axis 0–16.5 with major ticks every 2; right y-axis 0–45 with ticks every 5. Colors: GtCO₂ bars in muted navy (#2F3B5B) with 0.85 alpha; Share bars in light olive (#A6B35B) with 0.75 alpha; bar width 0.36, grouped with 0.08 gap. Add a horizontal dashed mean line for GtCO₂ at mean=7.42 (computed from the five values) in charcoal (#444444); add ±1 SD band for GtCO₂ using a translucent gray rectangle spanning mean±SD where SD=6.17. Show value labels on top of GtCO₂ bars with one decimal; hide labels for Share. Use a light y-grid on the left axis only (thin solid #E2E6EF). Place legend at upper right; rotate x labels 0 degrees; use tight layout.
+</DESCRIPTION>
+<SUMMARY>
+Grouped bars compare 2022 CO₂ emissions in GtCO₂ (navy, left axis) with percentage shares (olive, right axis) across five fuel/process categories.
+Coal is tallest (~15 GtCO₂) and flaring is minimal, with a dashed mean line and a light ±SD band showing dispersion around ~7.4 GtCO₂.
+</SUMMARY>

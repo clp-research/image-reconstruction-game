@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a donut-style pie chart titled "Global Primary Energy Consumption by Source (Approx. 2023)". Use these deterministic shares (%): Oil 30, Coal 27, Natural gas 24, Hydropower 7, Nuclear 4, Wind 3, Solar 2, Bioenergy 2, Other (geothermal, etc.) 1 (sum=100). Display percentage labels on slices (no decimals) and include a right-side legend. Use distinct colors: Oil #4E79A7, Coal #2F2F2F, Natural gas #F28E2B, Hydropower #59A14F, Nuclear #B07AA1, Wind #76B7B2, Solar #EDC948, Bioenergy #E15759, Other #BAB0AC. Set start angle to 90°, draw clockwise, add thin white borders between slices, and annotate center text "Fossil fuels: 81%". Optionally note on caption: mean slice size = 11.1%, standard deviation ≈ 11.3%.
+</DESCRIPTION>
+<SUMMARY>
+Three large fossil-fuel wedges (oil, coal, gas) occupy roughly four-fifths of the donut, with oil slightly leading.
+Six smaller low-carbon slices form a scattered outer ring, with hydropower the largest among them and “Other” as a thin sliver.
+</SUMMARY>

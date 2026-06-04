@@ -1,0 +1,17 @@
+<DESCRIPTION>
+Set up a 2D coordinate plane. Use a pale ivory background (#FFF9E8), thin dark-slate strokes (#2F3A45, 2 px), and filled points as small circles (radius 4 px). Use distinct colors: main polygon outline in deep teal (#0B6B6F), diagonals in muted purple (#6B4EA1), perpendiculars in orange (#D47A1F), and arc/angle marks in crimson (#B61E3B). Font: sans-serif, 14 px, dark-slate.
+1) Construct an isosceles trapezoid ABCD with coordinates A(-5,0), B(5,0), C(3.2,3), D(-3.2,3). Draw segments AB, BC, CD, DA in deep teal. Label vertices A,B,C,D near points.
+2) Draw diagonals AC and BD in muted purple. Let E be their intersection; compute E by line intersection and mark E.
+3) From E, drop perpendiculars to the two bases: draw the line through E perpendicular to AB meeting AB at H; draw the line through E perpendicular to CD meeting CD at K. Draw EH and EK as dashed orange (2 px, dash 6–4). Mark right-angle boxes at H and K (small 0.25 unit squares).
+4) Construct the midpoints of legs AD and BC: let M be midpoint of AD, N be midpoint of BC. Mark M and N and draw the mid-segment MN in dark-slate (solid 2 px). Label M,N.
+5) Create a circle ω with center E and radius EH (so H lies on ω). Draw circle ω with crimson stroke (2 px) and no fill; label it ω near the upper-right arc.
+6) Intersections with diagonal AC: let the circle ω intersect segment AC at two points (one is inside near E, the other closer to A); name them P (the intersection closer to A) and Q (the intersection closer to C). Mark P and Q.
+7) Draw segments EP and EQ in crimson (solid 2 px) to emphasize the radii; keep diagonal AC still visible in muted purple beneath/through.
+8) Mark the angle ∠PEQ at E with a small crimson arc (radius ~0.6 units) and label it “θ” beside the arc.
+9) Highlight the segment HK (feet of perpendiculars): draw segment HK in medium gray (#6E7781, 2 px, dotted 2–4) to show it as an auxiliary line; ensure H and K remain on AB and CD respectively.
+10) Optional clarity: lightly tint the trapezoid interior with a very faint teal fill at 8% opacity, leaving all constructions visible; keep all labels unobstructed.
+</DESCRIPTION>
+<SUMMARY>
+An isosceles trapezoid ABCD is drawn with diagonals intersecting at E, and perpendiculars from E to the two bases meeting them at H and K.  
+The midpoint segment MN is shown on the legs, and a circle centered at E passes through H and cuts diagonal AC at P and Q, with ∠PEQ marked as θ.
+</SUMMARY>

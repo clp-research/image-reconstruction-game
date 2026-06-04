@@ -1,0 +1,11 @@
+<DESCRIPTION>
+Create a medium-complexity line chart titled "Global average atmospheric CO₂ (Mauna Loa, annual mean)".  
+X-axis: Year (2015–2024). Y-axis: CO₂ concentration (ppm), range 395–425 with ticks every 5 ppm.  
+Plot one main line (color: deep green #1B7F3A, line width 2.5) with circular markers (size 4, white fill, green edge). Add a light grey grid (dashed, #D9D9D9).  
+Data (annual mean ppm; realistic Mauna Loa-style values): 2015=400.8, 2016=404.2, 2017=406.6, 2018=408.5, 2019=411.0, 2020=414.2, 2021=416.4, 2022=418.6, 2023=420.9, 2024=423.0.  
+Add a horizontal mean line (color #7A3DB8, width 1.8) at 412.4 ppm and shade a ±1 standard deviation band (SD=7.0 ppm) from 405.4 to 419.4 using semi-transparent purple (#7A3DB8 at 15% opacity).  
+Annotate the last point ("2024: 423.0") in dark grey (#333333) and include a legend in the upper-left for CO₂, Mean, and ±1 SD band.
+</DESCRIPTION>
+<SUMMARY>
+The series rises steadily every year, forming a smooth upward slope with no pullbacks.  
+Values cross above the +1 SD threshold in 2023 and remain above it in 2024, while earlier years sit at or below the mean.</SUMMARY>

@@ -1,0 +1,16 @@
+<DESCRIPTION>
+Define \(f(x)\) piecewise by
+\[
+f(x)=
+\begin{cases}
+-2+\dfrac{1}{2}x^3+e^{x+1}\sin(3x), & x\le -1,\\[6pt]
+|x+0.5|+\ln(x+2)-\cos(4x), & -1<x<1,\\[6pt]
+\sqrt{x-1}+\dfrac{2}{x+1}+\sin(x), & x\ge 1.
+\end{cases}
+\]
+The domain is all real numbers; each interval uses only elementary functions and is fully defined.
+</DESCRIPTION>
+<SUMMARY>
+Left segment: cubic rise/fall with rapidly shrinking oscillations from an exponential–sine term.  
+Middle shows an absolute-value kink plus a log lift with cosine waviness; right starts at \(x=1\) with a square-root ramp, a decaying rational tail, and gentle sine ripples.
+</SUMMARY>

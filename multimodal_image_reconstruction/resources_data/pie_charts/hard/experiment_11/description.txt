@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a donut pie chart showing the share of total installed electricity-generating capacity in the European Union by technology (approx. 2023), percentages summing to 100: Solar PV 26%, Wind 25%, Gas 17%, Hydropower 13%, Coal 7%, Nuclear 6%, Biomass & waste 4%, Oil & other 2%. Use a 1.8px white slice border and a 60% inner radius (donut). Start angle at 110° and order slices clockwise as listed. Apply this distinct color palette: Solar #F2C94C, Wind #2D9CDB, Gas #EB5757, Hydro #56CCF2, Coal #4F4F4F, Nuclear #9B51E0, Biomass #27AE60, Oil/Other #BDBDBD. Place legend below in two columns; label slices with percent only; title: “EU installed power capacity by technology (share, %)”.
+</DESCRIPTION>
+<SUMMARY>
+Two similarly large slices (Solar PV and Wind, about a quarter each) lead the donut, followed by a medium Gas segment.  
+Hydropower and several smaller wedges (Coal, Nuclear, Biomass & waste, Oil/other) fill the remaining arc with clear white separators.
+</SUMMARY>

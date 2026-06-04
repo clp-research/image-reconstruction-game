@@ -1,0 +1,15 @@
+<DESCRIPTION>
+Define \(f:\mathbb{R}\to\mathbb{R}\) by
+\[
+\begin{aligned}
+f(x)=&\;\Big(0.12x^3-0.55x+\ln(2+x^2)-1.1\,\arctan(2x)\Big)\,e^{-0.06x^2}\\
+&\;+\Big(0.9e^{-|x+1.6|}-0.6e^{-|x-0.4|}\Big)\,\sin\!\Big(6x^2+2x+\tfrac{4x}{1+x^2}\Big)\\
+&\;+\frac{0.35}{1+(x-0.9)^2}\,\cos\!\Big(40(x-0.9)^3+10\ln(1+x^2)\Big)\\
+&\;+0.28\,\sin\!\Big(3x+1.2\sin(5x)+0.7\cos(7\ln(1+x^2))\Big)\;+\;0.18\,|x-0.2|^{3/2}.
+\end{aligned}
+\]
+</DESCRIPTION>
+<SUMMARY>
+Globally, a Gaussian-damped asymmetric cubic/log/arctan drift with a mild cusp-like rise near \(x\approx0.2\) and two localized exponential envelopes near \(x\approx-1.6\) and \(x\approx0.4\).  
+Overlayed are nested-phase oscillations plus a sharp, rationally amplified oscillatory packet centered around \(x\approx0.9\), creating dense, nonuniform waviness.
+</SUMMARY>

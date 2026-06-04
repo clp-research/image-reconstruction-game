@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a grouped bar chart titled "Residential Electricity Price (typical 2023), selected markets"; categories on x-axis: USA (avg), UK, Germany, Japan, India (Delhi); y-axis label "Price (USD per kWh)", range 0 to 0.55 with ticks every 0.05; plot two bars per category: "Off-peak" and "Peak"; data (USD/kWh): USA 0.16 off-peak, 0.26 peak; UK 0.28 off-peak, 0.40 peak; Germany 0.36 off-peak, 0.50 peak; Japan 0.23 off-peak, 0.33 peak; India (Delhi) 0.09 off-peak, 0.16 peak. Use off-peak bars in muted olive (#6B8E23) and peak bars in brick red (#B22222) with 0.85 alpha; bar width 0.36 with 0.10 group gap; add numeric value labels above each bar (2 decimals). Add horizontal mean lines: off-peak mean = 0.22 (thin solid charcoal #333333) and peak mean = 0.33 (thin dashed charcoal #333333). Add ±1 SD bands: off-peak SD = 0.10 as a translucent olive band (alpha 0.12) around 0.22; peak SD = 0.13 as translucent red band (alpha 0.10) around 0.33. Style: light background #FBFBF8; horizontal gridlines dotted #CFCFCF at major ticks; rotate x labels 15°; legend top-right without frame.
+</DESCRIPTION>
+<SUMMARY>
+Olive off-peak and brick-red peak bars form five clusters, with Germany the highest in both and India (Delhi) the lowest.  
+Two charcoal mean lines and faint SD bands highlight higher average and variability for peak pricing across markets.
+</SUMMARY>

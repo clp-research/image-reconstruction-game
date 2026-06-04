@@ -1,0 +1,16 @@
+<DESCRIPTION>
+Define a continuous piecewise function
+\[
+f(x)=
+\begin{cases}
+0.4(x+2)^2-1+0.3\sin(3x), & x\le 0,\\[4pt]
+-0.2+0.7\sqrt{x}+0.25\sin(4x)\,e^{-x}, & 0<x\le 3,\\[4pt]
+f(3)+0.6\ln(x-2)-0.5e^{-(x-3)}\cos(2x), & x>3,
+\end{cases}
+\]
+where \(f(3)\) is the value from the middle piece at \(x=3\) to enforce continuity.
+</DESCRIPTION>
+<SUMMARY>
+Left: shifted upward-opening parabola with steady sine ripples up to \(x=0\), meeting smoothly at \(-0.2\).
+Middle: concave-down \(\sqrt{x}\) rise with quickly fading oscillations; right: logarithmic climb after \(x=3\) with a small decaying cosine wobble.
+</SUMMARY>

@@ -1,0 +1,16 @@
+<DESCRIPTION>
+Define the piecewise function
+\[
+f(x)=
+\begin{cases}
+-1+\dfrac{1}{1+(x+2)^2}+0.4\sin(3x), & x\le -1,\\[6pt]
+0.6(x+1)-0.3(x+1)^2+0.25\cos(5x), & -1<x\le 1,\\[6pt]
+\ln(x+1)-\dfrac{1}{x+1}+0.2e^{-(x-2)}\sin(4x), & x>1.
+\end{cases}
+\]
+(All terms are elementary; the definition is deterministic and valid on all real \(x\).)
+</DESCRIPTION>
+<SUMMARY>
+Left: negative baseline with a single rational “hump” near \(x=-2\) plus steady sine ripples.  
+Middle: short concave-down quadratic bridge with cosine oscillations; right: logarithmic rise with a \(1/(x+1)\) dip and a damped sinusoidal tail after \(x\approx2\).
+</SUMMARY>

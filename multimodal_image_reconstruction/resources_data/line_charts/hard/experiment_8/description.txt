@@ -1,0 +1,14 @@
+<DESCRIPTION>
+Create a medium-complexity line chart of Australia’s quarterly CPI inflation (year-ended %, Australian Bureau of Statistics style figures), from 2021 Q1 to 2024 Q4.
+X-axis: Quarter (2021 Q1, 2021 Q2, …, 2024 Q4). Y-axis: CPI inflation, year-ended (%), range 0–9 with ticks every 1.
+Plot one line (no markers), color teal (#00796B), line width 2.2; add a light grey dashed horizontal mean line (mean = 4.52%) and a semi-transparent mean±1 SD band (SD = 2.29%; band 2.23% to 6.81%) shaded in pale sand (#E6D8B8, 35% opacity). White background; subtle gridlines in #EAEAEA.
+Data (deterministic, realistic): 
+2021 Q1 1.1, 2021 Q2 3.8, 2021 Q3 3.0, 2021 Q4 3.5,
+2022 Q1 5.1, 2022 Q2 6.1, 2022 Q3 7.3, 2022 Q4 7.8,
+2023 Q1 7.0, 2023 Q2 6.0, 2023 Q3 5.4, 2023 Q4 4.1,
+2024 Q1 3.6, 2024 Q2 3.8, 2024 Q3 4.0, 2024 Q4 4.2.
+Title: “Australia CPI inflation (year-ended, quarterly)”. Legend: “CPI YoY”, “Mean”, “±1 SD”.
+</DESCRIPTION>
+<SUMMARY>
+Inflation accelerates from low 2021 levels to a clear peak around late 2022 near 7–8%, then falls steadily through 2023.  
+In 2024 it stabilizes with a slight uptick, hovering near the mean and mostly within the ±1 SD band.</SUMMARY>

@@ -1,0 +1,12 @@
+<DESCRIPTION>
+Set a white canvas with a light gray grid (10% opacity). Use thick dark teal (#0F4C5C) for primary edges, medium orange (#F4A261) for auxiliary lines, and violet (#6D28D9) for angle arcs and right-angle markers.  
+Place three non-collinear points A(1.2,1.5), B(7.8,1.1), C(6.6,5.9). Draw triangle ABC with solid dark teal segments AB, BC, CA.  
+Construct the altitude from C to AB: draw a dashed orange line through C perpendicular to AB; let it intersect AB at point D. Mark a right angle at D between CD and AB with a small violet square.  
+On segment AB, mark the point D with a solid dot and label it “D”. Keep A and B as solid dots labeled “A”, “B”, and C as a solid dot labeled “C”.  
+Add a single tick mark on segments AD and DB (one on each) to indicate AD = DB.  
+Draw segment CD in solid dark teal (same weight as triangle edges), but keep the original construction line through C as dashed orange beyond D on both sides (short extensions).  
+At vertex C, draw a violet angle arc between CA and CB and label it “∠C” (no numeric measure). Do not add any other arcs or equality marks.
+</DESCRIPTION>
+<SUMMARY>
+A triangle ABC is shown with an altitude from C meeting AB at D, marked as a right angle.  
+Tick marks on AD and DB indicate D is the midpoint of AB, while ∠C is highlighted with an arc.</SUMMARY>

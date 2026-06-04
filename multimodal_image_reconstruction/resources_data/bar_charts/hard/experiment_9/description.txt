@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a grouped vertical bar chart of IEA CO2 emissions from fuel combustion by sector, United States, years 2000 vs 2022; categories (x-axis): Electricity & heat, Transport, Industry, Buildings, Other; values in GtCO2: 2000=[2.39,1.88,1.55,0.73,0.41], 2022=[1.71,1.86,1.26,0.64,0.33]. Use bar width 0.36 with 0.06 intra-group gap; colors: 2000 bars in muted plum (#7B4FA3), 2022 bars in cool sage (#6FAF9A); add thin black edgecolor (#222) linewidth 0.6. Add value labels above bars (2 decimals) in #222, font 9. Add horizontal reference lines for mean per year: mean2000=1.39 (dash-dot, plum), mean2022=1.16 (dashed, sage); add ±1 SD bands per year (alpha 0.12): sd2000=0.69, sd2022=0.63. Y-axis label "CO₂ emissions (GtCO₂)" range 0–2.7 with ticks every 0.3; light y-gridlines (#D9D9D9) linewidth 0.8. Title "US CO₂ emissions by sector: 2000 vs 2022 (IEA)"; legend upper right, frame off; white background, axis spines top/right removed.
+</DESCRIPTION>
+<SUMMARY>
+Plum (2000) vs sage (2022) grouped bars show the biggest drop in Electricity & heat, while Transport stays nearly flat and remains a tall bar in 2022.  
+Dash-style mean lines with faint ±SD bands summarize overall decline and spread, aided by light horizontal gridlines and numeric labels.
+</SUMMARY>

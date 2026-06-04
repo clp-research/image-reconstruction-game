@@ -1,0 +1,19 @@
+<DESCRIPTION>
+Set a 2D coordinate system. Use a light ivory background; draw all main edges in dark teal (#0B5D5A), auxiliary lines dashed in medium gray (#7A7A7A), and the circle in muted plum (#7B4B82). Label points in black; mark right angles with small square symbols in dark teal; use a single angle arc in orange (#D97A2B).
+1) Construct a non-square rectangle: A(0,0), B(10,0), C(10,6), D(0,6). Draw polygon A-B-C-D-A with medium stroke.
+2) Construct the midpoint on the top side: let M be midpoint of CD, so M(5,6). Mark M with a small filled dot.
+3) Form an isosceles triangle “roof” on CD: choose apex E on the perpendicular through M above CD, at E(5,10). Draw segments CE and DE.
+4) Add an internal transversal: draw segment AE.
+5) Create a point on the base: choose F on AB at x=7, so F(7,0). Mark F and draw segment MF.
+6) Drop a perpendicular from F to AE: construct line through F perpendicular to line AE; let it meet AE at P. Mark ∠FPA as a right angle at P (i.e., FP ⟂ AE).
+7) Drop a perpendicular from M to AE: construct line through M perpendicular to AE; let it meet AE at Q. Mark ∠MQA as a right angle at Q (i.e., MQ ⟂ AE).
+8) Draw auxiliary segments FP and MQ with dashed styling to emphasize the perpendicular constructions.
+9) Draw the circumcircle ω of triangle FMP: construct the unique circle passing through F, M, and P; draw it in muted plum. Label its center O (computed as intersection of perpendicular bisectors of FM and FP) with a small hollow circle marker.
+10) Let ω intersect segment AE at two points; one is P. Denote the second intersection by R (R ≠ P). Mark R with a filled dot.
+11) Draw chord MR and segment FR in solid dark teal.
+12) Mark the angle at M: draw a small orange angle arc for ∠RMF and label it θ near M.
+13) Keep rectangle edges solid; keep diagonals not drawn except AE; avoid any extra marks to maintain medium complexity and clarity.
+</DESCRIPTION>
+<SUMMARY>
+A rectangle topped by an isosceles “roof” pentagon ABCDE is shown with a diagonal AE, a top midpoint M, and a base point F connected to M.  
+Perpendiculars from F and M to AE meet at P and Q, and the circumcircle through F,M,P cuts AE again at R, forming angle ∠RMF = θ.</SUMMARY>

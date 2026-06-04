@@ -1,0 +1,6 @@
+<DESCRIPTION>
+Create a pie chart titled "Average Weekly Household Spending (U.S., simplified)". Use five slices that sum to 100%: Groceries 18%, Housing (rent/mortgage) 34%, Transportation (gas/public transit) 15%, Healthcare (insurance/out-of-pocket) 12%, Savings & other purchases 21%. Label each wedge with its category name and percentage; use distinct, muted colors and place a small legend to the right repeating the same labels.
+</DESCRIPTION>
+<SUMMARY>
+A five-slice pie shows Housing as the largest wedge at 34%, with Savings & other purchases next at 21%.  
+Three smaller wedges—Groceries (18%), Transportation (15%), and Healthcare (12%)—complete the circle with percent labels.</SUMMARY>

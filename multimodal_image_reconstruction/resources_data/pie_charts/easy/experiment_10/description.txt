@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a pie chart titled "Household Plastic Waste by Material (typical weekly mix)". Use these slices that sum to 100%: PET bottles (water/soda) 28%, HDPE bottles (milk/detergent) 18%, PP tubs & caps 22%, LDPE film/bags 20%, Polystyrene (foam trays/cups) 7%, Other plastics 5%. Label each slice with its percent; use distinct solid colors and order slices clockwise from PET.
+</DESCRIPTION>
+<SUMMARY>
+Six-slice pie where PET bottles is the largest segment, followed by PP tubs & caps and LDPE film/bags.
+HDPE is mid-sized, and Polystyrene plus Other plastics appear as two small wedges.
+</SUMMARY>

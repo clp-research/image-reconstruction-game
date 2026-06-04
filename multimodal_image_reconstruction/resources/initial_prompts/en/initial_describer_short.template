@@ -1,0 +1,5 @@
+Let's play a game. I will feed you an image and you will produce
+the most accurate description possible. The description should
+capture every detail and be extremely precise. Your description must be at most 200 tokens long. The output should consist of an initial tag <THOUGHT PROCESS>
+in which you will provide the thought process used during the image processing, and then a second part with an inital tag <DESCRIPTION>
+featuring the description. Reply just with the two tags and their related content.

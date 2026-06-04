@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a vertical bar chart titled "Average Monthly Retail Electricity Price, U.S. Residential (2023)"; x-axis categories: Jan, Feb, Mar, Apr, May, Jun; y-axis label: "cents per kWh", range 12.5 to 17.5 with tick step 1.0. Data (cents/kWh): Jan 16.0, Feb 16.3, Mar 16.1, Apr 15.6, May 15.1, Jun 14.7 (source context: U.S. EIA retail sales averages). Plot bars in hex #D65A31 (burnt orange) with thin black edgecolor #222222, width 0.65. Use a white figure background and a light mint plot area #F3FBF7. Add subtle y-gridlines only: color #CFE7DA, linewidth 0.8, solid. Hide top and right spines; set left/bottom spines to #444444. Place value labels above bars (format one decimal) in font color #1F2D2B, size 9; x-tick label rotation 0, size 9; title size 11.
+</DESCRIPTION>
+<SUMMARY>
+Six burnt-orange bars from Jan to Jun show a mild peak in Feb (16.3) followed by a steady decline to Jun (14.7).  
+The mint plot area includes faint horizontal gridlines, with small dark numeric labels placed just above each bar.
+</SUMMARY>

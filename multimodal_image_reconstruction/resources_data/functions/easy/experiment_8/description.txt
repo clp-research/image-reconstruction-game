@@ -1,0 +1,15 @@
+<DESCRIPTION>
+Define \(f(x)\) piecewise by  
+\[
+f(x)=
+\begin{cases}
+-1+\dfrac{(x+3)^2}{5}+0.6\,\sin\!\big(3(x+3)\big), & x\le -1,\\[6pt]
+0.4(x+1)^3-1.2(x+1)+0.5\,e^{-2(x+1)^2}\cos(6x), & -1<x\le 1,\\[6pt]
+1+\sqrt{x-1}+0.3\ln(x+2)-\dfrac{0.8}{x+2}+0.4\cos\!\big(2\ln(x+2)\big), & x>1.
+\end{cases}
+\]
+</DESCRIPTION>
+<SUMMARY>
+Left: convex quadratic bowl with steady sinusoidal ripples, reaching the join at \(x=-1\).  
+Middle: cubic S-shape with a localized damped oscillation near \(-1\); right: \(\sqrt{\cdot}+\ln\) slow rise with log-frequency cosine waviness and a small decaying offset.
+</SUMMARY>

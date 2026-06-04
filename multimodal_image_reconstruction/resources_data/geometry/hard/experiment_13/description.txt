@@ -1,0 +1,22 @@
+<DESCRIPTION>
+Set a 2D coordinate plane with equal scale; hide axes. Use a cream background. Use thick navy strokes (#1b2a4a) for the main polygon, thinner gray (#666) for auxiliary lines, and teal (#0aa6a6) for the circle. Use magenta (#b0007a) for angle markings and right-angle boxes.
+1) Construct a regular pentagon \(ABCDE\) centered at \(O=(0,0)\) with circumradius 4, one vertex at the top: let
+\(A=(0,4)\),
+\(B=(4\sin72^\circ,4\cos72^\circ)\),
+\(C=(4\sin144^\circ,4\cos144^\circ)\),
+\(D=(4\sin216^\circ,4\cos216^\circ)\),
+\(E=(4\sin288^\circ,4\cos288^\circ)\).
+Draw sides \(AB,BC,CD,DE,EA\) in thick navy; label vertices.
+2) Draw diagonals \(AC\) and \(BD\) (thin gray) and mark their intersection as \(X\). Draw diagonal \(BE\) (thin gray).
+3) From \(X\) drop a perpendicular to side \(CD\): draw the line through \(X\) perpendicular to \(CD\), meeting \(CD\) at \(H\). Add a right-angle marker at \(H\) and label \(H\).
+4) Construct the circle \(\omega\) with diameter \(AX\): find midpoint \(M\) of segment \(AX\) and draw the circle centered at \(M\) passing through \(A\) and \(X\) (teal, medium thickness). Label the circle \(\omega\) near an empty arc.
+5) Let \(\omega\) intersect diagonal \(BE\) at two points; label the intersection closer to \(B\) as \(P\) and the other as \(Q\). Mark \(P,Q\) with small filled dots.
+6) Draw chords \(AP\) and \(AQ\) (thin gray) and also draw segments \(HP\) and \(HQ\) (thin gray, dashed).
+7) Highlight quadrilateral \(APXQ\) by drawing its boundary \(A\!-\!P\!-\!X\!-\!Q\!-\!A\) in a slightly thicker slate color (#3f5a7a) without fill.
+8) At point \(X\), mark the angle \(\angle PXQ\) with a magenta arc and label it \(\theta\). Ensure the arc is drawn between rays \(XP\) and \(XQ\), inside the smaller angle.
+9) Optional clarity styling: make the diagonals \(AC,BD,BE\) slightly transparent; keep labels offset from points; keep \(O\) unlabeled or lightly labeled in gray.
+</DESCRIPTION>
+<SUMMARY>
+A regular pentagon with intersecting diagonals defines point X, with a perpendicular from X to side CD meeting at H.
+The circle with diameter AX cuts diagonal BE at P and Q, forming the highlighted quadrilateral APXQ and angle ∠PXQ = θ at X.
+</SUMMARY>

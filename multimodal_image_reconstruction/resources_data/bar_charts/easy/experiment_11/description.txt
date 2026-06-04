@@ -1,0 +1,6 @@
+<DESCRIPTION>
+Bar chart of monthly global atmospheric CO2 at Mauna Loa (NOAA), 2024 average by month (ppm): Jan 422.80, Feb 423.51, Mar 425.32, Apr 426.80, May 426.90, Jun 425.83. X-axis = month; Y-axis = CO2 (ppm), range 420–428 with ticks every 2. Vertical bars, width 0.65, fill color #2E8B57 (sea-green), edge color #1B3B2F, edge width 1.2. Figure background #111827; plot area background #0B1220. Add thin horizontal gridlines (color #334155, solid, alpha 0.6). Title “Mauna Loa CO₂ (ppm), 2024: Jan–Jun” in #E5E7EB, size 12. Axis labels and tick text in #CBD5E1. Place value labels above each bar in #FDE68A, font size 9, 1 decimal.
+</DESCRIPTION>
+<SUMMARY>
+Six sea‑green bars on a dark chart rise from January to a peak in May, then ease slightly in June.  
+Subtle slate horizontal gridlines and pale yellow value labels appear above each bar.</SUMMARY>

@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Plot the real-valued function \(f:\mathbb{R}\to\mathbb{R}\) defined by
+\[
+f(x)=0.35x-\ln\!\big(1+e^{x-1.4}\big)+0.8\sin(2.7x)+0.25\sin\!\big(7x+0.6\sin(2.7x)\big)+0.55\,e^{-0.12(x+2)^2}\cos\!\big(9x^2\big)+0.18\,\arctan\!\Big(4\sin x+\cos(3x)\Big)+0.22\,|x+0.3|^{3/2}-0.45.
+\]
+This uses a linear–softplus/log component for a changing trend, nested trigonometric modulation, a localized Gaussian envelope multiplying a chirped cosine \(\cos(9x^2)\), a bounded arctan distortion, and a fractional power cusp from \(|x+0.3|^{3/2}\).
+</DESCRIPTION>
+<SUMMARY>
+Overall drift changes from steeper on the left to flatter on the right due to the \(\,0.35x-\ln(1+e^{x-1.4})\,\) trend, with an added cusp near \(x\approx-0.3\).
+Superimposed are multi-scale oscillations (including a localized high-frequency chirp around \(x\approx-2\)) producing a dense, nonuniform waviness.</SUMMARY>

@@ -1,0 +1,15 @@
+<DESCRIPTION>
+Set a 2D coordinate plane (no axes drawn). Use line weight 2.0 for the main polygon in dark teal; auxiliary lines weight 1.2 in medium gray; circles/arcs in muted orange; right-angle markers in black; angle arc in purple.
+1) Construct a non-self-intersecting concave hexagon \(A B C D E F\) by plotting points: \(A(0,0)\), \(B(6,0)\), \(C(7,3)\), \(D(4,2)\), \(E(5,6)\), \(F(1,4)\). Connect consecutive vertices and close back to \(A\).
+2) Draw the diagonals \(AD\) and \(BE\); let them intersect at point \(X\).
+3) From \(X\), drop perpendiculars to sides \(AB\) and \(EF\): construct \(XP\perp AB\) with \(P\in AB\), and \(XQ\perp EF\) with \(Q\in EF\). Mark right angles at \(P\) and \(Q\).
+4) Mark \(M\) as the midpoint of segment \(BC\) and \(N\) as the midpoint of segment \(DE\) (use small filled dots in black at \(M\) and \(N\)).
+5) Draw the circle \(\omega\) with diameter \(\overline{MN}\) (center at the midpoint of \(MN\)); render \(\omega\) in muted orange.
+6) Draw segments \(XM\) and \(XN\) (auxiliary gray). Let \(\omega\) intersect ray \(XM\) again at \(U\neq M\), and intersect ray \(XN\) again at \(V\neq N\). Mark \(U,V\) with small black dots.
+7) Draw chords \(UV\) (gray) and connect \(P\) to \(U\), and \(Q\) to \(V\) (gray).
+8) At point \(X\), draw a purple angle arc labeling \(\theta=\angle UXV\). Label all points \(A,B,C,D,E,F,X,P,Q,M,N,U,V\) clearly with small sans-serif text placed slightly offset from each point.
+</DESCRIPTION>
+<SUMMARY>
+A concave hexagon \(ABCDEF\) is drawn with diagonals \(AD\) and \(BE\) intersecting at \(X\), and perpendiculars \(XP\perp AB\), \(XQ\perp EF\).
+Midpoints \(M\) of \(BC\) and \(N\) of \(DE\) define circle \(\omega\) (diameter \(MN\)), meeting \(XM\) and \(XN\) again at \(U\) and \(V\), with \(\angle UXV=\theta\) marked.
+</SUMMARY>

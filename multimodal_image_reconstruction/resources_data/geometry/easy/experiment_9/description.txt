@@ -1,0 +1,12 @@
+<DESCRIPTION>
+Set canvas to landscape with white background and a faint light-gray grid (optional, 10% opacity). Use a dark-slate stroke for main edges (#2F3B45, 2.5 px) and a muted crimson for arc/angle markings (#B23A48, 2 px); auxiliary/dimension lines dashed in medium gray (#8A8F98, 2 px, dash 6–4).
+Construct a trapezoid ABCD: draw base AB horizontal length 10 units; above it draw CD parallel to AB with length 6 units, centered so that D is above A-side and C above B-side. Connect A to D and B to C with non-parallel legs so the shape is an isosceles trapezoid (AD = BC visually).
+Mark vertices with filled circles radius 3 px and labels A (left bottom), B (right bottom), C (right top), D (left top) in small sans-serif font, black.
+Draw the diagonals AC and BD as main-edge strokes. Mark their intersection point as E with a small filled circle (radius 3 px) and label E.
+Add tick marks: place one tick on segments AE and CE (indicating AE = CE) and two ticks on segments BE and DE (indicating BE = DE). Ensure tick marks are short (6 px) and perpendicular to the segment direction.
+Add angle arcs at E to show vertical angles: draw a crimson arc between rays EA and EB and a matching arc between rays EC and ED; optionally label both arcs with “x” in crimson near each arc.
+Do not add any other construction lines; keep all shapes uncluttered with generous margins.
+</DESCRIPTION>
+<SUMMARY>
+An isosceles trapezoid ABCD is drawn with diagonals AC and BD intersecting at point E.  
+Tick marks show AE = CE and BE = DE, and matching arcs highlight equal vertical angles at E.</SUMMARY>

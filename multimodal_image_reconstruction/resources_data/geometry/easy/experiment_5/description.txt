@@ -1,0 +1,11 @@
+<DESCRIPTION>
+Set a white background with a faint light-gray grid. Draw a circle with center O using a medium teal stroke (2.5 pt). Place two points A and B on the circle so that chord AB is slanted upward left-to-right; draw chord AB as a solid dark navy segment (3 pt). Mark A and B with small filled black dots and label them “A” and “B” in black sans-serif font.
+Draw radii OA and OB as solid thin gray lines (1.5 pt). At O, draw a small angle arc between OA and OB in orange (2 pt) and label it “θ” near the arc.
+Choose a point T on the circle such that it lies on the arc between A and B (not at A or B). Draw segments TA and TB as solid deep green lines (2 pt), forming an inscribed angle at T subtending chord AB. Mark T with a filled black dot and label it “T”.
+At point T, draw a small purple angle arc (2 pt) between TA and TB to indicate ∠ATB, and label it “½θ” near this arc.
+Do not include any right-angle markers or tick marks. Ensure all labels are offset slightly from points to avoid overlap.
+</DESCRIPTION>
+<SUMMARY>
+A teal circle shows central angle ∠AOB labeled θ and an inscribed angle ∠ATB in the same circle.  
+Chord AB and segments TA, TB are drawn so ∠ATB is labeled ½θ, illustrating the inscribed-angle theorem.
+</SUMMARY>

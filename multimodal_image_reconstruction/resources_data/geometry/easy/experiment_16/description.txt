@@ -1,0 +1,8 @@
+<DESCRIPTION>
+Set a white background with a faint light-gray grid (10% opacity). Use line weight 2.2 for main edges, 1.4 for auxiliary lines, and font “Serif” in dark gray (#333333). Construct two rays OA and OB from a point O such that ∠AOB is about 70°. Draw ray OA in black and ray OB in black. Choose a point A on ray OA and a point B on ray OB so that OA and OB are similar in length; label points O, A, B. Draw segment AB in black to form triangle AOB.
+Construct the perpendicular from O to line AB: draw a thin dashed slate-blue (#5A6E8C) line through O meeting AB at point H; mark a right-angle square at H between OH and AB. Mark H as the foot of the perpendicular and label it H. Add single tick marks on segments AH and HB (same style, black) to indicate AH = HB. Keep triangle edges solid; keep OH dashed. Highlight ∠AOB with a single arc in burnt orange (#C7642A) near O and label it “70°”.
+</DESCRIPTION>
+<SUMMARY>
+A triangle AOB is shown with base AB and an interior dashed perpendicular from O meeting AB at H.  
+Right-angle and midpoint tick marks indicate OH ⟂ AB and AH = HB, with ∠AOB labeled 70°.
+</SUMMARY>

@@ -1,0 +1,6 @@
+<DESCRIPTION>
+Set canvas to white with a thin light-gray border; use stroke width 2 for main edges, 1.5 for auxiliary lines. Place points A(140,360), B(520,360), C(520,120), forming right triangle ABC with AB horizontal and BC vertical; draw AB and BC in dark charcoal (#2E2E2E) and hypotenuse AC in deep blue (#1E5AA8). Mark the right angle at B with a small square in dark charcoal. Construct the midpoint D of segment AC; mark equal tick marks on AD and DC (single tick) in blue. Draw segment BD (the median to the hypotenuse) in magenta (#B0006D). Mark equal tick marks on BD, AD, and DC (double ticks) in magenta to indicate BD = AD = DC. Label points A, B, C, D in black; place a small “90°” label near the right-angle square at B.
+</DESCRIPTION>
+<SUMMARY>
+A right triangle ABC is shown with ∠B = 90°, and D is the midpoint of hypotenuse AC.  
+The median BD is drawn and marked equal in length to AD and DC.</SUMMARY>

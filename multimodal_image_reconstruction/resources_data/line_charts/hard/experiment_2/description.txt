@@ -1,0 +1,13 @@
+<DESCRIPTION>
+Line chart of monthly UK CPI inflation rate (annual % change) from Jan 2022 to Dec 2024.  
+Data (%, deterministic): 2022: [5.4, 6.2, 7.0, 9.0, 9.1, 9.4, 10.1, 9.9, 10.1, 11.1, 10.7, 10.5]; 2023: [10.1, 10.4, 10.1, 8.7, 8.7, 7.9, 6.8, 6.7, 6.7, 4.6, 3.9, 4.0]; 2024: [4.0, 3.4, 3.2, 2.3, 2.0, 2.0, 2.2, 2.5, 2.7, 3.0, 3.3, 3.4].  
+Compute overall mean and standard deviation across all 36 points and draw two horizontal reference lines: mean (solid, medium gray) and mean±1 SD (dashed, light gray).  
+Plot settings: 900×480 px; white background; gridlines on y-axis only (thin, #E6E6E6).  
+Single line: color deep teal (#00796B), line width 2.5, small circular markers (radius 3) in navy (#0B2545).  
+X-axis labels at Jan of each year and every 6 months; y-axis 0–12 with ticks every 2; title “UK CPI Inflation Rate (YoY), Jan 2022–Dec 2024”; y-label “Percent”.  
+Annotate peak at Oct 2022 (11.1%) with a callout and the low point at May 2024 (2.0%) with a second callout.
+</DESCRIPTION>
+<SUMMARY>
+Inflation climbs rapidly through 2022 to a pronounced peak in Oct 2022, then trends down across 2023 into early 2024.  
+A low plateau around ~2% appears in spring 2024 before a gradual re-acceleration toward year-end, staying near or below the mean after mid-2023.
+</SUMMARY>

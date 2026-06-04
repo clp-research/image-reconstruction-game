@@ -1,0 +1,10 @@
+<DESCRIPTION>
+Create a medium-complexity line chart of monthly NOAA global mean lower-troposphere temperature anomaly (°C) relative to 1991–2020, for Jan 2022–Dec 2024 (36 points).
+Data (°C): 2022: Jan 0.32, Feb 0.24, Mar 0.35, Apr 0.31, May 0.28, Jun 0.14, Jul 0.19, Aug 0.25, Sep 0.29, Oct 0.33, Nov 0.18, Dec 0.11; 2023: Jan 0.13, Feb 0.20, Mar 0.19, Apr 0.23, May 0.30, Jun 0.44, Jul 0.48, Aug 0.52, Sep 0.56, Oct 0.54, Nov 0.43, Dec 0.39; 2024: Jan 0.41, Feb 0.47, Mar 0.53, Apr 0.57, May 0.55, Jun 0.50, Jul 0.46, Aug 0.44, Sep 0.42, Oct 0.40, Nov 0.36, Dec 0.34.
+Plot settings: x-axis labeled "Month" with quarterly ticks; y-axis labeled "Anomaly (°C)" from 0.0 to 0.65 with 0.1 gridlines (light grey #E6E6E6). Use a single line in deep teal (#00796B), linewidth 2.5, with small circular markers (white fill, teal edge).
+Add a horizontal dashed mean line across the whole period at 0.35 °C (charcoal #444444, 1.5 px) and shade a ±1 SD band from 0.20 to 0.50 °C in translucent amber (#FFB300, alpha 0.18); annotate on the top-right: "Mean=0.35°C, SD=0.15°C".
+Title: "Global Lower-Troposphere Temperature Anomaly (NOAA), 2022–2024". Include a compact legend in the lower-left for the series, mean line, and SD band.
+</DESCRIPTION>
+<SUMMARY>
+Anomalies stay relatively low and variable through 2022, then rise steadily and exceed the mean for most months from mid-2023 into early 2024.  
+After a peak in spring 2024, values ease downward through late 2024 while remaining near the upper part of the SD band.</SUMMARY>

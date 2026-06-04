@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a grouped bar chart titled "Port of Rotterdam cargo throughput by type (2019 vs 2023)". Categories on x-axis: "Crude oil", "Oil products", "LNG", "Coal", "Containers". Two bars per category: 2019 and 2023; y-axis label "Million tonnes (Mt)", range 0–120 with ticks every 20; add light horizontal gridlines (#E6E6E6, linewidth 0.8). Data (Mt): 2019=[104.0, 55.0, 46.0, 25.0, 15.3]; 2023=[101.0, 53.0, 40.0, 9.0, 13.4]. Use bar width 0.36 and group spacing 0.22. Colors: 2019 bars in indigo #3F51B5 with 15% hatch "//"; 2023 bars in warm gray #8D8B8A with no hatch; set bar edgecolor #2B2B2B and linewidth 0.6. Add value labels above each bar (one decimal, font size 9, color #1F1F1F). Compute and draw mean reference lines across all categories for each year: mean_2019=49.1 (dashed line, color #3F51B5, linewidth 1.2), mean_2023=43.4 (dash-dot line, color #8D8B8A, linewidth 1.2). Add ±1 SD bands for each year across full plot width: sd_2019=32.4 as translucent fill #3F51B5 at alpha 0.08; sd_2023=34.8 as translucent fill #8D8B8A at alpha 0.08. Legend top-right with labels "2019" and "2023"; rotate x labels 15 degrees; background white.
+</DESCRIPTION>
+<SUMMARY>
+Grouped indigo (2019) and warm-gray (2023) bars compare five cargo types, with crude oil the tallest in both years and coal dropping sharply by 2023.  
+Two horizontal mean lines with faint ±SD bands summarize overall levels (about 49 vs 43 Mt) over a 0–120 Mt scale with light gridlines and value labels.
+</SUMMARY>

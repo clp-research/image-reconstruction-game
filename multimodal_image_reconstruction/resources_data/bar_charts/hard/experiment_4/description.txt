@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a grouped bar chart titled "Mobile OS market share by country (Jan 2024)" using the following deterministic real-world dataset (StatCounter, percent of web page views): Countries on x-axis: USA, India, Japan, Brazil, UK. Series: Android and iOS. Values (%): USA Android 45.0, iOS 55.0; India Android 95.0, iOS 3.0; Japan Android 31.0, iOS 68.0; Brazil Android 86.0, iOS 13.0; UK Android 49.0, iOS 50.0. Plot settings: figure size 10x5; bar width 0.36; Android bars in #3B82F6 with no edge, iOS bars in #F97316 with 0.8pt black edge; x-tick labels rotated 15°; y-axis 0–100 with major ticks every 10 and light gridlines (y only) in #E5E7EB at 0.7 alpha; add data labels above each bar to 1 decimal. Add a horizontal dashed line (color #111827, linewidth 1.2) at the mean of Android shares (mean=61.2%) and a second dotted line (color #6B7280, linewidth 1.2) at the mean of iOS shares (mean=37.8%). Annotate in the top-right: "Std dev: Android 25.1, iOS 27.3" (percent points).
+</DESCRIPTION>
+<SUMMARY>
+Grouped blue (Android) and orange (iOS) bars show strong Android dominance in India and Brazil, while iOS leads in the USA and Japan; the UK is nearly split.
+Two horizontal reference lines mark mean shares, with a light y-grid and value labels clarifying cross-country differences.
+</SUMMARY>

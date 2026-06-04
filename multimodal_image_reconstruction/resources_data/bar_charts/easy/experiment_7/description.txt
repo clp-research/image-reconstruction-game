@@ -1,0 +1,12 @@
+<DESCRIPTION>
+Bar chart of annual U.S. inflation rate (CPI-U, % change, annual average) for 2019–2023.
+Data: 2019=1.8, 2020=1.2, 2021=4.7, 2022=8.0, 2023=4.1.
+Plot: figsize=(7,4); background=#F4F1EA; bars color=#7A4EAB with edgecolor=#2B1B3D and linewidth=1.0; bar width=0.65.
+Axes: y-limit 0–9; y-ticks every 1; x labels rotated 0.
+Grid: horizontal gridlines only, color=#C8C2B8, linewidth=0.8, linestyle=(0,(4,2)); hide top/right spines; left/bottom spines color=#4A4A4A.
+Text: title "U.S. Inflation Rate (CPI-U), Annual Average"; y-label "Percent"; annotate each bar with value (one decimal) above bar in #2B1B3D, fontsize=9.
+</DESCRIPTION>
+<SUMMARY>
+Purple bars rise from 2019–2020 to a high peak in 2022 (8.0%) and then drop to 4.1% in 2023.
+A warm off-white background with dashed light-gray horizontal gridlines and dark value labels above each bar.
+</SUMMARY>

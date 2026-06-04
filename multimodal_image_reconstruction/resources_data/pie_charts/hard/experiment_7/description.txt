@@ -1,0 +1,7 @@
+<DESCRIPTION>
+Create a donut-style pie chart titled "Average Weekday Time Use (Adults, illustrative realistic breakdown)" using these deterministic shares (sum=100): Sleep 34%, Paid work 19%, Housework & childcare 9%, Eating & drinking 6%, Leisure & sports 18%, Travel/commuting 5%, Education/personal study 3%, Personal care (excluding sleep) 4%, Other/unspecified 2%. Use startangle=105°, plot clockwise, add thin white borders (linewidth 1.5) and place percentage labels inside slices (font 10). Color palette: Sleep #2E4A7D (deep navy), Paid work #F28E2B (orange), Housework & childcare #59A14F (green), Eating & drinking #E15759 (red), Leisure & sports #76B7B2 (teal), Travel #EDC948 (mustard), Education #B07AA1 (purple), Personal care #9C755F (brown), Other #BAB0AC (grey). Add a legend on the right in the same category order.
+</DESCRIPTION>
+<SUMMARY>
+Sleep is the largest slice (about one-third), with Paid work and Leisure & sports forming two similarly sized secondary segments.  
+All remaining categories are smaller (9% or less each), appearing as a set of thin-to-moderate wedges differentiated by distinct warm and cool colors.
+</SUMMARY>
