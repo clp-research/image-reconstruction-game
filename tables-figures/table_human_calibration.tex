@@ -1,0 +1,25 @@
+% Requires \usepackage{booktabs} in preamble
+\begin{table}[ht]
+\centering
+\caption{Human vs automatic judge calibration (\textsc{gpt-5.2/gpt-image-1.5}). \textbf{Task~1} — Pairwise Similarity: Pearson correlation ($r$) and Spearman rank correlation ($\rho$). \textbf{Task~2} — Triplet Preference: agreement rate (\%) and Cohen's $\kappa$ between Human and each LLM judge and LipSim perceptual metric.}
+\label{tab:human_calibration}
+\footnotesize
+\begin{tabular}{llrr}
+\toprule
+\multicolumn{4}{l}{\textbf{Task 1 — Pairwise Similarity}} \\
+Judge A & Judge B & $r$ & $\rho$ \\
+\midrule
+Human & GPT & 0.56 & 0.60 \\
+Human & Claude & 0.51 & 0.54 \\
+Human & Qwen3 & 0.41 & 0.40 \\
+\midrule
+\multicolumn{4}{l}{\textbf{Task 2 — Triplet Preference}} \\
+Judge A & Judge B & \% & $\kappa$ \\
+\midrule
+Human & GPT & 60.90 & 0.22 \\
+Human & Claude & 54.89 & 0.11 \\
+Human & Qwen & 48.87 & -0.01 \\
+Human & LipSim & 54.89 & 0.06 \\
+\bottomrule
+\end{tabular}
+\end{table}

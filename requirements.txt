@@ -1,0 +1,7 @@
+clemcore==3.5.0
+Pillow==12.1.0
+Requests==2.32.5
+sentencepiece==0.2.1
+tiktoken
+torch==2.9.1
+transformers==4.57.6

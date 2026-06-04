@@ -1,0 +1,27 @@
+% Requires \usepackage{booktabs} in preamble
+\begin{table}[ht]
+\centering
+\caption{Automatic judge calibration across annotation tasks (all model pairs). \textbf{Task~1} — Pairwise Similarity: Pearson correlation ($r$) and Spearman rank correlation ($\rho$) on matched instance--turn pairs. \textbf{Task~2} — Triplet Preference: pairwise agreement rate (\%) and Cohen's $\kappa$ on binary final-vs-turn-0 choices. LipSim is treated as an additional perceptual judge.}
+\label{tab:judge_calibration}
+\footnotesize
+\begin{tabular}{llrr}
+\toprule
+\multicolumn{4}{l}{\textbf{Task 1 — Pairwise Similarity}} \\
+Judge A & Judge B & $r$ & $\rho$ \\
+\midrule
+GPT & Claude & 0.76 & 0.74 \\
+GPT & Qwen3 & 0.65 & 0.65 \\
+Claude & Qwen3 & 0.63 & 0.65 \\
+\midrule
+\multicolumn{4}{l}{\textbf{Task 2 — Triplet Preference}} \\
+Judge A & Judge B & \% & $\kappa$ \\
+\midrule
+GPT & Claude & 62.28 & 0.24 \\
+GPT & Qwen & 53.29 & 0.06 \\
+Claude & Qwen & 49.10 & -0.02 \\
+GPT & LipSim & 62.57 & 0.22 \\
+Claude & LipSim & 52.99 & 0.05 \\
+Qwen & LipSim & 57.78 & 0.15 \\
+\bottomrule
+\end{tabular}
+\end{table}

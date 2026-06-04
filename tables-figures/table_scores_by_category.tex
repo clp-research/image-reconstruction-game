@@ -1,0 +1,73 @@
+% Requires \usepackage{booktabs,multirow} in preamble
+\begin{table*}[ht]
+\centering
+\caption{Mean final-turn similarity score (1--10) per model pair, image category, and difficulty level, broken down by judge. LipSim reports \% of instances where the final-turn image was preferred over turn-0 (triplet task). Human annotations are available for the gpt-5.2\,/\,gpt-image-1.5 pair only; `--' indicates no annotation.}
+\label{tab:scores_by_category}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l l l r r r r r}
+\toprule
+\textbf{Model Pair} & \textbf{Category} & \textbf{Diff.} & \textbf{GPT} & \textbf{Claude} & \textbf{Qwen3} & \textbf{LipSim (\%)} & \textbf{Human} \\
+\midrule
+\multirow{14}{*}{\textbf{Qwen-3 / gemini-3.1}} & Bar Graph & easy & 8.70 & 8.70 & 9.00 & --- & {--} \\
+ & Bar Graph & hard & 8.50 & 8.10 & 8.80 & 0.0\% & {--} \\
+ & Functions & easy & 6.10 & 6.70 & 7.40 & 100.0\% & {--} \\
+ & Functions & hard & 5.20 & 5.60 & 6.00 & 40.0\% & {--} \\
+ & Geometry & easy & 7.20 & 6.40 & 6.50 & 40.0\% & {--} \\
+ & Geometry & hard & 5.20 & 5.00 & 5.10 & 33.3\% & {--} \\
+ & Line Graph & easy & 8.00 & 7.90 & 8.50 & 50.0\% & {--} \\
+ & Line Graph & hard & 6.90 & 6.90 & 7.10 & 0.0\% & {--} \\
+ & Pie Graph & easy & 7.90 & 7.90 & 8.90 & 66.7\% & {--} \\
+ & Pie Graph & hard & 8.10 & 8.30 & 8.40 & 33.3\% & {--} \\
+ & Simple Shapes & easy & 6.50 & 5.90 & 6.70 & 66.7\% & {--} \\
+ & Simple Shapes & hard & 7.00 & 6.30 & 7.50 & 33.3\% & {--} \\
+ & Visual Genome & easy & 6.40 & 6.70 & 7.30 & 55.6\% & {--} \\
+ & Visual Genome & hard & 6.60 & 6.70 & 6.50 & 44.4\% & {--} \\
+\midrule \\
+\multirow{14}{*}{\textbf{Qwen-3 / gpt-image-1.5}} & Bar Graph & easy & 7.70 & 7.60 & 8.80 & --- & {--} \\
+ & Bar Graph & hard & 7.60 & 7.10 & 8.20 & --- & {--} \\
+ & Functions & easy & 4.90 & 4.40 & 6.20 & 100.0\% & {--} \\
+ & Functions & hard & 4.80 & 5.90 & 7.40 & 100.0\% & {--} \\
+ & Geometry & easy & 6.30 & 5.90 & 5.70 & 0.0\% & {--} \\
+ & Geometry & hard & 5.20 & 5.10 & 5.30 & 100.0\% & {--} \\
+ & Line Graph & easy & 7.10 & 7.50 & 8.00 & --- & {--} \\
+ & Line Graph & hard & 6.70 & 7.20 & 7.20 & 100.0\% & {--} \\
+ & Pie Graph & easy & 8.20 & 8.10 & 8.40 & 0.0\% & {--} \\
+ & Pie Graph & hard & 8.20 & 8.00 & 7.90 & 0.0\% & {--} \\
+ & Simple Shapes & easy & 6.80 & 6.60 & 7.10 & 40.0\% & {--} \\
+ & Simple Shapes & hard & 6.60 & 6.60 & 6.50 & 16.7\% & {--} \\
+ & Visual Genome & easy & 7.20 & 7.00 & 8.10 & 0.0\% & {--} \\
+ & Visual Genome & hard & 6.30 & 6.30 & 6.70 & 40.0\% & {--} \\
+\midrule \\
+\multirow{14}{*}{\textbf{gpt-5.2 / gemini-3.1}} & Bar Graph & easy & 8.90 & 8.80 & 9.20 & 66.7\% & {--} \\
+ & Bar Graph & hard & 8.80 & 8.60 & 9.20 & 100.0\% & {--} \\
+ & Functions & easy & 7.30 & 7.00 & 7.20 & 88.9\% & {--} \\
+ & Functions & hard & 6.50 & 7.20 & 6.70 & 66.7\% & {--} \\
+ & Geometry & easy & 8.70 & 7.70 & 8.80 & 87.5\% & {--} \\
+ & Geometry & hard & 7.90 & 6.50 & 7.50 & 88.9\% & {--} \\
+ & Line Graph & easy & 8.50 & 8.00 & 9.10 & 83.3\% & {--} \\
+ & Line Graph & hard & 8.00 & 8.10 & 8.60 & 88.9\% & {--} \\
+ & Pie Graph & easy & 8.80 & 8.70 & 9.20 & 87.5\% & {--} \\
+ & Pie Graph & hard & 8.80 & 8.60 & 8.80 & 90.0\% & {--} \\
+ & Simple Shapes & easy & 7.60 & 6.60 & 8.00 & 50.0\% & {--} \\
+ & Simple Shapes & hard & 7.70 & 7.00 & 7.80 & 40.0\% & {--} \\
+ & Visual Genome & easy & 7.80 & 7.40 & 8.00 & 40.0\% & {--} \\
+ & Visual Genome & hard & 8.00 & 7.30 & 8.00 & 80.0\% & {--} \\
+\midrule \\
+\multirow{14}{*}{\textbf{gpt-5.2 / gpt-image-1.5}} & Bar Graph & easy & 7.90 & 7.40 & 8.60 & 40.0\% & 6.00 \\
+ & Bar Graph & hard & 7.40 & 7.00 & 8.50 & 40.0\% & 5.17 \\
+ & Functions & easy & 6.10 & 5.90 & 7.20 & 80.0\% & 5.10 \\
+ & Functions & hard & 4.80 & 5.20 & 6.80 & 70.0\% & 5.33 \\
+ & Geometry & easy & 7.50 & 6.80 & 7.10 & 80.0\% & 5.63 \\
+ & Geometry & hard & 6.60 & 5.70 & 6.20 & 100.0\% & 4.37 \\
+ & Line Graph & easy & 6.60 & 6.70 & 8.20 & 80.0\% & 6.37 \\
+ & Line Graph & hard & 6.00 & 6.40 & 6.90 & 80.0\% & 5.40 \\
+ & Pie Graph & easy & 8.30 & 8.00 & 8.40 & 70.0\% & 6.93 \\
+ & Pie Graph & hard & 7.60 & 7.30 & 7.80 & 30.0\% & 5.97 \\
+ & Simple Shapes & easy & 7.50 & 6.30 & 7.10 & 42.9\% & 6.40 \\
+ & Simple Shapes & hard & 7.50 & 6.80 & 7.20 & 37.5\% & 7.17 \\
+ & Visual Genome & easy & 7.90 & 7.10 & 7.90 & 40.0\% & 7.47 \\
+ & Visual Genome & hard & 7.60 & 7.10 & 7.70 & 55.6\% & 6.83 \\
+\bottomrule
+\end{tabular}
+\end{table*}

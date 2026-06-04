@@ -1,0 +1,20 @@
+% Requires \usepackage{booktabs} in preamble
+\begin{table}[ht]
+\centering
+\caption{Human inter-annotator agreement (IAA) across both annotation tasks (140 instances for Task~1, 140 for Task~2; gpt-5.2 / gpt-image-1.5 model pair). \textbf{Task~1} — Pairwise Similarity: Pearson $r$ and Spearman $\rho$ on 1--10 similarity scores. \textbf{Task~2} — Triplet Preference: pairwise agreement rate (\%) and Cohen's $\kappa$ on binary final-vs-turn-0 choices.}
+\label{tab:human_iaa}
+\footnotesize
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Task 1}} & \multicolumn{2}{c}{\textbf{Task 2}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Pair & $r$ & $\rho$ & Agree.\ (\%) & $\kappa$ \\
+\midrule
+A vs.~B & 0.421 & 0.447 & 63.6 & 0.247 \\
+A vs.~C & 0.562 & 0.546 & 65.7 & 0.308 \\
+B vs.~C & 0.454 & 0.465 & 66.4 & 0.316 \\
+\midrule \\
+\textit{Mean} & \textit{0.479} & \textit{0.486} & \textit{65.2} & \textit{0.290} \\
+\bottomrule
+\end{tabular}
+\end{table}
